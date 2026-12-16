@@ -6,50 +6,50 @@ Label: Sway Repo
 Suite: stable
 Codename: stable
 Version: 1.0
-Date: Wed, 16 Dec 2026 15:34:36 UTC
+Date: Wed, 16 Dec 2026 15:45:16 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio APT Oficial de Soplos Linux Sway
 MD5Sum:
- 558a653b2ca8527db8019fbb6adb90ef 45148 main/binary-amd64/Packages
- a8f30b826085ec02c507a8ba5ee0ae99 15756 main/binary-amd64/Packages.gz
+ 0e5e07f77f3da026ca6ac53e19cab308 46103 main/binary-amd64/Packages
+ 903481ca2fc51ee31f84084319ee1b31 16068 main/binary-amd64/Packages.gz
  5ba2dda82fa3ea9d37b279f22eefa17c 158 main/binary-amd64/Release
- 8272a39a87c6c2f5b023bc3654f7df4f 499254 main/dep11/Components-amd64.yml
- 0bdbb4b7bc681e931bc16f034feaa3cc 144620 main/dep11/Components-amd64.yml.gz
+ 7f2f36fcff49dc1fadeb37d5e43c2907 499254 main/dep11/Components-amd64.yml
+ 575013e2b4b219706a7c357ff6a7ebad 144620 main/dep11/Components-amd64.yml.gz
  00646e55c467157d2b20ef7962df2a47 81920 main/dep11/icons-48x48.tar
  79732cbd8d49ad5762e69155a8068b09 112640 main/dep11/icons-64x64.tar
  bdc338c897874aec7bf3684188681cd9 276480 main/dep11/icons-128x128.tar
 SHA1:
- 783b5d924543db40b1ac8ef8188fd4d374cff217 45148 main/binary-amd64/Packages
- 6cd655a03446b91f39087e178b8394e31069420d 15756 main/binary-amd64/Packages.gz
+ 55b290137d977621e924eb570af7839feb1ac596 46103 main/binary-amd64/Packages
+ ddb9fcd0e32a74998ff5829a81abb11a256ba305 16068 main/binary-amd64/Packages.gz
  bbfd679c2b5625294281d249197ce3400b0fd14c 158 main/binary-amd64/Release
- 985319fda89dc6b4353a110f394d203fd43d8d5b 499254 main/dep11/Components-amd64.yml
- 32f48346635dcf2daa539d76f584f329b6621579 144620 main/dep11/Components-amd64.yml.gz
+ 48eba15316098eed3b835a0353603807ff73a8fa 499254 main/dep11/Components-amd64.yml
+ d44ffec7b616ff96ca036d1c47508bc864181b5b 144620 main/dep11/Components-amd64.yml.gz
  19b38d640ac3a7086befdf0298a4a3753dde037c 81920 main/dep11/icons-48x48.tar
  4f5d72d7f5542067ab0da52ebf1ab7f5a4b84df6 112640 main/dep11/icons-64x64.tar
  da1e28922cd85bef3f82cce887e544ca0b13e95e 276480 main/dep11/icons-128x128.tar
 SHA256:
- c3b805abf158ffea9b485e997674751ff888499d2e1d93ef1dad44ae4e7ae8ce 45148 main/binary-amd64/Packages
- 23e5a5c33941c92d485a15e0f82f57f9d9fb5c73a5f39fbb7e30c6dd43827297 15756 main/binary-amd64/Packages.gz
+ 07910ab63e64e1e028637849be15141042b2cb224a2510e9313bf158dcac9c9f 46103 main/binary-amd64/Packages
+ b0aa2f0f82850adfb076e8c561d2796d0ab5cedac42281ffd1ac0bd2c027cb94 16068 main/binary-amd64/Packages.gz
  a81ed843a970bbefbe1b3e51a867a443ea6e4606b2ba31bd452e27a4ba632cd7 158 main/binary-amd64/Release
- 0ed31ea4b37939d40208358455cc112f13f5467426e6d71a92ccb66950dd5ba6 499254 main/dep11/Components-amd64.yml
- 0b81501d3814310bba7d5fac19fd5dda97a687c9079f11f79db2505787c7d5db 144620 main/dep11/Components-amd64.yml.gz
+ 283bef713fbb48bfc0e878afa1067f8f23732ec80b5a8c5537e618f14c2f2eee 499254 main/dep11/Components-amd64.yml
+ cf225e9b5ceef96f283ca18cb92d34e27c5f2d3cd45b635fab844d14067d7033 144620 main/dep11/Components-amd64.yml.gz
  6877754fc2ca37ae48e1376b6c86eea3579e9118cef671b6f975db13adc432d5 81920 main/dep11/icons-48x48.tar
  db461d9e55d18514c645ea3f0343f7ddfc6006ea65d14c62d84550788f789e9c 112640 main/dep11/icons-64x64.tar
  af8b50f856a558113544bf778ed2412e57c4f4fdbb5bb8fd3cd5392673220649 276480 main/dep11/icons-128x128.tar
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEtuds3ckkhxWzLhibDLu5cRH4QfMFAmsir40ACgkQDLu5cRH4
-QfO1yBAAsI//6fZ7UHySEgx6Um5lxtzydIDqsCzV2PDhTcWOEvsjVsTYOfqU3FfQ
-4CS7/6e43bsqmHi+almCj051px2ogxGuvdmqZGBEK1gPRJjcbjOy6w1aMODZq3Rt
-o+V0FxhOWDdYN1wIAJyRcaaRBOUqQ58tjzE5wvyPaWl/PVTM3r2nhvWPTPh4HM09
-iD4I3tl4VWOXOGzheGCDY1tADimtrnUfL1bxxuIl+hwZ+/ZTjgkI0LLP9LEIyckr
-yNFBaCQ6qgtN3awpeEjqQ20QGFnywtgKRj9UlDL5tatN4kj6OMiSGKCOqGw6HZAv
-6n77sY23c/7bZfQ3dXW0JoNRaQGkKHYMxokaIjE3Vl7hKCLOha8k+kkitypEV7/0
-5QKok/ecsDG6qQa1MjUdxNLspsUgirziwFrNZ3oTqOKtM8KeMebhHzjxu2KEVR3+
-aJP1lXLA/W7JfO393L8yhTBrImAM/RkvBGpquYUVBDImMG+qugAdCZssIPsy70Jn
-jw91UjtKNdiSjM2q/8ITNXbvIpqhg360s3g14leQwDxP6q9OP8lkSvZStcKdJDO7
-b2Db8B1pGieQRvQlcf2hvx2LfUahG72kswrCZZ2PD8YYk79S94+mj5DMYpnFQ65M
-Qv/Yo3JCR6L7/+0Jo2QwPWjKqDKjhJYct6WlKzRyJO9c1t9mfHE=
-=P1bf
+iQIzBAEBCgAdFiEEtuds3ckkhxWzLhibDLu5cRH4QfMFAmsisg4ACgkQDLu5cRH4
+QfMs3RAAubavQKT/9QgrGJ5Yp10lcyzn3JhQfVBqLCwOlNpbiylp+7lkmYG+JyOW
+rRhuomheUa6GxCJoh62Dbj615tcsaZlJaguwkMFuYr3eAo5pAAtMUIDPu7JRMbwJ
+zsDNNgo6x86pCDFUqIfuUJJCMgXbfFb5ACesU3AUzgSRVzEzTMsJd5fzI4nluHZz
+4D6B4KGoAUZmfP1ErzA+dIqK2zPpvyyP25O21QNQorsPHPaxiQmC7ohOhdyfaHOf
+qBwccDWYhKMYXZJimk37BWJ/SG6ysgPEw9kXONwD49iyVpXG1RXOE9jOmkH+LJkT
+thQwyhqtSrpcfZJVt3a26Gqq4z3MqGfRUQXEUSXXwmPjPmReUH8wMctJ0I215PGZ
+yMrLZ7jan2Te3lLx/huapHktN9X1VJmz8vY792Z26yWfeWjmAnPgiIv+XdnEj23v
+bQXtXVrmOmHDvp+vsnPl3sH4f97Yb5l0/jVXiLNR8rVdG6QLvnGaJGsQaed8RKL/
+G2UUZGq6s6A0LZtHxVfhBmJqW2uO6qPB76g0835KBl6MuFAlNx+OuY43hpwNzOK7
+JZwuMK4s/b6ttNsrpD2E51+nK+8i5422Re6dNUUJgES5q71G9BwgSyrL7TU7m60T
+9sgbf7cU3wSfGakgpHVUcVbPYWBu6slmGnuBkJCCO+4vrMJYV4I=
+=g4GV
 -----END PGP SIGNATURE-----
