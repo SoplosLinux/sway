@@ -625,6 +625,28 @@ MD5sum: ca81756b5be1b485dce4d90b0d2bf7ad
 Description: Plymouth boot splash theme manager for Soplos Linux
  Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
 
+Package: soplos-release
+Version: 1.0.1-5
+Architecture: all
+Maintainer: Sergi Perich
+Priority: required
+Section: admin
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-5_all.deb
+Size: 2393972
+SHA256: 6b99d5b61fca055950eb028859b10543ea53d0ccd21e1c5460253fdf918621c5
+SHA1: 540c9af853e38370a08c0aa5722770530f764fc4
+MD5sum: b6ba44d29db7fc468655f25c90ebd95e
+Description: Soplos Linux release information (internal system package)
+ This package contains release information and version files for Soplos Linux.
+ It is essential for operating system identification.
+ .
+ This is an internal system package and does not provide any user interface.
+ This release corresponds to Soplos Linux Sway 2026.12.
+Essential: yes
+Replaces: base-files
+Depends: fonts-noto-color-emoji
+Recommends: branding-soplos (>= 0.0.1), grub-theme-soplos-v2, plymouth-theme-soplos-v2,soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
+
 Package: soplos-repo-selector
 Version: 3.0.0-1
 Architecture: amd64
@@ -659,6 +681,47 @@ SHA1: fde6129028728f0537450b214dc39bd01956739f
 MD5sum: 0ab7452eb2c3ccf7f2b6a9a05f9e9d6d
 Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
+
+Package: soplos-sway-config
+Version: 0.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: sway, swaybg, swayidle, swaylock, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, waybar, fuzzel, mako-notifier, wlogout, slurp, wl-clipboard, grim, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli
+Recommends: pavucontrol, blueman
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.1_all.deb
+Size: 2674016
+SHA256: 61a55f56fdfefe56948ea732ea459639bb777f74fc20ffc4d1c482dba0fe1741
+SHA1: 10cb8879ed5506628aef35ecf0b27e36de5f404c
+MD5sum: f5649aca821e2350bb619b8561f6bbe0
+Description: Soplos Linux Sway desktop session and configuration
+ Sway session for Soplos Linux: configuration for Sway, Waybar, Mako,
+ Fuzzel, Swaylock and SwayOSD, the lock screen, the power menu, the volume
+ popup, the session script that applies the keyboard layout of the system,
+ and the system theme defaults (dconf).
+ .
+ It does not change the login manager. The greeter is in soplos-sway-greeter.
+
+Package: soplos-sway-greeter
+Version: 0.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: soplos-sway-config (>= 0.0.1), greetd, gtkgreet, sway, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-sway-greeter/soplos-sway-greeter_0.0.1_all.deb
+Size: 465596
+SHA256: 3b3cc9ac1682996b06f9c76025e22687f4c981da0129a68568aff767b1bd4228
+SHA1: 6d08f989f24d68aea37f33e3bdffc5c3ce1571cb
+MD5sum: 3a50ef5a6b28bdaff01ceaeb0722970a
+Description: Soplos Linux Sway login screen (greetd greeter)
+ Login screen for greetd: users with their avatars, password field, clock,
+ reboot and power off buttons. If it fails to start, gtkgreet is the fallback.
+ .
+ Installing greetd makes it the default display manager from the next boot.
+ The configuration of greetd is installed in /etc/greetd, and the original
+ files are kept as *.soplos-orig and restored when this package is removed.
 
 Package: soplos-sys-cleaner
 Version: 3.0.0-1
