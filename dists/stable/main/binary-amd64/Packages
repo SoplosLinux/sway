@@ -39,6 +39,38 @@ Description: btrfs subvolume detection for GRUB's os-prober on Soplos Linux
  stock GRUB probe that otherwise reimports broken memtest86+ entries
  from the other system's own grub.cfg.
 
+Package: fastfetch-soplos
+Version: 0.0.4-4
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: fastfetch
+Priority: optional
+Section: utils
+Filename: pool/main/f/fastfetch-soplos/fastfetch-soplos_0.0.4-4_all.deb
+Size: 2120
+SHA256: 94eea9ab5c30f3cd4c5fb22bd2a8712e3535d7a58fd79fcc8779155909afdbaf
+SHA1: 1c2df5897b016d10bbef8387d297286f103e20d0
+MD5sum: 0c5d85c2364060f0cfe6551957cafa2d
+Description: Custom Fastfetch configuration for SopLOS
+ This package provides a custom Fastfetch configuration and branding
+ for SopLOS Linux, applied to both new and existing users.
+
+Package: fish-soplos
+Version: 0.0.1-1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: fish
+Priority: optional
+Section: utils
+Filename: pool/main/f/fish-soplos/fish-soplos_0.0.1-1_all.deb
+Size: 1732
+SHA256: ff734d4daf03c5219231d9bef11afd75d9ab58230701e29a28b9b29c28c9303e
+SHA1: ca01b2f83b5bd207ec6be2ed341993d1f252287a
+MD5sum: 622e1b257a98ca60ced0bdc3ee2ac2b2
+Description: Fish shell configuration for SopLOS
+ This package provides the SopLOS theme and prompt for the Fish shell,
+ applied to both new and existing users. Sets Fish as the default shell.
+
 Package: future-soplos-cursors
 Version: 1.0.0-1
 Architecture: all
@@ -86,6 +118,26 @@ Description: Fast, feature-rich GPU-accelerated terminal emulator
  .
  This is the stable release build.
 
+Package: ghostty-soplos
+Version: 0.0.2
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: zsh-soplos, ghostty-tip | ghostty
+Replaces: kitty-soplos, fish-soplos
+Conflicts: kitty-soplos, fish-soplos
+Priority: optional
+Section: utils
+Filename: pool/main/g/ghostty-soplos/ghostty-soplos_0.0.2_all.deb
+Size: 2708
+SHA256: 70240ecb79f6f3a39393e59cb573ef5778253f41ad3a74503699f8066d1899c0
+SHA1: 05cf4e54dca03d5abdbbe9f15bd56608174107ee
+MD5sum: 67a90d2e9098ba987d1e240fe377f817
+Description: Ghostty terminal configuration for SopLOS
+ This package provides Ghostty terminal with the SopLOS theme and
+ the Thunar "open terminal here" action.
+ .
+ Replaces kitty-soplos.
+
 Package: ghostty-tip
 Version: 1.4.1~dev.20261106-1
 Architecture: amd64
@@ -108,6 +160,21 @@ Description: Nightly build of the Ghostty terminal emulator
  on GTK4 and libadwaita.
  .
  Built from the upstream main branch at commit 8a5d14b. It tracks the latest development code and may be unstable. Install the stable ghostty package for a release build.
+
+Package: grub-theme-soplos-v2
+Version: 1.0
+Architecture: all
+Depends: grub2-common | grub-common
+Maintainer: Sergi Perich
+Priority: optional
+Section: misc
+Filename: pool/main/g/grub-theme-soplos-v2/grub-theme-soplos-v2_1.0_all.deb
+Size: 293804
+SHA256: d186d322607a5d01e0ed18f6b1ed999296029525766fb0896ac5583c2128a5a1
+SHA1: 6cf740e0848961189742596c1ea1bb57d7ee0d14
+MD5sum: e7fe1deb32d17ac743d1f2628588a14b
+Description: Tema GRUB2 v2 para Soplos Linux
+ Tema moderno para GRUB2 basado en el estilo de GoldenDog Linux adaptado a Soplos Linux.
 
 Package: kora-soplos-icons
 Version: 1.0.1
@@ -227,6 +294,21 @@ Description: Limine boot loader integration for Soplos Linux
  /etc/default/limine. Nothing is changed on the disk until limine-install
  is run.
 
+Package: plymouth-theme-soplos-v2
+Version: 1.0
+Architecture: all
+Depends: plymouth, plymouth-themes
+Maintainer: Sergi Perich
+Priority: optional
+Section: themes
+Filename: pool/main/p/plymouth-theme-soplos-v2/plymouth-theme-soplos-v2_1.0_all.deb
+Size: 269852
+SHA256: 9d4cef1907c8a7861c487ef7f4bec29a824eb7d978b88f1839f910850f19bdb9
+SHA1: a3201187c90175e7d693aacbdb280814f9f9f2aa
+MD5sum: 45858a31cfffcf825c37b42f6edb5434
+Description: Tema Plymouth v2 para Soplos Linux
+ Tema animado con cuadrícula radial, halo cálido y aros orbitales inspirado en la presentación de Soplos Linux.
+
 Package: scx-loader
 Version: 1.2.0-1
 Architecture: amd64
@@ -343,6 +425,31 @@ Description: Informe de diagnóstico del sistema para Soplos Linux
  serie y ruta personal del usuario) se enmascaran antes de escribir el archivo,
  porque estos informes acaban compartiéndose en canales públicos. No se envía
  nada a ningún sitio.
+
+Package: soplos-fontconfig-woff-fix
+Version: 1.0.0-2
+Architecture: all
+Depends: fontconfig-config, fontconfig
+Maintainer: Sergi Perich <info@sergiperich.es>
+Priority: optional
+Section: fonts
+Filename: pool/main/s/soplos-fontconfig-woff-fix/soplos-fontconfig-woff-fix_1.0.0-2_all.deb
+Size: 2332
+SHA256: e79ac8811fb6a9b61120da26972560bfbc8ad21ef7689df40ac695fb517c4914
+SHA1: d0a7d1960520b04de4937b81ae488a9964099db6
+MD5sum: ee009c4ce919ed3b9ac0030681c2d132
+Description: Reject WOFF/WOFF2 web fonts in fontconfig
+ Workaround for fontconfig issue #565: applications bundling fontconfig
+ 2.18.3 (Chrome 154, Brave 1.96) replace the user's cache-9 files with
+ symlinks to cache-12. The host fontconfig 2.17 then exposes WOFF/WOFF2
+ fonts without family or charset, which win font matching and crash
+ Qt applications in FcCharSetHasChar. Rejecting these web fonts avoids
+ the crash. TTF/OTF versions of the same fonts are not affected.
+ .
+ A systemd user unit also removes the foreign cache-9 symlinks from the
+ user font cache as soon as they appear and rebuilds the host cache. This
+ protects Flatpak applications, which do not read the host fontconfig
+ configuration, and restores Type1 fonts.
 
 Package: soplos-gaming-panel
 Version: 3.0.0-3
@@ -852,4 +959,36 @@ SHA1: 64f54610ff50d1123fa3c5c27fa8bf8e795137e3
 MD5sum: 0742fac6f7278119ba71649c0c01c588
 Description: Telegram Desktop
  Official Telegram Desktop client for Linux.
+
+Package: zram-soplos
+Version: 0.0.1-2
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: zram-tools
+Priority: optional
+Section: utils
+Filename: pool/main/z/zram-soplos/zram-soplos_0.0.1-2_all.deb
+Size: 1400
+SHA256: 9d7d57fc844b64f9e34d3c0977d04003c1903545e2da3dbfee16c6ff80ee146a
+SHA1: f4be54b1fc10d70c72e65bf0358b5181a32cb8b0
+MD5sum: c069fb50b705fe2920084a0e8dc89b80
+Description: ZRAM swap configuration for SopLOS
+ This package installs and configures zram-tools with optimized settings
+ for SopLOS Linux, using zstd compression and 50% RAM allocation.
+
+Package: zsh-soplos
+Version: 0.0.1-4
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: zsh, zsh-syntax-highlighting, zsh-autosuggestions
+Priority: optional
+Section: utils
+Filename: pool/main/z/zsh-soplos/zsh-soplos_0.0.1-4_all.deb
+Size: 1880
+SHA256: 47b46aea95e65e6fa80155b1b0c9052ab3ba77d2374487acf5ae6c2ffc4c0cc2
+SHA1: 0cace452e932e1b4938161ab74a66c2be345f29b
+MD5sum: d7d881fb837f5e593e2addeda2220af6
+Description: Zsh shell configuration for SopLOS
+ This package provides the SopLOS theme and prompt for the Zsh shell,
+ applied to both new and existing users. Sets Zsh as the default shell.
 
