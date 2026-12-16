@@ -625,28 +625,6 @@ MD5sum: ca81756b5be1b485dce4d90b0d2bf7ad
 Description: Plymouth boot splash theme manager for Soplos Linux
  Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
 
-Package: soplos-release
-Version: 1.0.1-5
-Architecture: all
-Maintainer: Sergi Perich
-Priority: required
-Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-5_all.deb
-Size: 2395744
-SHA256: 5880ba4e4746c41cf31b0c3482cfa9b2e5df1d53864bcc6ae2b69af3b93fc887
-SHA1: 8a7a3e1a9e4eb0226b154ad2ba1056c28c652dd1
-MD5sum: 6da2f2da86a228179312b801d6a99ba5
-Description: Soplos Linux release information (internal system package)
- This package contains release information and version files for Soplos Linux.
- It is essential for operating system identification.
- .
- This is an internal system package and does not provide any user interface.
- This release corresponds to Soplos Linux Sway 2026.12.
-Essential: yes
-Replaces: base-files
-Depends: fonts-noto-color-emoji
-Recommends: branding-soplos (>= 0.0.1), grub-theme-soplos-v2, plymouth-theme-soplos-v2,soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
-
 Package: soplos-repo-selector
 Version: 3.0.0-1
 Architecture: amd64
