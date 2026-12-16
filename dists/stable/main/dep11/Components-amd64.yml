@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261216T142052
+Time: 20261216T142204
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -254,6 +254,317 @@ Releases:
     unix-timestamp: 1794787200
 ContentRating:
   oars-1.1: {}
+---
+Type: desktop-application
+ID: "com.soplos.msi-keyboard.desktop"
+Package: "msi-keyboard-gui"
+Name:
+  C: "MSI Keyboard RGB Controller"
+  de: "MSI-Tastatur-RGB-Controller"
+  es: "Controlador RGB Teclado MSI"
+  fr: "Contrôleur RGB Clavier MSI"
+  it: "Controller RGB Tastiera MSI"
+  pt: "Controlador RGB de Teclado MSI"
+  ro: "Controler RGB tastatură MSI"
+  ru: "Контроллер RGB клавиатуры MSI"
+Summary:
+  C: "Configure MSI keyboard RGB lighting"
+  de: "MSI-Tastatur-RGB-Beleuchtung konfigurieren"
+  es: "Configurar iluminación RGB del teclado MSI"
+  fr: "Configurer l'éclairage RGB du clavier MSI"
+  it: "Configura l'illuminazione RGB della tastiera MSI"
+  pt: "Configurar a iluminação RGB do teclado MSI"
+  ro: "Configurează iluminarea RGB a tastaturii MSI"
+  ru: "Настройка RGB-подсветки клавиатуры MSI"
+Description:
+  C: "<p>A graphical tool to configure MSI keyboard RGB lighting with zone-based color control, intensity adjustment and multiple lighting modes.</p>"
+  de: "<p>Ein grafisches Tool zur Konfiguration der RGB-Beleuchtung der MSI-Tastatur mit zonenbasierter Farbsteuerung, Intensitätsanpassung und mehreren Beleuchtungsmodi.</p>"
+  es: "<p>Una herramienta gráfica para configurar la iluminación RGB de teclados MSI con control de colores por zonas, ajuste de intensidad y múltiples modos de iluminación.</p>"
+  fr: "<p>Un outil graphique pour configurer l'éclairage RGB du clavier MSI avec contrôle des couleurs par zone, réglage de l'intensité et plusieurs modes d'éclairage.</p>"
+  it: "<p>Uno strumento grafico per configurare l'illuminazione RGB della tastiera MSI con controllo dei colori per zona, regolazione dell'intensità e molteplici modalità di illuminazione.</p>"
+  pt: "<p>Uma ferramenta gráfica para configurar a iluminação RGB do teclado MSI com controle de cores por zona, ajuste de intensidade e vários modos de iluminação.</p>"
+  ro: "<p>Un instrument grafic pentru configurarea iluminării RGB a tastaturii MSI cu control pe zone, ajustarea intensității și multiple moduri de iluminare.</p>"
+  ru: "<p>Графический инструмент для настройки RGB-подсветки клавиатуры MSI с управлением цветом по зонам, регулировкой интенсивности и несколькими режимами подсветки.</p>"
+ProjectLicense: "GPL-3.0+"
+Developer:
+  id: "com.soploslinux"
+  name:
+    C: "Sergi Perich"
+    en: "Sergi Perich"
+Url:
+  homepage: "https://soploslinux.com"
+  bugtracker: "https://github.com/SoplosLinux/tyron/issues"
+  donation: "https://www.paypal.com/paypalme/isubdes"
+  contact: "https://soploslinux.com/foros/"
+Categories:
+  - "Settings"
+  - "HardwareSettings"
+  - "System"
+Keywords:
+  C:
+    - "keyboard"
+    - "RGB"
+    - "MSI"
+    - "lighting"
+    - "color"
+    - "backlight"
+    - "zones"
+    - "effects"
+    - "hardware"
+    - "configuration"
+    - "settings"
+  de:
+    - "tastatur"
+    - "beleuchtung"
+    - "farbe"
+    - "hintergrundbeleuchtung"
+    - "zonen"
+    - "effekte"
+    - "hardware"
+    - "konfiguration"
+    - "einstellungen"
+  en:
+    - "keyboard"
+    - "RGB"
+    - "MSI"
+    - "lighting"
+    - "color"
+    - "backlight"
+    - "zones"
+    - "effects"
+    - "hardware"
+    - "configuration"
+    - "settings"
+  es:
+    - "teclado"
+    - "iluminación"
+    - "color"
+    - "retroiluminación"
+    - "zonas"
+    - "efectos"
+    - "hardware"
+    - "configuración"
+    - "ajustes"
+  fr:
+    - "clavier"
+    - "éclairage"
+    - "couleur"
+    - "rétroéclairage"
+    - "zones"
+    - "effets"
+    - "matériel"
+    - "configuration"
+    - "paramètres"
+  it:
+    - "tastiera"
+    - "illuminazione"
+    - "colore"
+    - "retroilluminazione"
+    - "zone"
+    - "effetti"
+    - "hardware"
+    - "configurazione"
+    - "impostazioni"
+  pt:
+    - "teclado"
+    - "iluminação"
+    - "cor"
+    - "retroiluminação"
+    - "zonas"
+    - "efeitos"
+    - "hardware"
+    - "configuração"
+    - "definições"
+  ro:
+    - "tastatură"
+    - "iluminare"
+    - "culoare"
+    - "iluminare de fundal"
+    - "zone"
+    - "efecte"
+    - "hardware"
+    - "configurare"
+    - "setări"
+  ru:
+    - "клавиатура"
+    - "подсветка"
+    - "цвет"
+    - "зоны"
+    - "эффекты"
+    - "оборудование"
+    - "настройка"
+    - "параметры"
+Icon:
+  cached:
+    - name: "com.soplos.msi-keyboard.png"
+      width: 48
+      height: 48
+    - name: "com.soplos.msi-keyboard.png"
+      width: 64
+      height: 64
+    - name: "com.soplos.msi-keyboard.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "msi-keyboard-gui/icons/48x48/com.soplos.msi-keyboard.png"
+      width: 48
+      height: 48
+    - url: "msi-keyboard-gui/icons/64x64/com.soplos.msi-keyboard.png"
+      width: 64
+      height: 64
+    - url: "msi-keyboard-gui/icons/128x128/com.soplos.msi-keyboard.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "com.soplos.msi-keyboard.desktop"
+Provides:
+  binaries:
+    - "msi-keyboard-gui"
+Screenshots:
+  - default: true
+    caption:
+      C: "Main window: keyboard color selection"
+      de: "Hauptfenster: Tastaturfarbauswahl"
+      en: "Main window: keyboard color selection"
+      es: "Ventana principal: selección de color del teclado"
+      fr: "Fenêtre principale : sélection de la couleur du clavier"
+      it: "Finestra principale: selezione colore tastiera"
+      pt: "Janela principal: seleção de cor do teclado"
+      ro: "Fereastra principală: selecția culorii tastaturii"
+      ru: "Главное окно: выбор цвета клавиатуры"
+    source-image:
+      url: "msi-keyboard-gui/screenshots/screenshot1.png"
+      width: 904
+      height: 667
+  - caption:
+      C: "Advanced effects and zone configuration"
+      de: "Erweiterte Effekte- und Zonen-Konfiguration"
+      en: "Advanced effects and zone configuration"
+      es: "Configuración avanzada de efectos y zonas"
+      fr: "Configuration avancée des effets et des zones"
+      it: "Configurazione avanzata di effetti e zone"
+      pt: "Configuração avançada de efeitos e zonas"
+      ro: "Configurare avansată a efectelor și zonelor"
+      ru: "Расширенная настройка эффектов и зон"
+    source-image:
+      url: "msi-keyboard-gui/screenshots/screenshot2.png"
+      width: 904
+      height: 667
+Releases:
+  - version: "1.0.7"
+    type: stable
+    unix-timestamp: 1753574400
+    description:
+      C: "<p>Cambio de icono principal del programa para mejor integración visual.</p>"
+      de: "<p>Hauptprogrammsymbol für bessere visuelle Integration geändert.</p>"
+      en: "<p>Changed main program icon for better visual integration.</p>"
+      es: "<p>Cambio de icono principal del programa para mejor integración visual.</p>"
+      fr: "<p>Changement de l'icône principale du programme pour une meilleure intégration visuelle.</p>"
+      it: "<p>Cambiata l'icona principale del programma per una migliore integrazione visiva.</p>"
+      pt: "<p>Alteração do ícone principal do programa para melhor integração visual.</p>"
+      ro: "<p>Schimbare a pictogramei principale a programului pentru o mai bună integrare vizuală.</p>"
+      ru: "<p>Изменена основная иконка программы для лучшей визуальной интеграции.</p>"
+  - version: "1.0.6"
+    type: stable
+    unix-timestamp: 1752796800
+    description:
+      C: "<p>Actualización de metainfo para cumplir con AppStream/DEP-11.</p>"
+      de: "<p>Metainfo-Aktualisierung für AppStream/DEP-11-Konformität.</p>"
+      en: "<p>Metainfo update for AppStream/DEP-11 compliance.</p>"
+      es: "<p>Actualización de metainfo para cumplir con AppStream/DEP-11.</p>"
+      fr: "<p>Mise à jour du metainfo pour la conformité AppStream/DEP-11.</p>"
+      it: "<p>Aggiornamento del metainfo per la conformità AppStream/DEP-11.</p>"
+      pt: "<p>Atualização do metainfo para conformidade AppStream/DEP-11.</p>"
+      ro: "<p>Actualizare metainfo pentru conformitate AppStream/DEP-11.</p>"
+      ru: "<p>Обновление метаинформации для соответствия AppStream/DEP-11.</p>"
+  - version: "1.0.5"
+    type: stable
+    unix-timestamp: 1751673600
+    description:
+      C: "<p>Unified script for all systemd operations with single pkexec authentication, fixing multiple password prompts.</p><ul><li>Eliminación automática de archivos temporales después de crear servicios.</li><li>Mejoras en el manejo de errores y estabilidad general del sistema.</li></ul>"
+      de: "<p>Vereinheitlichtes Skript für alle systemd-Operationen mit einmaliger pkexec-Authentifizierung, wodurch mehrere Passwortabfragen entfallen.</p>"
+      en: "<p>Unified script for all systemd operations with single pkexec authentication, fixing multiple password prompts.</p>"
+      es: "<p>Script unificado para todas las operaciones systemd con una sola autenticación pkexec, eliminando múltiples solicitudes de contraseña.</p>"
+      fr: "<p>Script unifié pour toutes les opérations systemd avec une seule authentification pkexec, éliminant les multiples demandes de mot de passe.</p>"
+      it: "<p>Script unificato per tutte le operazioni systemd con un'unica autenticazione pkexec, eliminando richieste multiple di password.</p>"
+      pt: "<p>Script unificado para todas as operações systemd com uma única autenticação pkexec, eliminando múltiplos pedidos de senha.</p>"
+      ro: "<p>Script unificat pentru toate operațiunile systemd cu o singură autentificare pkexec, eliminând solicitările multiple de parolă.</p>"
+      ru: "<p>Унифицированный скрипт для всех операций systemd с одной аутентификацией pkexec, устраняя множественные запросы пароля.</p>"
+  - version: "1.0.4"
+    type: stable
+    unix-timestamp: 1751673600
+    description:
+      C: "<p>Use pkexec for graphical authentication when creating systemd services, fixing permission issues in GUI.</p><ul><li>Mejor manejo de cancelación de autenticación por parte del usuario.</li><li>Correcciones menores y mejoras de estabilidad.</li></ul>"
+      de: "<p>Verwendung von pkexec für die grafische Authentifizierung beim Erstellen von systemd-Diensten, wodurch Berechtigungsprobleme in der GUI behoben werden.</p>"
+      en: "<p>Use pkexec for graphical authentication when creating systemd services, fixing permission issues in GUI.</p>"
+      es: "<p>Uso de pkexec para autenticación gráfica al crear servicios systemd, solucionando problemas de permisos en GUI.</p>"
+      fr: "<p>Utilisation de pkexec pour l'authentification graphique lors de la création de services systemd, résolvant les problèmes d'autorisations dans l'interface graphique.</p>"
+      it: "<p>Utilizzo di pkexec per l'autenticazione grafica durante la creazione di servizi systemd, risolvendo problemi di permessi nella GUI.</p>"
+      pt: "<p>Uso do pkexec para autenticação gráfica ao criar serviços systemd, corrigindo problemas de permissões na interface gráfica.</p>"
+      ro: "<p>Utilizarea pkexec pentru autentificare grafică la crearea serviciilor systemd, rezolvând problemele de permisiuni în interfața grafică.</p>"
+      ru: "<p>Использование pkexec для графической аутентификации при создании сервисов systemd, устраняя проблемы с разрешениями в GUI.</p>"
+  - version: "1.0.3"
+    type: stable
+    unix-timestamp: 1750896000
+    description:
+      C: "<p>Automatic generation and update of systemd service when applying configuration from the graphical interface.</p><ul><li>El servicio systemd se habilita para aplicar la configuración RGB al arrancar el sistema.</li><li>Correcciones menores y mejoras de integración.</li></ul>"
+      de: "<p>Automatische Erstellung und Aktualisierung des systemd-Dienstes beim Anwenden der Konfiguration aus der grafischen Oberfläche.</p>"
+      en: "<p>Automatic generation and update of systemd service when applying configuration from the graphical interface.</p>"
+      es: "<p>Generación y actualización automática del servicio systemd al aplicar la configuración desde la interfaz gráfica.</p>"
+      fr: "<p>Génération et mise à jour automatiques du service systemd lors de l'application de la configuration depuis l'interface graphique.</p>"
+      it: "<p>Generazione e aggiornamento automatico del servizio systemd durante l'applicazione della configurazione dall'interfaccia grafica.</p>"
+      pt: "<p>Geração e atualização automática do serviço systemd ao aplicar a configuração a partir da interface gráfica.</p>"
+      ro: "<p>Generare și actualizare automată a serviciului systemd la aplicarea configurației din interfața grafică.</p>"
+      ru: "<p>Автоматическое создание и обновление службы systemd при применении конфигурации из графического интерфейса.</p>"
+  - version: "1.0.2"
+    type: stable
+    unix-timestamp: 1750723200
+    description:
+      C: "<p>Minor metadata update and version bump</p><ul><li>Actualización de documentación y metadatos</li></ul>"
+      de: "<p>Kleine Metadatenaktualisierung und Versionssprung</p>"
+      en: "<p>Minor metadata update and version bump</p>"
+      es: "<p>Actualización menor de metadatos y subida de versión</p>"
+      fr: "<p>Mise à jour mineure des métadonnées et augmentation de la version</p>"
+      it: "<p>Aggiornamento minore dei metadati e incremento della versione</p>"
+      pt: "<p>Atualização menor de metadados e aumento de versão</p>"
+      ro: "<p>Actualizare minoră a metadatelor și creșterea versiunii</p>"
+      ru: "<p>Незначительное обновление метаданных и повышение версии</p>"
+  - version: "1.0.1"
+    type: stable
+    unix-timestamp: 1750723200
+    description:
+      C: "<p>Visible in KDE Discover and other AppStream-based stores</p><ul><li>Mejoras en los metadatos AppStream</li></ul>"
+      de: "<p>Jetzt sichtbar in Discover und anderen AppStream-Shops</p>"
+      en: "<p>Visible in KDE Discover and other AppStream-based stores</p>"
+      es: "<p>Ahora visible en Discover y otras tiendas AppStream</p>"
+      fr: "<p>Désormais visible dans Discover et d'autres boutiques AppStream</p>"
+      it: "<p>Ora visibile in Discover e in altri store AppStream</p>"
+      pt: "<p>Agora visível no Discover e em outras lojas AppStream</p>"
+      ro: "<p>Acum vizibil în Discover și în alte magazine AppStream</p>"
+      ru: "<p>Теперь отображается в Discover и других магазинах AppStream</p>"
+  - version: "1.0.0"
+    type: stable
+    unix-timestamp: 1734566400
+    description:
+      C: "<p>Initial release</p><ul><li>Visual zone-based RGB configuration</li><li>Intensity control</li><li>Multiple lighting modes</li><li>Configuration save/load</li></ul>"
+      de: "<p>Erstveröffentlichung</p>"
+      en: "<p>Initial release</p><p>Includes the following features:</p>"
+      es: "<p>Lanzamiento inicial</p>"
+      fr: "<p>Première version</p>"
+      it: "<p>Rilascio iniziale</p>"
+      pt: "<p>Lançamento inicial</p>"
+      ro: "<p>Lansare inițială</p>"
+      ru: "<p>Первый выпуск</p>"
+ContentRating:
+  oars-1.1:
+    violence-cartoon: "none"
+    sex-nudity: "none"
+    language-profanity: "none"
+    drugs-alcohol: "none"
+    money-gambling: "none"
+    money-purchasing: "none"
+    social-chat: "none"
 ---
 Type: desktop-application
 ID: "org.soplos.appimagemanager"

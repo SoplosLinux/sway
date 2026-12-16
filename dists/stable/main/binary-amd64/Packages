@@ -294,6 +294,20 @@ Description: Limine boot loader integration for Soplos Linux
  /etc/default/limine. Nothing is changed on the disk until limine-install
  is run.
 
+Package: msi-keyboard-gui
+Version: 1.0.7
+Architecture: all
+Depends: python3 (>= 3.8), python3-gi, debhelper-compat, dh-python, gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gtk-3.0, msi-keyboard, msi-keyboard-gui, python3-all, python3-dev, python3-gi, python3-gi-cairo, python3-setuptools
+Maintainer: Sergi Perich <info@sergiperich.es>
+Priority: optional
+Section: utils
+Filename: pool/main/m/msi-keyboard-gui/msi-keyboard-gui_1.0.7_all.deb
+Size: 986356
+SHA256: b2479fdd8391cc6fc8671264b0dd1b7b80352d905224de754c0dad254ad4631f
+SHA1: 745f03a6fab520d42771784b81b60603524f0285
+MD5sum: 86f457b421b2b575b7a45e047d1ff96c
+Description: Configure MSI keyboard RGB lighting
+
 Package: plymouth-theme-soplos-v2
 Version: 1.0
 Architecture: all
