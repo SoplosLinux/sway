@@ -1,0 +1,7 @@
+Archive: stable
+Version: 1.0
+Component: main
+Origin: Sway Repo
+Label: Sway Repo
+Architecture: amd64
+Description: Repositorio APT Oficial de Soplos Linux Sway

@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.welcomelive</id>
+  <pkgname>soplos-welcome-live</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Welcome Live</name>
+  <name xml:lang="es">Bienvenida a Soplos Live</name>
+  <name xml:lang="fr">Bienvenue sur Soplos Live</name>
+  <name xml:lang="pt">Bem-vindo ao Soplos Live</name>
+  <name xml:lang="de">Willkommen bei Soplos Live</name>
+  <name xml:lang="it">Benvenuto su Soplos Live</name>
+  <name xml:lang="ru">Добро пожаловать в Soplos Live</name>
+  <name xml:lang="ro">Bun venit la Soplos Live</name>
+
+  <summary>Welcome screen of the Soplos Linux live session</summary>
+  <summary xml:lang="es">Pantalla de bienvenida de la sesión live de Soplos Linux</summary>
+  <summary xml:lang="fr">Écran de bienvenue de la session live de Soplos Linux</summary>
+  <summary xml:lang="pt">Ecrã de boas-vindas da sessão live do Soplos Linux</summary>
+  <summary xml:lang="de">Willkommensbildschirm der Soplos-Linux-Live-Sitzung</summary>
+  <summary xml:lang="it">Schermata di benvenuto della sessione live di Soplos Linux</summary>
+  <summary xml:lang="ru">Экран приветствия live-сессии Soplos Linux</summary>
+  <summary xml:lang="ro">Ecranul de bun venit al sesiunii live Soplos Linux</summary>
+
+  <description>
+    <p>Soplos Welcome Live is the first thing you see in the Soplos Linux live session. Install Soplos, repair a system you already have without knowing any command, partition disks and change the language and keyboard of the session.</p>
+    <p xml:lang="es">Soplos Welcome Live es lo primero que ves en la sesión live de Soplos Linux. Instala Soplos, repara un sistema que ya tengas sin saber ningún comando, particiona discos y cambia el idioma y el teclado de la sesión.</p>
+    <p xml:lang="fr">Soplos Welcome Live est la première chose que vous voyez dans la session live de Soplos Linux. Installez Soplos, réparez un système que vous avez déjà sans connaître aucune commande, partitionnez des disques et changez la langue et le clavier de la session.</p>
+    <p xml:lang="de">Soplos Welcome Live ist das Erste, was du in der Live-Sitzung von Soplos Linux siehst. Installiere Soplos, repariere ein vorhandenes System ohne einen einzigen Befehl zu kennen, partitioniere Festplatten und ändere Sprache und Tastatur der Sitzung.</p>
+    <p xml:lang="pt">O Soplos Welcome Live é a primeira coisa que vê na sessão live do Soplos Linux. Instale o Soplos, repare um sistema que já tenha sem saber nenhum comando, particione discos e altere o idioma e o teclado da sessão.</p>
+    <p xml:lang="it">Soplos Welcome Live è la prima cosa che vedi nella sessione live di Soplos Linux. Installa Soplos, ripara un sistema che hai già senza conoscere alcun comando, partiziona i dischi e cambia la lingua e la tastiera della sessione.</p>
+    <p xml:lang="ro">Soplos Welcome Live este primul lucru pe care îl vezi în sesiunea live Soplos Linux. Instalează Soplos, repară un sistem pe care îl ai deja fără să știi nicio comandă, partiționează discuri și schimbă limba și tastatura sesiunii.</p>
+    <p xml:lang="ru">Soplos Welcome Live — первое, что вы видите в live-сессии Soplos Linux. Установите Soplos, почините уже установленную систему, не зная ни одной команды, разметьте диски и измените язык и клавиатуру сессии.</p>
+    <ul>
+      <li>Works on Xfce (Tyron), Plasma (Tyson) and GNOME (Boro), on X11 and Wayland</li>
+      <li xml:lang="es">Funciona en Xfce (Tyron), Plasma (Tyson) y GNOME (Boro), con X11 y Wayland</li>
+      <li xml:lang="fr">Fonctionne sur Xfce (Tyron), Plasma (Tyson) et GNOME (Boro), avec X11 et Wayland</li>
+      <li xml:lang="de">Läuft unter Xfce (Tyron), Plasma (Tyson) und GNOME (Boro), mit X11 und Wayland</li>
+      <li xml:lang="pt">Funciona em Xfce (Tyron), Plasma (Tyson) e GNOME (Boro), com X11 e Wayland</li>
+      <li xml:lang="it">Funziona su Xfce (Tyron), Plasma (Tyson) e GNOME (Boro), con X11 e Wayland</li>
+      <li xml:lang="ro">Funcționează pe Xfce (Tyron), Plasma (Tyson) și GNOME (Boro), cu X11 și Wayland</li>
+      <li xml:lang="ru">Работает в Xfce (Tyron), Plasma (Tyson) и GNOME (Boro), с X11 и Wayland</li>
+      <li>Simple rescue: the computer does not start, a forgotten password, a failed update</li>
+      <li xml:lang="es">Rescate sencillo: el equipo no arranca, una contraseña olvidada, una actualización fallida</li>
+      <li xml:lang="fr">Secours simple : l'ordinateur ne démarre pas, un mot de passe oublié, une mise à jour qui a échoué</li>
+      <li xml:lang="de">Einfache Rettung: der Computer startet nicht, ein vergessenes Passwort, ein fehlgeschlagenes Update</li>
+      <li xml:lang="pt">Resgate simples: o computador não arranca, uma palavra-passe esquecida, uma atualização falhada</li>
+      <li xml:lang="it">Ripristino semplice: il computer non si avvia, una password dimenticata, un aggiornamento fallito</li>
+      <li xml:lang="ro">Salvare simplă: computerul nu pornește, o parolă uitată, o actualizare eșuată</li>
+      <li xml:lang="ru">Простое восстановление: компьютер не запускается, забытый пароль, неудачное обновление</li>
+      <li>Finds the installed systems by itself, including BTRFS subvolumes</li>
+      <li xml:lang="es">Encuentra solo los sistemas instalados, incluidos los subvolúmenes BTRFS</li>
+      <li xml:lang="fr">Trouve tout seul les systèmes installés, sous-volumes BTRFS compris</li>
+      <li xml:lang="de">Findet installierte Systeme selbst, einschließlich BTRFS-Subvolumes</li>
+      <li xml:lang="pt">Encontra sozinho os sistemas instalados, incluindo os subvolumes BTRFS</li>
+      <li xml:lang="it">Trova da solo i sistemi installati, compresi i sottovolumi BTRFS</li>
+      <li xml:lang="ro">Găsește singur sistemele instalate, inclusiv subvolumele BTRFS</li>
+      <li xml:lang="ru">Сам находит установленные системы, включая подтома BTRFS</li>
+      <li>Language and keyboard change with automatic migration of the user folders</li>
+      <li xml:lang="es">Cambio de idioma y teclado con migración automática de las carpetas del usuario</li>
+      <li xml:lang="fr">Changement de langue et de clavier avec migration automatique des dossiers de l'utilisateur</li>
+      <li xml:lang="de">Wechsel von Sprache und Tastatur mit automatischer Migration der Benutzerordner</li>
+      <li xml:lang="pt">Alteração do idioma e do teclado com migração automática das pastas do utilizador</li>
+      <li xml:lang="it">Cambio di lingua e tastiera con migrazione automatica delle cartelle dell'utente</li>
+      <li xml:lang="ro">Schimbarea limbii și a tastaturii cu migrarea automată a folderelor utilizatorului</li>
+      <li xml:lang="ru">Смена языка и клавиатуры с автоматическим переносом папок пользователя</li>
+      <li>Available in 8 languages (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="es">Disponible en 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="fr">Disponible en 8 langues (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="de">In 8 Sprachen verfügbar (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="pt">Disponível em 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="it">Disponibile in 8 lingue (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="ro">Disponibil în 8 limbi (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+      <li xml:lang="ru">Доступно на 8 языках (ES, EN, FR, PT, DE, IT, RU, RO)</li>
+    </ul>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Utility</category>
+  </categories>
+
+  <keywords>
+    <keyword>welcome</keyword>
+    <keyword>live</keyword>
+    <keyword>install</keyword>
+    <keyword>rescue</keyword>
+    <keyword>chroot</keyword>
+    <keyword>soplos</keyword>
+    <keyword xml:lang="es">bienvenida</keyword>
+    <keyword xml:lang="es">instalar</keyword>
+    <keyword xml:lang="es">rescate</keyword>
+    <keyword xml:lang="fr">bienvenue</keyword>
+    <keyword xml:lang="fr">installer</keyword>
+    <keyword xml:lang="fr">secours</keyword>
+    <keyword xml:lang="pt">boas-vindas</keyword>
+    <keyword xml:lang="pt">instalar</keyword>
+    <keyword xml:lang="pt">resgate</keyword>
+    <keyword xml:lang="de">willkommen</keyword>
+    <keyword xml:lang="de">installation</keyword>
+    <keyword xml:lang="de">rettung</keyword>
+    <keyword xml:lang="it">benvenuto</keyword>
+    <keyword xml:lang="it">installare</keyword>
+    <keyword xml:lang="it">ripristino</keyword>
+    <keyword xml:lang="ru">приветствие</keyword>
+    <keyword xml:lang="ru">установка</keyword>
+    <keyword xml:lang="ru">восстановление</keyword>
+    <keyword xml:lang="ro">bun venit</keyword>
+    <keyword xml:lang="ro">instalare</keyword>
+    <keyword xml:lang="ro">salvare</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-welcome-live.desktop</launchable>
+
+  <provides>
+    <binary>soplos-welcome-live</binary>
+  </provides>
+
+  <url type="homepage">https://soplos.org</url>
+  <url type="bugtracker">https://github.com/SoplosLinux/soplos-welcome-live-3.0/issues</url>
+  <url type="donation">https://soplos.org/community/donate/</url>
+  <url type="contact">https://soplos.org/wiki/contact/</url>
+
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+    <url type="homepage">https://soplos.org</url>
+  </developer>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Home: the edition, the hardware and the three things you can do</caption>
+      <caption xml:lang="es">Inicio: la edición, el hardware y las tres cosas que puedes hacer</caption>
+      <caption xml:lang="fr">Accueil : l'édition, le matériel et les trois choses que vous pouvez faire</caption>
+      <caption xml:lang="de">Start: die Edition, die Hardware und die drei Dinge, die du tun kannst</caption>
+      <caption xml:lang="pt">Início: a edição, o hardware e as três coisas que pode fazer</caption>
+      <caption xml:lang="it">Home: l'edizione, l'hardware e le tre cose che puoi fare</caption>
+      <caption xml:lang="ro">Acasă: ediția, hardware-ul și cele trei lucruri pe care le poți face</caption>
+      <caption xml:lang="ru">Главная: выпуск, оборудование и три действия на выбор</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Language and keyboard: the language, the region and the layout of the session</caption>
+      <caption xml:lang="es">Idioma y teclado: el idioma, la región y la distribución de la sesión</caption>
+      <caption xml:lang="fr">Langue et clavier : la langue, la région et la disposition de la session</caption>
+      <caption xml:lang="de">Sprache und Tastatur: die Sprache, die Region und das Layout der Sitzung</caption>
+      <caption xml:lang="pt">Idioma e teclado: o idioma, a região e a disposição da sessão</caption>
+      <caption xml:lang="it">Lingua e tastiera: la lingua, la regione e la disposizione della sessione</caption>
+      <caption xml:lang="ro">Limbă și tastatură: limba, regiunea și aranjarea sesiunii</caption>
+      <caption xml:lang="ru">Язык и клавиатура: язык, регион и раскладка сессии</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Install: what to check before starting the installer</caption>
+      <caption xml:lang="es">Instalar: qué comprobar antes de iniciar el instalador</caption>
+      <caption xml:lang="fr">Installer : ce qu'il faut vérifier avant de lancer l'installateur</caption>
+      <caption xml:lang="de">Installieren: was vor dem Start des Installationsprogramms zu prüfen ist</caption>
+      <caption xml:lang="pt">Instalar: o que verificar antes de iniciar o instalador</caption>
+      <caption xml:lang="it">Installa: cosa controllare prima di avviare il programma di installazione</caption>
+      <caption xml:lang="ro">Instalare: ce să verifici înainte de a porni programul de instalare</caption>
+      <caption xml:lang="ru">Установка: что проверить перед запуском установщика</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Rescue: say what happened, in plain words</caption>
+      <caption xml:lang="es">Rescate: di qué ha pasado, con palabras normales</caption>
+      <caption xml:lang="fr">Secours : dites ce qui s'est passé, avec des mots simples</caption>
+      <caption xml:lang="de">Rettung: sag, was passiert ist, in einfachen Worten</caption>
+      <caption xml:lang="pt">Resgate: diga o que aconteceu, em palavras simples</caption>
+      <caption xml:lang="it">Ripristino: di' cosa è successo, con parole semplici</caption>
+      <caption xml:lang="ro">Salvare: spune ce s-a întâmplat, în cuvinte simple</caption>
+      <caption xml:lang="ru">Восстановление: опишите, что случилось, простыми словами</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot05.png</image>
+      <caption>Rescue: the installed system found by itself</caption>
+      <caption xml:lang="es">Rescate: el sistema instalado encontrado por sí solo</caption>
+      <caption xml:lang="fr">Secours : le système installé trouvé tout seul</caption>
+      <caption xml:lang="de">Rettung: das installierte System selbst gefunden</caption>
+      <caption xml:lang="pt">Resgate: o sistema instalado encontrado sozinho</caption>
+      <caption xml:lang="it">Ripristino: il sistema installato trovato da solo</caption>
+      <caption xml:lang="ro">Salvare: sistemul instalat găsit singur</caption>
+      <caption xml:lang="ru">Восстановление: установленная система найдена сама</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot06.png</image>
+      <caption>Rescue: the repair, step by step</caption>
+      <caption xml:lang="es">Rescate: la reparación, paso a paso</caption>
+      <caption xml:lang="fr">Secours : la réparation, étape par étape</caption>
+      <caption xml:lang="de">Rettung: die Reparatur, Schritt für Schritt</caption>
+      <caption xml:lang="pt">Resgate: a reparação, passo a passo</caption>
+      <caption xml:lang="it">Ripristino: la riparazione, passo dopo passo</caption>
+      <caption xml:lang="ro">Salvare: repararea, pas cu pas</caption>
+      <caption xml:lang="ru">Восстановление: починка шаг за шагом</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot07.png</image>
+      <caption>Rescue: done, and the computer can start again</caption>
+      <caption xml:lang="es">Rescate: listo, y el equipo puede arrancar de nuevo</caption>
+      <caption xml:lang="fr">Secours : terminé, et l'ordinateur peut redémarrer</caption>
+      <caption xml:lang="de">Rettung: fertig, und der Rechner kann wieder starten</caption>
+      <caption xml:lang="pt">Resgate: concluído, e o computador pode arrancar de novo</caption>
+      <caption xml:lang="it">Ripristino: fatto, e il computer può riavviarsi</caption>
+      <caption xml:lang="ro">Salvare: gata, iar calculatorul poate porni din nou</caption>
+      <caption xml:lang="ru">Восстановление: готово, компьютер снова загрузится</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-live-3.0/main/src-tauri/resources/screenshots/screenshot08.png</image>
+      <caption>Tools: GParted, the hardware, the screen resolution and NumLock</caption>
+      <caption xml:lang="es">Herramientas: GParted, el hardware, la resolución de pantalla y NumLock</caption>
+      <caption xml:lang="fr">Outils : GParted, le matériel, la résolution de l'écran et NumLock</caption>
+      <caption xml:lang="de">Werkzeuge: GParted, die Hardware, die Bildschirmauflösung und NumLock</caption>
+      <caption xml:lang="pt">Ferramentas: GParted, o hardware, a resolução do ecrã e NumLock</caption>
+      <caption xml:lang="it">Strumenti: GParted, l'hardware, la risoluzione dello schermo e NumLock</caption>
+      <caption xml:lang="ro">Instrumente: GParted, hardware-ul, rezoluția ecranului și NumLock</caption>
+      <caption xml:lang="ru">Инструменты: GParted, оборудование, разрешение экрана и NumLock</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0-2" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>The Home page has a thick banner across the top of the window, as the cover of Soplos ISO Builder 3.0, and the other pages have a thin banner with the image centered.</p>
+        <p xml:lang="es">La página de inicio tiene una cabecera gruesa en la parte superior de la ventana, como la portada de Soplos ISO Builder 3.0, y las demás páginas tienen una cabecera fina con la imagen centrada.</p>
+        <p xml:lang="fr">La page d'accueil a une bannière épaisse en haut de la fenêtre, comme la couverture de Soplos ISO Builder 3.0, et les autres pages ont une bannière fine avec l'image centrée.</p>
+        <p xml:lang="pt">A página inicial tem uma faixa grossa no topo da janela, como a capa do Soplos ISO Builder 3.0, e as outras páginas têm uma faixa fina com a imagem centrada.</p>
+        <p xml:lang="de">Die Startseite hat oben im Fenster ein dickes Banner wie das Titelbild von Soplos ISO Builder 3.0, und die übrigen Seiten haben ein dünnes Banner mit zentriertem Bild.</p>
+        <p xml:lang="it">La pagina iniziale ha un banner spesso in cima alla finestra, come la copertina di Soplos ISO Builder 3.0, e le altre pagine hanno un banner sottile con l'immagine centrata.</p>
+        <p xml:lang="ru">На главной странице вверху окна толстый баннер, как на обложке Soplos ISO Builder 3.0, а на остальных страницах тонкий баннер с изображением по центру.</p>
+        <p xml:lang="ro">Pagina de start are un banner gros în partea de sus a ferestrei, ca prima pagină din Soplos ISO Builder 3.0, iar celelalte pagini au un banner subțire cu imaginea centrată.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+          <li>Changed: the Home page has a thick banner with the logo, the title, the edition, the text and the buttons inside it, and the cards of the system and the links below.</li>
+          <li xml:lang="es">Cambiado: la página de inicio tiene una cabecera gruesa con el logotipo, el título, la edición, el texto y los botones dentro, y debajo las tarjetas del sistema y los enlaces.</li>
+          <li xml:lang="fr">Modifié : la page d'accueil a une bannière épaisse contenant le logo, le titre, l'édition, le texte et les boutons, avec les cartes du système et les liens en dessous.</li>
+          <li xml:lang="pt">Alterado: a página inicial tem uma faixa grossa com o logótipo, o título, a edição, o texto e os botões dentro, e por baixo os cartões do sistema e as ligações.</li>
+          <li xml:lang="de">Geändert: Die Startseite hat ein dickes Banner mit Logo, Titel, Edition, Text und Schaltflächen darin, darunter die Karten des Systems und die Links.</li>
+          <li xml:lang="it">Modificato: la pagina iniziale ha un banner spesso con il logo, il titolo, l'edizione, il testo e i pulsanti al suo interno, e sotto le schede del sistema e i link.</li>
+          <li xml:lang="ru">Изменено: на главной странице толстый баннер с логотипом, заголовком, редакцией, текстом и кнопками внутри, а ниже карточки системы и ссылки.</li>
+          <li xml:lang="ro">Modificat: pagina de start are un banner gros cu sigla, titlul, ediția, textul și butoanele înăuntru, iar dedesubt cardurile sistemului și linkurile.</li>
+          <li>Changed: the other pages have a thin banner, and the image of the banners is centered.</li>
+          <li xml:lang="es">Cambiado: las demás páginas tienen una cabecera fina y la imagen de las cabeceras está centrada.</li>
+          <li xml:lang="fr">Modifié : les autres pages ont une bannière fine et l'image des bannières est centrée.</li>
+          <li xml:lang="pt">Alterado: as outras páginas têm uma faixa fina e a imagem das faixas está centrada.</li>
+          <li xml:lang="de">Geändert: Die übrigen Seiten haben ein dünnes Banner, und das Bild der Banner ist zentriert.</li>
+          <li xml:lang="it">Modificato: le altre pagine hanno un banner sottile e l'immagine dei banner è centrata.</li>
+          <li xml:lang="ru">Изменено: на остальных страницах тонкий баннер, а изображение баннеров расположено по центру.</li>
+          <li xml:lang="ro">Modificat: celelalte pagini au un banner subțire, iar imaginea bannerelor este centrată.</li>
+          <li>Changed: new screenshots.</li>
+          <li xml:lang="es">Cambiado: nuevas capturas de pantalla.</li>
+          <li xml:lang="fr">Modifié : nouvelles captures d'écran.</li>
+          <li xml:lang="pt">Alterado: novas capturas de ecrã.</li>
+          <li xml:lang="de">Geändert: neue Bildschirmfotos.</li>
+          <li xml:lang="it">Modificato: nuovi screenshot.</li>
+          <li xml:lang="ru">Изменено: новые снимки экрана.</li>
+          <li xml:lang="ro">Modificat: capturi de ecran noi.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-11-17">
+      <description>
+        <p>First stable release. The Language page comes right after Home in the sidebar.</p>
+      </description>
+    </release>
+    <release version="3.0.0-3-beta" date="2026-11-14">
+      <description>
+        <p>The language switcher at the bottom of the sidebar changes the language of the system, as the Language page does, after a confirmation, and not only the language of the window.</p>
+      </description>
+    </release>
+    <release version="3.0.0-2-beta" date="2026-11-14">
+      <description>
+        <p>Install launches Soplos Linux Installer, the new installer of Soplos, instead of Calamares. The rescue repairs the boot loader the system has, GRUB, Limine or systemd-boot, and rebuilds the start files so systemd-boot gets them too. Turning NumLock off in the tools works with the new installer.</p>
+      </description>
+    </release>
+    <release version="3.0.0-1-beta" date="2026-11-08">
+      <description>
+        <p>The Install page checks the connection to the Soplos servers and the clock of the computer before the installer starts, because a missing connection or a wrong clock make it stop with error 100, and offers to fix the time. The Language and keyboard page has regions (Spain and Latin America, Brazil, Belgium, Austria, Australia and more) and keyboards for them. The Rescue page has a Help button that explains each option, and every page has a banner.</p>
+      </description>
+    </release>
+    <release version="3.0.0-beta" date="2026-11-05">
+      <description>
+        <p>First beta. The system rescue, the password change and the repair of the initramfs and GRUB work in a live session of Soplos Linux Tyson.</p>
+      </description>
+    </release>
+    <release version="3.0.0-2-alpha" date="2026-11-05">
+      <description>
+        <p>System rescue mounts the /boot, /boot/efi and /home partitions of the installed system again, and stops instead of repairing the wrong folder when /boot is not mounted.</p>
+      </description>
+    </release>
+    <release version="3.0.0-1-alpha" date="2026-11-04">
+      <description>
+        <p>The application metadata points to the installed launcher, and the manual page is the same in the project and in the package.</p>
+      </description>
+    </release>
+    <release version="3.0.0-alpha" date="2026-10-31">
+      <description>
+        <p>First alpha of the rewrite of Soplos Welcome Live, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend, with the layout of Soplos Welcome 3.0 and a simpler rescue. It has not yet been tested on real hardware.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>
