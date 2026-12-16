@@ -15,6 +15,495 @@ Description: Branding y recursos gráficos de SopLOS
  Este paquete contiene los archivos de branding y recursos gráficos
  para SopLOS Linux Sway.
 
+Package: btrfs-os-prober
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: os-prober, grub2-common, btrfs-progs, util-linux, coreutils
+Priority: optional
+Section: admin
+Filename: pool/main/b/btrfs-os-prober/btrfs-os-prober_1.0.0-1_all.deb
+Size: 5440
+SHA256: 9695a1b991da8c5d4416acd081c5cfc03893f0de23f790fbde4ffc739427a32e
+SHA1: b6d6884b106f36a3404698ab075943c843ce4b12
+MD5sum: aaa5ec23285f04d25dbfebddc701c460
+Description: btrfs subvolume detection for GRUB's os-prober on Soplos Linux
+ Soplos installers put the root filesystem in a "@" btrfs subvolume.
+ GRUB's own btrfs filesystem driver only exposes the volume's top level
+ (subvolid 5) to os-prober, so update-grub never finds /etc on another,
+ unmounted Soplos installation and silently leaves it out of the boot
+ menu unless its disk happens to already be mounted.
+ .
+ This package adds two grub.d scripts that mount the right subvolume
+ read-only around os-prober's own pass, and patches a bug in os-prober's
+ stock GRUB probe that otherwise reimports broken memtest86+ entries
+ from the other system's own grub.cfg.
+
+Package: future-soplos-cursors
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://github.com/SoplosLinux/future-soplos
+Priority: optional
+Section: x11
+Filename: pool/main/f/future-soplos-cursors/future-soplos-cursors_1.0.0-1_all.deb
+Size: 161608
+SHA256: 7af9e3dcbdc4de35fd7e3c07129306245d9d3a00fac98064a8f5178214b7dede
+SHA1: 063e93295a32cc044d49ec0e88e9ca7edab0d7a5
+MD5sum: d08aff8c4c954339998b2c2c445da26e
+Description: Future cursor theme in the Soplos Linux colors
+ The Future cursors recolored with the Soplos palette, installed in
+ /usr/share/icons/Future-cursors. The theme has a scalable SVG version, which
+ GNOME 51 needs, and the XCursor files for every other desktop.
+ .
+ It replaces the Future cursors of Soplos Linux and keeps their folder name,
+ so no setting has to change.
+ .
+ Based on Future cursors by yeyushengfan258, which is based on Capitaine
+ cursors.
+ Build date: 2026-11-29
+
+Package: ghostty
+Version: 1.4.0-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 31958
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.43), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.21.5), libgtk4-layer-shell0 (>= 1.0.2), libharfbuzz0b (>= 0.9.42), libonig5 (>= 6.9.5), libwayland-client0 (>= 1.9.91), libx11-6
+Conflicts: ghostty-tip
+Replaces: ghostty-tip
+Homepage: https://ghostty.org/
+Priority: optional
+Section: utils
+Filename: pool/main/g/ghostty/ghostty_1.4.0-1_amd64.deb
+Size: 17031448
+SHA256: fb300237757f81e78ecc79d7d0f255bc8b0f9d643d2b5cef84129303e93110ca
+SHA1: 03c8289bbe8492e81d80769a0925d8497b483d08
+MD5sum: 17855b2392bcd07b50d69594ba2aa312
+Description: Fast, feature-rich GPU-accelerated terminal emulator
+ Ghostty is a fast, feature-rich and cross-platform terminal emulator
+ that uses platform-native UI and GPU acceleration. On Linux it is built
+ on GTK4 and libadwaita.
+ .
+ This is the stable release build.
+
+Package: ghostty-tip
+Version: 1.4.1~dev.20261106-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 32032
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.43), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.21.5), libgtk4-layer-shell0 (>= 1.0.2), libharfbuzz0b (>= 0.9.42), libonig5 (>= 6.9.5), libwayland-client0 (>= 1.9.91), libx11-6
+Conflicts: ghostty
+Replaces: ghostty
+Homepage: https://ghostty.org/
+Priority: optional
+Section: utils
+Filename: pool/main/g/ghostty-tip/ghostty-tip_1.4.1~dev.20261106-1_amd64.deb
+Size: 17047420
+SHA256: cac99d718441501f1749872dcfa9b083dab0413d20cdd177174dcb66c4df384c
+SHA1: 695a6ac2ae2de491986c292fbd8869bbcdda384a
+MD5sum: f7a4aa195aa2077a2e18acea26533bf0
+Description: Nightly build of the Ghostty terminal emulator
+ Ghostty is a fast, feature-rich and cross-platform terminal emulator
+ that uses platform-native UI and GPU acceleration. On Linux it is built
+ on GTK4 and libadwaita.
+ .
+ Built from the upstream main branch at commit 8a5d14b. It tracks the latest development code and may be unstable. Install the stable ghostty package for a release build.
+
+Package: kora-soplos-icons
+Version: 1.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://github.com/SoplosLinux/kora-soplos-icons
+Priority: optional
+Section: x11
+Filename: pool/main/k/kora-soplos-icons/kora-soplos-icons_1.0.1_all.deb
+Size: 4886152
+SHA256: beaa28d01435d0bc705fb9b45520d978fe9d8ee30c1e7ef0ffa5acc709d9bb7d
+SHA1: 6b15b6173d287345f65b107d55202ca962342bd9
+MD5sum: f372c2e64c1b9c58b600ec4bc7b6d98f
+Description: Kora Soplos icon themes (dark and light) for Soplos Linux.
+ Icon themes for Soplos Linux based on the Kora icon theme and recolored
+ with the official Soplos palette. Two variants are installed in
+ /usr/share/icons: Kora Soplos Dark and Kora Soplos Light.
+ .
+ Based on Kora (https://github.com/bikass/kora). Soplos modifications by
+ Sergi Perich and Simnandez.
+ Build date: 2026-11-16
+
+Package: kuteditor
+Version: 2.75-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 16802
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), librnnoise0 (>= 0.2+ds), libsamplerate0 (>= 0.1.7), libstdc++6 (>= 11), libtag2 (>= 2.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), pipewire-jack, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qt-labs-platform, libqt6svg6
+Homepage: https://github.com/ernestoacostame/kuteditor
+Priority: optional
+Section: sound
+Filename: pool/main/k/kuteditor/kuteditor_2.75-1_amd64.deb
+Size: 3912088
+SHA256: c5a51b190553d425fdc759bc26d4354e36112f7c22fe5fe54be7b2138097f8bf
+SHA1: 00c2c540e0203bbdbc95b2144ad9dc80b2be9de9
+MD5sum: 2404e9d4cd48eca4b9cac4413e75ee26
+Description: Native podcast editor with multitrack audio and chapters
+ KutEditor is a Qt6/QML podcast editor with multitrack recording and
+ editing, a per-track effects chain (compressor, limiter, equaliser,
+ noise gate, de-esser, auto-duck), noise reduction through RNNoise and
+ DeepFilterNet, and Podcasting 2.0 chapter markers written as ID3v2
+ CHAP frames.
+ .
+ Audio input and output go through the JACK API, which PipeWire
+ implements, so no separate JACK server is required on a PipeWire
+ system.
+
+Package: limine
+Version: 12.11.1-0soplos1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 1308
+Depends: libc6 (>= 2.34)
+Homepage: https://github.com/Limine-Bootloader/Limine
+Priority: optional
+Section: admin
+Filename: pool/main/l/limine/limine_12.11.1-0soplos1_amd64.deb
+Size: 543240
+SHA256: 51d9088a0eedd6c658e324273fa483001a44125bad282a49f911422ff989e968
+SHA1: 1bef5838690616644aab99d79f6ae4e097d13cb3
+MD5sum: ab5f4f22b70e51cea8863851a42a373c
+Description: modern, advanced, portable, multiprotocol bootloader
+ Limine is a modern, advanced, portable, multiprotocol bootloader and boot
+ manager. It boots Linux and other kernels on UEFI and legacy BIOS systems
+ and reads its own files, its configuration and the kernels from FAT
+ partitions.
+ .
+ This package ships the limine host tool and the x86 BIOS, x86-64 UEFI and
+ IA-32 UEFI ports, unmodified from upstream. It does not install anything
+ to a disk by itself: the limine-soplos package installs Limine on the
+ boot disk and keeps its menu in step with the installed kernels.
+
+Package: limine-btrfs
+Version: 1.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: limine-soplos (>= 1.0.1), btrfs-progs, bash (>= 4.0), coreutils, util-linux, mount, inotify-tools
+Priority: optional
+Section: admin
+Filename: pool/main/l/limine-btrfs/limine-btrfs_1.0.1_all.deb
+Size: 5284
+SHA256: 44d70cebb660b27055cc3f4be283b9d01e11515c15242ec27fb0724184eca412
+SHA1: 311e4648c856b8ffd43a8fc9c22381f6d995a828
+MD5sum: d27c25208c912982052e58ad5eef2f4f
+Description: Btrfs snapshot boot entries for Limine on Soplos Linux
+ Automatically adds the most recent Btrfs snapshots from Timeshift or Snapper
+ to the Limine boot menu (under /Snapshots) and keeps their kernels and
+ initrds on the FAT partition so they can be booted even if the main kernel
+ is removed or broken.
+ .
+ Includes a background watcher (limine-btrfsd) that updates the Limine menu
+ whenever snapshots are created or deleted.
+
+Package: limine-soplos
+Version: 1.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: limine (>= 12), bash, coreutils, util-linux, mount, efibootmgr
+Recommends: os-prober
+Priority: optional
+Section: admin
+Filename: pool/main/l/limine-soplos/limine-soplos_1.0.1_all.deb
+Size: 11424
+SHA256: f667afc508a9f476c0bb187f781a944ea89bdb3b6ac7b926bcc674442d5eec70
+SHA1: a4be9a4d7a30cc2094077fbc15065c3e0c166659
+MD5sum: 6a13717a52f56ebac3ce3b9ac6ea2f88
+Description: Limine boot loader integration for Soplos Linux
+ Limine only reads FAT, so the kernels in /boot cannot be booted as they
+ are. This package keeps a copy of every installed kernel and its initrd
+ on the FAT partition Limine boots from, and writes limine.conf, whenever
+ a kernel is installed or removed or dracut rebuilds an initrd.
+ .
+ limine-install puts Limine on the boot disk (UEFI or BIOS) and
+ limine-update rewrites its menu: one entry per kernel with its recovery
+ mode, and the other systems found on the disks. The kernel command line
+ is read from /etc/kernel/cmdline and the settings from
+ /etc/default/limine. Nothing is changed on the disk until limine-install
+ is run.
+
+Package: scx-loader
+Version: 1.2.0-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 7530
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, polkitd
+Recommends: scx-scheds
+Homepage: https://github.com/sched-ext/scx-loader
+Priority: optional
+Section: admin
+Filename: pool/main/s/scx-loader/scx-loader_1.2.0-1_amd64.deb
+Size: 1514060
+SHA256: 76d8b39cc6361c672d5bf5862a77ec0f2e406a2615938a2c4fad59b8f3e481a0
+SHA1: f0c993c3ad010415ba7507c0b8025bae4768b09f
+MD5sum: c7a5fe030d48df45ed9364c2f7c15f88
+Description: D-Bus loader of sched_ext schedulers
+ scx_loader is a system service that starts, switches and stops the
+ schedulers of sched_ext on request, over D-Bus (org.scx.Loader), with a
+ mode for each one (auto, gaming, power saving, low latency, server). It is
+ what Soplos Gaming Panel uses to give each game its scheduler and to put the
+ previous one back when the game ends.
+ .
+ It also brings scxctl, to do the same from a terminal. scxtui comes with
+ scx-scheds.
+ .
+ Starting or switching a scheduler asks for the password of an
+ administrator (polkit action org.scx.loader.manage-schedulers). The service
+ starts on demand, when something asks for it on the bus.
+
+Package: scx-scheds
+Version: 1.1.5-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 188251
+Depends: libc6 (>= 2.39), libelf1t64 (>= 0.144), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.2.3.4)
+Recommends: scx-loader
+Breaks: scx-loader (<< 1.2.0)
+Replaces: scx-loader (<< 1.2.0)
+Homepage: https://github.com/sched-ext/scx
+Priority: optional
+Section: kernel
+Filename: pool/main/s/scx-scheds/scx-scheds_1.1.5-1_amd64.deb
+Size: 28802340
+SHA256: 2f171bad8f10c93e42f450380f3f48cd79e35952268ca1f2b5a4c26b993597ce
+SHA1: f2b3f9b0fb94c890e7af18c8602f488fac8eebd8
+MD5sum: 698a74bd3b4bdc00400bc42db1e1f8bc
+Description: sched_ext schedulers and tools
+ Schedulers for sched_ext, the extensible scheduling class of the Linux
+ kernel: programs that replace the scheduler of the kernel while they run
+ and give it back when they stop. They need a kernel built with sched_ext
+ (CONFIG_SCHED_CLASS_EXT), such as the gaming kernels of Soplos Linux.
+ .
+ Schedulers: scx_beerland, scx_bpfland, scx_cake, scx_chaos, scx_cosmos,
+ scx_eevdf, scx_flash, scx_forge, scx_lavd, scx_layered, scx_mitosis,
+ scx_p2dq, scx_pandemonium and scx_rusty.
+ Experimental: scx_flow, scx_mavd, scx_mlfq, scx_nitosis, scx_panda,
+ scx_rburst, scx_reevdf, scx_rlocal, scx_rvtime and scx_tickless.
+ scx_chaos is made to bring out race conditions, for testing, and is not
+ meant for daily use.
+ .
+ Tools: scxtop, scx_characterize, scx-forge-agent, scxcli and scxtui.
+ .
+ scx-loader starts and switches them over D-Bus, which is what Soplos
+ Gaming Panel uses.
+
+Package: soplos-appimage-manager
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 8275
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: p7zip-full, binutils, desktop-file-utils, libgtk-3-bin
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-appimage-manager/soplos-appimage-manager_3.0.0-1_amd64.deb
+Size: 4107964
+SHA256: 13f9294e6ca413a66218ca7908819990b696593a411ab5f752354a15b09bf3fe
+SHA1: 0bdb92a328fe8e94daec9144b2d6ba11db267521
+MD5sum: 102551fbf10dd3dc070302fcd6c0ffc0
+Description: Manage and integrate AppImage applications
+ Integrates AppImage applications into the Soplos Linux desktop. Moves AppImages to ~/AppImages/, extracts icons and metadata, creates .desktop entries, and checks GitHub, GitLab and Codeberg for updates.
+
+Package: soplos-debug
+Version: 1.0.0-3
+Architecture: all
+Depends: bash (>= 5.0), coreutils, util-linux, pciutils, usbutils, dmidecode, pkexec, polkitd
+Recommends: smartmontools, efibootmgr, mokutil, lm-sensors, network-manager, btrfs-progs
+Suggests: vulkan-tools, mesa-utils-extra, dkms
+Maintainer: Sergi Perich <info@soploslinux.com>
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-debug/soplos-debug_1.0.0-3_all.deb
+Size: 23044
+SHA256: fc305fd9156c031d25c88a95320df33e8c6bd2a01b0585d678037a95122b1897
+SHA1: eb07802f28cb08c4e4cbbb6db4e1c40e05ae70fa
+MD5sum: ba7c6748e35ca30bd8e3c42e5a1b79d0
+Description: Informe de diagnóstico del sistema para Soplos Linux
+ Recoge un retrato completo del hardware de la máquina y de sus fallos en un
+ único archivo de texto que el usuario puede adjuntar a una petición de soporte.
+ .
+ Está pensado para el caso en que todavía nadie sabe qué está roto: en lugar de
+ responder a una pregunta concreta, informa de qué hardware hay, qué controlador
+ ha cargado el núcleo para cada dispositivo y qué ha fallado. El informe empieza
+ con la lista de anomalías detectadas, de modo que puede valorarse de un vistazo
+ sin necesidad de leer el resto.
+ .
+ Cubre placa base y BIOS, CPU, memoria, almacenamiento con estado SMART, el árbol
+ completo de dispositivos PCI y USB, firmware ausente, errores del núcleo,
+ gráficos, red, sonido, energía y temperaturas, arranque y paquetes. En una sesión
+ live recoge además el registro de Calamares.
+ .
+ Los datos personales (direcciones MAC, nombres de redes inalámbricas, números de
+ serie y ruta personal del usuario) se enmascaran antes de escribir el archivo,
+ porque estos informes acaban compartiéndose en canales públicos. No se envía
+ nada a ningún sitio.
+
+Package: soplos-gaming-panel
+Version: 3.0.0-3
+Architecture: amd64
+Installed-Size: 9882
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pciutils, x11-utils, xdotool, wmctrl, libgtk-layer-shell0, scx-loader, scx-scheds, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: gamemode, mangohud, pkexec
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-gaming-panel/soplos-gaming-panel_3.0.0-3_amd64.deb
+Size: 5222830
+SHA256: e32c9b1dbc346f2eb6430e0eb945b86791cb2a93daa3de03b709db031094e3e6
+SHA1: 91dda8171def0f2e2421579716dbc51d63153a7b
+MD5sum: 3d494890cf503f8723a9c030e47b45c8
+Description: Live gaming companion for Soplos Linux
+ Control GameMode while playing, read and write the configuration of MangoHud, watch the use of the machine and open the games of Steam, Lutris and Heroic, from a small overlay drawn over the game.
+
+Package: soplos-grub-editor
+Version: 3.0.0-3
+Architecture: amd64
+Installed-Size: 7406
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, grub-common | grub2-common, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: os-prober
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-grub-editor/soplos-grub-editor_3.0.0-3_amd64.deb
+Size: 3792580
+SHA256: c066fbfe1d03dbda8c54b0979d6c962f3aca7548a274163c7e5b38b175fdeb57
+SHA1: f3e8dcedcadcf3b444fe65bf231e703db36afe25
+MD5sum: 835523fa745a4785164093d178a08ac6
+Description: Graphical editor for the GRUB boot loader of Soplos Linux
+ Configure the GRUB2 boot loader of Soplos Linux: default entry and timeout, kernel parameters, custom boot entries, themes, backgrounds, colors and fonts.
+
+Package: soplos-icons
+Version: 1.0.0-8
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://github.com/SoplosLinux/soplos-icons
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-icons/soplos-icons_1.0.0-8_all.deb
+Size: 421916
+SHA256: dc6707960142c440d014805d94c6639864c145dfe15aa6f7b988534aa1596fb8
+SHA1: d98b234ed4228c8745326d1bbb51aa5cd7084c6a
+MD5sum: c9b194e4544189fdfe80cf4f7c52ee35
+Description: Soplos Icons, the original icon theme of Soplos Linux
+ An original SVG icon theme in amber, orange, red and graphite, installed in
+ /usr/share/icons/Soplos. It depends on no other package. Icons it does not
+ have are looked for in the Adwaita, Breeze and hicolor themes, when they are
+ installed.
+ .
+ Artwork by Sergi Perich and Juanjo Menent.
+ Build date: 2026-12-12
+
+Package: soplos-kernel-installer
+Version: 3.0.0-8
+Architecture: amd64
+Installed-Size: 7533
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, apt, curl, gpg, pciutils, util-linux, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: mokutil, openssl, sbsigntool, efibootmgr
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0-8_amd64.deb
+Size: 3557138
+SHA256: 722a7cae3d7efd4f346db9d2ee9ecb9fcdaef07ef79bed8759b62e2b9de2c5e9
+SHA1: 7642440565c8c38f07f0aa13538fe7a795a6c7b9
+MD5sum: c9af8ea75738f485b11eda564fd57ad6
+Description: Build and install Linux kernels on Soplos Linux
+ Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
+
+Package: soplos-limine-editor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6460
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, limine-soplos (>= 1.0.1), libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-limine-editor/soplos-limine-editor_3.0.0_amd64.deb
+Size: 2904798
+SHA256: ae18d4785893fa11055a132eed112ee3db06ec531d1240f6a5385ea97533df8e
+SHA1: 39752611a4cc6cc698d6d37c748c48d621b68270
+MD5sum: 029543946e87fe2aa17c5bc75f8a7850
+Description: Graphical editor for the Limine boot loader of Soplos Linux
+ Configure the Limine boot menu of Soplos Linux: timeout and default entry, kernel parameters, custom entries, background and colors.
+
+Package: soplos-limine-theme
+Version: 2.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: limine-soplos
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-limine-theme/soplos-limine-theme_2.0.1_all.deb
+Size: 73584
+SHA256: 1ebec8e190e909d5d8e44bce9a1a1c0bd83e9b588b3ef01f9bf3f9e177d94752
+SHA1: a09d76d5fd43f9dcfe2d17012d78ebb38a8ffa2a
+MD5sum: 756b7b954d3f1dac68207a09e6c9c1db
+Description: Soplos Linux look for the Limine boot menu
+ The background and the colours of the Soplos GRUB theme for the Limine
+ boot menu. limine-soplos reads them from /etc/limine-soplos/theme.conf
+ and copies the background to the FAT partition Limine boots from.
+
+Package: soplos-linux-installer
+Version: 3.0.1
+Architecture: amd64
+Installed-Size: 16263
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1_amd64.deb
+Size: 12473376
+SHA256: 1508855844fcf6a7252678dddb9a10b16df82307993e93316906591ef622c56c
+SHA1: 4feb2ba647c522273a3b018af6fc8ae71dd12ffd
+MD5sum: b152f79131cd68cdda630285ed83c864
+Description: Installer of Soplos Linux
+ The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
+
+Package: soplos-panel
+Version: 3.0.0-2
+Architecture: amd64
+Installed-Size: 12629
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, apt, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-panel/soplos-panel_3.0.0-2_amd64.deb
+Size: 9081660
+SHA256: 1d94fd43d7c68fe4eb05e63797d5f8f66247b51bf4a261deabdc90f1d95f0ca2
+SHA1: 83e35d010d4736f6344c39832c597141a4a00c58
+MD5sum: 92bc2243ac44a7031827781c9f89b260
+Description: The applications of Soplos Linux in one place
+ Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.
+
+Package: soplos-plymouth-manager
+Version: 3.0.0-2
+Architecture: amd64
+Installed-Size: 6844
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, plymouth, plymouth-x11, dracut | initramfs-tools, xserver-xephyr, xterm, xdotool, x11-xserver-utils, scrot | imagemagick, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-plymouth-manager/soplos-plymouth-manager_3.0.0-2_amd64.deb
+Size: 3241944
+SHA256: c38d5a3d20b1cb0032f59ec7a01f35cb67d53e99fc96f7daa82c2b4249888b38
+SHA1: d0591f77bacaf564346bdfc840a032ce3f6bc12c
+MD5sum: ca81756b5be1b485dce4d90b0d2bf7ad
+Description: Plymouth boot splash theme manager for Soplos Linux
+ Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
+
 Package: soplos-release
 Version: 1.0.1-5
 Architecture: all
@@ -36,6 +525,41 @@ Essential: yes
 Replaces: base-files
 Depends: fonts-noto-color-emoji
 Recommends: branding-soplos (>= 0.0.1), soplos-grub-theme (>= 0.0.1), soplos-plymouth-theme (>= 0.0.1), soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
+
+Package: soplos-repo-selector
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 8552
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, gnupg, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: curl, wget
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-repo-selector/soplos-repo-selector_3.0.0-1_amd64.deb
+Size: 4356140
+SHA256: af54b306135154191305a246a2477c7c8fdc201c7e7f7ef68ca160f585e16a36
+SHA1: 7b2ae0d00a92121d483fe13f7f250d0066e20934
+MD5sum: 39cc1038bcf9239c89ba2619c0f970c1
+Description: Advanced APT repository manager for Soplos Linux
+ Manage, optimize and configure APT software repositories for Soplos Linux: enable/disable repos, modernize legacy .list files to DEB822 .sources, find the fastest mirrors, and manage GPG signing keys.
+
+Package: soplos-store
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 10218
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, fwupd, appstream, packagekit, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-store/soplos-store_3.0.0-1_amd64.deb
+Size: 5543188
+SHA256: 6bc3eca791129df0184e5a22a6636c6f93a1499336d152cdb05be5a1367b9f14
+SHA1: fde6129028728f0537450b214dc39bd01956739f
+MD5sum: 0ab7452eb2c3ccf7f2b6a9a05f9e9d6d
+Description: Software store for Soplos Linux
+ Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
 Package: soplos-sway-config
 Version: 0.0.1
@@ -77,6 +601,84 @@ Description: Soplos Linux Sway login screen (greetd greeter)
  Installing greetd makes it the default display manager from the next boot.
  The configuration of greetd is installed in /etc/greetd, and the original
  files are kept as *.soplos-orig and restored when this package is removed.
+
+Package: soplos-sys-cleaner
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 15301
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, apt, dpkg, systemd, pciutils, usbutils, kmod, dracut | initramfs-tools, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-sys-cleaner/soplos-sys-cleaner_3.0.0-1_amd64.deb
+Size: 7391476
+SHA256: 4d19cd5ac2ba53a28fc58d59d72437d86133664a10ceeab11d972a98e5e1abc1
+SHA1: 99635570526b6ac01f960f2dd7910ead88beb19e
+MD5sum: 83e666d20123d3fbf9e149a9f744a703
+Description: System cleaner and maintenance tool for Soplos Linux
+ Scans and cleans APT cache, old kernels, unused drivers and firmware, orphaned packages, logs, temporary files, Flatpak/Snap leftovers and more, with a clear preview before anything is removed.
+
+Package: soplos-system-service
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 7694
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, systemd, apt, dpkg, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: logcheck-database
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-system-service/soplos-system-service_3.0.0-1_amd64.deb
+Size: 4342760
+SHA256: 8dd52fb71a2cb06d143be00f5789e9069e8bc414a7b7b4879439cfc9061ca4bf
+SHA1: 490aca95a138e953ba2539b2d0e485bacfeb8826
+MD5sum: b96592b0bdf9340972c05e451f0d2e36
+Description: Systemd service manager for Soplos Linux
+ Control, enable and inspect the systemd services and timers of the computer, read the system and per-service logs, see what slows the boot down, and diagnose and repair what is broken, with a history of every change that can be undone.
+
+Package: soplos-systemd-boot-editor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6427
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, systemd-boot, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sbsigntool
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-systemd-boot-editor/soplos-systemd-boot-editor_3.0.0_amd64.deb
+Size: 2895984
+SHA256: fde902f6da630b1719bb3b10d6dcb33c79c437a44154306f257f1477dcd0fe80
+SHA1: 60f275bce711f79b4ca37bc17f6356367a1d8bd9
+MD5sum: 1b9a3821e06a02fe8888a4dbf534d411
+Description: Graphical editor for systemd-boot on Soplos Linux
+ Configure systemd-boot on Soplos Linux: timeout and default entry, console size, kernel parameters and your own boot entries.
+
+Package: soplos-vmware-modules
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 24
+Depends: make, gcc, tar, kmod, coreutils
+Priority: optional
+Section: misc
+Filename: pool/main/s/soplos-vmware-modules/soplos-vmware-modules_1.0.0_amd64.deb
+Size: 4248
+SHA256: 569851991ab68ba3d70ed54346be83b98e189ec5e7f7f0a463a7f4ce3d438137
+SHA1: 26c48e95ccfbbd5ec1275f0f3b94a36aaa593ae3
+MD5sum: a6d7b3ed81c5f260713ee22537ad838c
+Description: VMware kernel modules builder for Soplos Linux
+ Builds and installs VMware Workstation host kernel modules (vmmon and
+ vmnet) for all installed kernels on Soplos Linux. The vmw_vmci module
+ is provided by the Soplos kernel itself.
+ .
+ Includes a hook in /etc/kernel/postinst.d/ that automatically rebuilds
+ the modules when a new kernel is installed, and a hook in
+ /etc/kernel/prerm.d/ that cleans up when a kernel is removed.
+ .
+ Also configures VMware module autoloading at boot and enables the
+ vmware.service systemd unit.
 
 Package: soplos-wallpaper
 Version: 0.0.1
@@ -141,6 +743,40 @@ MD5sum: 8e3f6e9652dd2ee0e66c4ea4c2f00b34
 Description: Soplos Linux 2027 wallpapers
  Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Sway.
 
+Package: soplos-webapp-manager
+Version: 3.0.0-1
+Architecture: amd64
+Installed-Size: 8062
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-webapp-manager/soplos-webapp-manager_3.0.0-1_amd64.deb
+Size: 3913620
+SHA256: a17c23ea16ee02ceb37aebfadc8ab2df0b37148749391aa59365f6770502a7af
+SHA1: ee9552912a6252952d6cd35a2d63c32ff70dc6f2
+MD5sum: 0d79742dd052309f9592c94a4fd4bbda
+Description: Create and manage isolated Web Applications
+ A lightweight Site Specific Browser (SSB) manager for Soplos Linux. Creates isolated, desktop-integrated web applications with support for multiple browsers.
+
+Package: soplos-welcome
+Version: 3.0.1-1
+Architecture: amd64
+Installed-Size: 66806
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: curl, wget, pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.1-1_amd64.deb
+Size: 62963274
+SHA256: f597507e0c1745f4227d5c545d6d0c8f06337cfcea6c6bd7eeff9fd300e54c0b
+SHA1: 5798a056b6700e5be6616666456f65696919c90c
+MD5sum: 5f85c58cd4ebe1c37b6e5a2564118653
+Description: Welcome screen for Soplos Linux
+ A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
+
 Package: soplos-welcome-live
 Version: 3.0.0-2
 Architecture: amd64
@@ -158,4 +794,62 @@ SHA1: 0bd00429c1bf039cbf1e92a802ebdcefac1734a0
 MD5sum: 7a46c0aedef4650cbdaf2231b801a141
 Description: Welcome screen for Soplos Linux live sessions
  The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
+
+Package: systemd-boot-btrfs
+Version: 1.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: systemd-boot, btrfs-progs, bash (>= 4.0), coreutils, util-linux, mount, inotify-tools
+Priority: optional
+Section: admin
+Filename: pool/main/s/systemd-boot-btrfs/systemd-boot-btrfs_1.0.1_all.deb
+Size: 5464
+SHA256: b28bb9385e2ba7bafa3a269af8602f51edd8e5d8a17dba1d2bc35b8ddb909b0d
+SHA1: 72393a363add21bdd9f4eb6e6c4354a77e332525
+MD5sum: e6d22512565d9fa7abfd933eabf7148e
+Description: Btrfs snapshot boot entries for systemd-boot on Soplos Linux
+ Automatically creates Boot Loader Specification (BLS) entries in the ESP for
+ the most recent Btrfs snapshots from Timeshift or Snapper, keeping their
+ kernels and initrds under /<machine-id>/snapshots/ so snapshots remain
+ bootable even if the main kernel is removed or broken.
+ .
+ Includes a background watcher (systemd-boot-btrfsd) and kernel hooks to
+ keep snapshot boot entries up to date.
+
+Package: tela-soplos-icons
+Version: 1.0.0-6
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://github.com/SoplosLinux/tela-soplos-icons
+Priority: optional
+Section: x11
+Filename: pool/main/t/tela-soplos-icons/tela-soplos-icons_1.0.0-6_all.deb
+Size: 2765848
+SHA256: 4731e8b5fc04751e3dad0e5086f1eb1a8a1b8f2311655746f7d74a7de8ce9687
+SHA1: adba01fb83e005d4a2261c0fa380cded4d371c3b
+MD5sum: b56f4e6e8103c246e2b501a1e3843f18
+Description: Tela Soplos icon themes (default, dark and light) for Soplos Linux.
+ Icon themes for Soplos Linux based on the Tela ubuntu icon theme and
+ recolored with the official Soplos palette. Three variants are installed in
+ /usr/share/icons: Tela Soplos, Tela Soplos Dark and Tela Soplos Light.
+ .
+ Based on Tela (https://github.com/vinceliuice/Tela-icon-theme). Soplos
+ modifications by Sergi Perich and Simnandez.
+ Build date: 2026-11-16
+
+Package: telegram-desktop
+Version: 7.4.7-1
+Architecture: amd64
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 278328
+Depends: libc6, libatomic1, libblkid1, libbrotli1, libbz2-1.0, libcairo2, libdatrie1, libexpat1, libffi8, libfontconfig1, libfreetype6, libfribidi0, libglib2.0-0t64, libgraphite2-3, libharfbuzz0b, libmount1, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpixman-1-0, libpng16-16t64, libselinux1, libsystemd0, libthai0, libx11-6, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxdmcp6, libxext6, libxrender1, zlib1g
+Priority: optional
+Section: net
+Filename: pool/main/t/telegram-desktop/telegram-desktop_7.4.7-1_amd64.deb
+Size: 94055572
+SHA256: 19f65f5941357efd04123f8172b84774f2957a179f98e8b49a2ecb28fd80e41d
+SHA1: 64f54610ff50d1123fa3c5c27fa8bf8e795137e3
+MD5sum: 0742fac6f7278119ba71649c0c01c588
+Description: Telegram Desktop
+ Official Telegram Desktop client for Linux.
 

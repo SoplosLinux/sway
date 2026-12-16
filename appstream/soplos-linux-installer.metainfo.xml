@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.linuxinstaller</id>
+  <pkgname>soplos-linux-installer</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Linux Installer</name>
+  <name xml:lang="es">Instalador de Soplos Linux</name>
+  <name xml:lang="fr">Installateur de Soplos Linux</name>
+  <name xml:lang="de">Soplos Linux Installationsprogramm</name>
+  <name xml:lang="pt">Instalador do Soplos Linux</name>
+  <name xml:lang="it">Installazione di Soplos Linux</name>
+  <name xml:lang="ro">Programul de instalare Soplos Linux</name>
+  <name xml:lang="ru">Установщик Soplos Linux</name>
+
+  <summary>Installer of Soplos Linux for Tyron, Tyson and Boro</summary>
+  <summary xml:lang="es">Instalador de Soplos Linux para Tyron, Tyson y Boro</summary>
+  <summary xml:lang="fr">Installateur de Soplos Linux pour Tyron, Tyson et Boro</summary>
+  <summary xml:lang="de">Installationsprogramm von Soplos Linux für Tyron, Tyson und Boro</summary>
+  <summary xml:lang="pt">Instalador do Soplos Linux para Tyron, Tyson e Boro</summary>
+  <summary xml:lang="it">Programma di installazione di Soplos Linux per Tyron, Tyson e Boro</summary>
+  <summary xml:lang="ro">Programul de instalare Soplos Linux pentru Tyron, Tyson și Boro</summary>
+  <summary xml:lang="ru">Установщик Soplos Linux для Tyron, Tyson и Boro</summary>
+
+  <description>
+    <p>Soplos Linux Installer installs Tyron (Xfce), Tyson (Plasma) and Boro (GNOME) from the live session. It replaces Calamares and can be used with the keyboard only.</p>
+    <p xml:lang="es">El Instalador de Soplos Linux instala Tyron (Xfce), Tyson (Plasma) y Boro (GNOME) desde la sesión Live. Sustituye a Calamares y se puede usar solo con el teclado.</p>
+    <p xml:lang="fr">L'installateur de Soplos Linux installe Tyron (Xfce), Tyson (Plasma) et Boro (GNOME) depuis la session live. Il remplace Calamares et peut s'utiliser uniquement au clavier.</p>
+    <p xml:lang="de">Das Soplos Linux Installationsprogramm installiert Tyron (Xfce), Tyson (Plasma) und Boro (GNOME) aus der Live-Sitzung. Es ersetzt Calamares und lässt sich nur mit der Tastatur bedienen.</p>
+    <p xml:lang="pt">O Instalador do Soplos Linux instala o Tyron (Xfce), o Tyson (Plasma) e o Boro (GNOME) a partir da sessão live. Substitui o Calamares e pode ser usado apenas com o teclado.</p>
+    <p xml:lang="it">Il programma di installazione di Soplos Linux installa Tyron (Xfce), Tyson (Plasma) e Boro (GNOME) dalla sessione live. Sostituisce Calamares e si può usare solo con la tastiera.</p>
+    <p xml:lang="ro">Programul de instalare Soplos Linux instalează Tyron (Xfce), Tyson (Plasma) și Boro (GNOME) din sesiunea live. Înlocuiește Calamares și poate fi folosit doar cu tastatura.</p>
+    <p xml:lang="ru">Установщик Soplos Linux ставит Tyron (Xfce), Tyson (Plasma) и Boro (GNOME) из live-сессии. Он заменяет Calamares и работает только с клавиатуры.</p>
+    <p>It chooses the boot loader, the kind of installation and the kernel for the processor, prepares the disk before touching it and shows a summary of everything that will be done.</p>
+    <p xml:lang="es">Elige el cargador de arranque, el tipo de instalación y el kernel para el procesador, prepara el disco antes de tocarlo y muestra un resumen de todo lo que hará.</p>
+    <p xml:lang="fr">Il choisit le chargeur d'amorçage, le type d'installation et le noyau pour le processeur, prépare le disque avant d'y toucher et affiche un résumé de tout ce qui sera fait.</p>
+    <p xml:lang="de">Es wählt den Bootloader, die Art der Installation und den Kernel für den Prozessor, bereitet den Datenträger vor, bevor er angefasst wird, und zeigt eine Zusammenfassung von allem, was geschehen wird.</p>
+    <p xml:lang="pt">Escolhe o carregador de arranque, o tipo de instalação e o kernel para o processador, prepara o disco antes de lhe tocar e mostra um resumo de tudo o que vai ser feito.</p>
+    <p xml:lang="it">Sceglie il caricatore di avvio, il tipo di installazione e il kernel per il processore, prepara il disco prima di toccarlo e mostra un riepilogo di tutto ciò che verrà fatto.</p>
+    <p xml:lang="ro">Alege bootloaderul, tipul de instalare și kernelul pentru procesor, pregătește discul înainte de a-l atinge și arată un rezumat al tot ce se va face.</p>
+    <p xml:lang="ru">Он выбирает загрузчик, тип установки и ядро для процессора, готовит диск, прежде чем что-то тронуть, и показывает сводку всего, что будет сделано.</p>
+    <ul>
+      <li>Boot loader of your choice: GRUB, systemd-boot or Limine on UEFI; GRUB or Limine on BIOS</li>
+      <li xml:lang="es">Cargador de arranque a elegir: GRUB, systemd-boot o Limine en UEFI; GRUB o Limine en BIOS</li>
+      <li xml:lang="fr">Chargeur d'amorçage au choix : GRUB, systemd-boot ou Limine en UEFI ; GRUB ou Limine en BIOS</li>
+      <li xml:lang="de">Bootloader nach Wahl: GRUB, systemd-boot oder Limine auf UEFI; GRUB oder Limine auf BIOS</li>
+      <li xml:lang="pt">Carregador de arranque à escolha: GRUB, systemd-boot ou Limine em UEFI; GRUB ou Limine em BIOS</li>
+      <li xml:lang="it">Caricatore di avvio a scelta: GRUB, systemd-boot o Limine su UEFI; GRUB o Limine su BIOS</li>
+      <li xml:lang="ro">Bootloader la alegere: GRUB, systemd-boot sau Limine pe UEFI; GRUB sau Limine pe BIOS</li>
+      <li xml:lang="ru">Загрузчик на выбор: GRUB, systemd-boot или Limine на UEFI; GRUB или Limine на BIOS</li>
+      <li>Minimal, standard or complete installation, with the Soplos kernel for the processor: stock, BORE + NTsync, Zen, RT or X3D, latest or LTS</li>
+      <li xml:lang="es">Instalación mínima, estándar o completa, con el kernel Soplos para el procesador: stock, BORE + NTsync, Zen, RT o X3D, última versión o LTS</li>
+      <li xml:lang="fr">Installation minimale, standard ou complète, avec le noyau Soplos pour le processeur : stock, BORE + NTsync, Zen, RT ou X3D, dernière version ou LTS</li>
+      <li xml:lang="de">Minimale, Standard- oder vollständige Installation, mit dem Soplos-Kernel für den Prozessor: stock, BORE + NTsync, Zen, RT oder X3D, neueste Version oder LTS</li>
+      <li xml:lang="pt">Instalação mínima, padrão ou completa, com o kernel Soplos para o processador: stock, BORE + NTsync, Zen, RT ou X3D, mais recente ou LTS</li>
+      <li xml:lang="it">Installazione minima, standard o completa, con il kernel Soplos per il processore: stock, BORE + NTsync, Zen, RT o X3D, ultima versione o LTS</li>
+      <li xml:lang="ro">Instalare minimă, standard sau completă, cu kernelul Soplos pentru procesor: stock, BORE + NTsync, Zen, RT sau X3D, cea mai recentă sau LTS</li>
+      <li xml:lang="ru">Минимальная, стандартная или полная установка, с ядром Soplos для процессора: stock, BORE + NTsync, Zen, RT или X3D, последняя версия или LTS</li>
+      <li>Erase the disk, install alongside another system or partition by hand: btrfs with the @ and @home subvolumes, ext4, xfs, F2FS or JFS, optional encryption and swap</li>
+      <li xml:lang="es">Borrar el disco, instalar junto a otro sistema o particionar a mano: btrfs con los subvolúmenes @ y @home, ext4, xfs, F2FS o JFS, cifrado y swap opcionales</li>
+      <li xml:lang="fr">Effacer le disque, installer à côté d'un autre système ou partitionner à la main : btrfs avec les sous-volumes @ et @home, ext4, xfs, F2FS ou JFS, chiffrement et swap en option</li>
+      <li xml:lang="de">Datenträger löschen, neben einem anderen System installieren oder von Hand partitionieren: btrfs mit den Subvolumes @ und @home, ext4, xfs, F2FS oder JFS, optionale Verschlüsselung und Swap</li>
+      <li xml:lang="pt">Apagar o disco, instalar ao lado de outro sistema ou particionar à mão: btrfs com os subvolumes @ e @home, ext4, xfs, F2FS ou JFS, encriptação e swap opcionais</li>
+      <li xml:lang="it">Cancellare il disco, installare accanto a un altro sistema o partizionare a mano: btrfs con i sottovolumi @ e @home, ext4, xfs, F2FS o JFS, cifratura e swap opzionali</li>
+      <li xml:lang="ro">Șterge discul, instalează lângă alt sistem sau partiționează manual: btrfs cu subvolumele @ și @home, ext4, xfs, F2FS sau JFS, criptare și swap opționale</li>
+      <li xml:lang="ru">Стереть диск, установить рядом с другой системой или разметить вручную: btrfs с подтомами @ и @home, ext4, xfs, F2FS или JFS, необязательные шифрование и swap</li>
+      <li>Partitions of data kept as they are, with exFAT, NTFS or FAT32, mounted with nofail</li>
+      <li xml:lang="es">Particiones de datos que se conservan tal cual, con exFAT, NTFS o FAT32, montadas con nofail</li>
+      <li xml:lang="fr">Des partitions de données conservées telles quelles, avec exFAT, NTFS ou FAT32, montées avec nofail</li>
+      <li xml:lang="de">Datenpartitionen bleiben, wie sie sind, mit exFAT, NTFS oder FAT32, eingebunden mit nofail</li>
+      <li xml:lang="pt">Partições de dados mantidas como estão, com exFAT, NTFS ou FAT32, montadas com nofail</li>
+      <li xml:lang="it">Partizioni di dati mantenute così come sono, con exFAT, NTFS o FAT32, montate con nofail</li>
+      <li xml:lang="ro">Partiții de date păstrate așa cum sunt, cu exFAT, NTFS sau FAT32, montate cu nofail</li>
+      <li xml:lang="ru">Разделы данных сохраняются как есть, с exFAT, NTFS или FAT32, монтируются с nofail</li>
+      <li>The drivers of the hardware are detected and installed during the installation</li>
+      <li xml:lang="es">Los controladores del hardware se detectan y se instalan durante la instalación</li>
+      <li xml:lang="fr">Les pilotes du matériel sont détectés et installés pendant l'installation</li>
+      <li xml:lang="de">Die Treiber der Hardware werden erkannt und während der Installation eingerichtet</li>
+      <li xml:lang="pt">Os controladores do hardware são detetados e instalados durante a instalação</li>
+      <li xml:lang="it">I driver dell'hardware vengono rilevati e installati durante l'installazione</li>
+      <li xml:lang="ro">Driverele hardware sunt detectate și instalate în timpul instalării</li>
+      <li xml:lang="ru">Драйверы оборудования определяются и устанавливаются во время установки</li>
+      <li>A presentation of Soplos Linux while the system is installed</li>
+      <li xml:lang="es">Una presentación de Soplos Linux mientras se instala el sistema</li>
+      <li xml:lang="fr">Une présentation de Soplos Linux pendant l'installation du système</li>
+      <li xml:lang="de">Eine Vorstellung von Soplos Linux, während das System installiert wird</li>
+      <li xml:lang="pt">Uma apresentação do Soplos Linux enquanto o sistema é instalado</li>
+      <li xml:lang="it">Una presentazione di Soplos Linux mentre il sistema viene installato</li>
+      <li xml:lang="ro">O prezentare a Soplos Linux în timp ce sistemul este instalat</li>
+      <li xml:lang="ru">Показывается презентация Soplos Linux, пока идёт установка</li>
+      <li>Usable with the keyboard only: Alt + the underlined letter, Alt+Left and Alt+Right, Alt+1 to Alt+7</li>
+      <li xml:lang="es">Se puede usar solo con el teclado: Alt + la letra subrayada, Alt+Izquierda y Alt+Derecha, Alt+1 a Alt+7</li>
+      <li xml:lang="fr">Utilisable uniquement au clavier : Alt + la lettre soulignée, Alt+Gauche et Alt+Droite, Alt+1 à Alt+7</li>
+      <li xml:lang="de">Nur mit der Tastatur bedienbar: Alt + der unterstrichene Buchstabe, Alt+Links und Alt+Rechts, Alt+1 bis Alt+7</li>
+      <li xml:lang="pt">Pode ser usado apenas com o teclado: Alt + a letra sublinhada, Alt+Esquerda e Alt+Direita, Alt+1 a Alt+7</li>
+      <li xml:lang="it">Si può usare solo con la tastiera: Alt + la lettera sottolineata, Alt+Sinistra e Alt+Destra, Alt+1 fino a Alt+7</li>
+      <li xml:lang="ro">Poate fi folosit doar cu tastatura: Alt + litera subliniată, Alt+Stânga și Alt+Dreapta, Alt+1 până la Alt+7</li>
+      <li xml:lang="ru">Управление только с клавиатуры: Alt + подчёркнутая буква, Alt+Влево и Alt+Вправо, Alt+1 до Alt+7</li>
+      <li>Available in 8 languages (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="es">Disponible en 8 idiomas (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="fr">Disponible en 8 langues (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="de">In 8 Sprachen verfügbar (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="pt">Disponível em 8 idiomas (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="it">Disponibile in 8 lingue (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="ro">Disponibil în 8 limbi (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+      <li xml:lang="ru">Доступно на 8 языках (ES, EN, FR, PT, DE, IT, RO, RU)</li>
+    </ul>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Utility</category>
+  </categories>
+
+  <keywords>
+    <keyword>installer</keyword>
+    <keyword>install</keyword>
+    <keyword>partitioning</keyword>
+    <keyword>boot loader</keyword>
+    <keyword>kernel</keyword>
+    <keyword>soplos</keyword>
+    <keyword xml:lang="es">instalador</keyword>
+    <keyword xml:lang="es">instalar</keyword>
+    <keyword xml:lang="es">particiones</keyword>
+    <keyword xml:lang="es">cargador de arranque</keyword>
+    <keyword xml:lang="es">kernel</keyword>
+    <keyword xml:lang="fr">installateur</keyword>
+    <keyword xml:lang="fr">installer</keyword>
+    <keyword xml:lang="fr">partitionnement</keyword>
+    <keyword xml:lang="fr">chargeur d'amorçage</keyword>
+    <keyword xml:lang="fr">noyau</keyword>
+    <keyword xml:lang="de">installationsprogramm</keyword>
+    <keyword xml:lang="de">installieren</keyword>
+    <keyword xml:lang="de">partitionierung</keyword>
+    <keyword xml:lang="de">bootloader</keyword>
+    <keyword xml:lang="de">kernel</keyword>
+    <keyword xml:lang="pt">instalador</keyword>
+    <keyword xml:lang="pt">instalar</keyword>
+    <keyword xml:lang="pt">particionamento</keyword>
+    <keyword xml:lang="pt">carregador de arranque</keyword>
+    <keyword xml:lang="pt">kernel</keyword>
+    <keyword xml:lang="it">installazione</keyword>
+    <keyword xml:lang="it">installare</keyword>
+    <keyword xml:lang="it">partizionamento</keyword>
+    <keyword xml:lang="it">caricatore di avvio</keyword>
+    <keyword xml:lang="it">kernel</keyword>
+    <keyword xml:lang="ro">instalare</keyword>
+    <keyword xml:lang="ro">partiționare</keyword>
+    <keyword xml:lang="ro">bootloader</keyword>
+    <keyword xml:lang="ro">kernel</keyword>
+    <keyword xml:lang="ru">установщик</keyword>
+    <keyword xml:lang="ru">установка</keyword>
+    <keyword xml:lang="ru">разметка диска</keyword>
+    <keyword xml:lang="ru">загрузчик</keyword>
+    <keyword xml:lang="ru">ядро</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-linux-installer.desktop</launchable>
+
+  <provides>
+    <binary>soplos-linux-installer</binary>
+  </provides>
+
+  <url type="homepage">https://soplos.org</url>
+  <url type="bugtracker">https://github.com/SoplosLinux/soplos-linux-installer-3.0/issues</url>
+  <url type="donation">https://soplos.org/community/donate/</url>
+  <url type="contact">https://soplos.org/wiki/contact/</url>
+
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+    <url type="homepage">https://soplos.org</url>
+  </developer>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Welcome: the language of the installer and the requirements of the edition</caption>
+      <caption xml:lang="es">Bienvenida: el idioma del instalador y los requisitos de la edición</caption>
+      <caption xml:lang="fr">Bienvenue : la langue de l'installateur et les prérequis de l'édition</caption>
+      <caption xml:lang="de">Willkommen: die Sprache des Installationsprogramms und die Anforderungen der Edition</caption>
+      <caption xml:lang="pt">Boas-vindas: o idioma do instalador e os requisitos da edição</caption>
+      <caption xml:lang="it">Benvenuto: la lingua del programma di installazione e i requisiti dell'edizione</caption>
+      <caption xml:lang="ro">Bun venit: limba programului de instalare și cerințele ediției</caption>
+      <caption xml:lang="ru">Приветствие: язык установщика и требования выпуска</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Location: the map, the language, the formats and the keyboard</caption>
+      <caption xml:lang="es">Ubicación: el mapa, el idioma, los formatos y el teclado</caption>
+      <caption xml:lang="fr">Emplacement : la carte, la langue, les formats et le clavier</caption>
+      <caption xml:lang="de">Ort: die Karte, die Sprache, die Formate und die Tastatur</caption>
+      <caption xml:lang="pt">Localização: o mapa, o idioma, os formatos e o teclado</caption>
+      <caption xml:lang="it">Posizione: la mappa, la lingua, i formati e la tastiera</caption>
+      <caption xml:lang="ro">Locație: harta, limba, formatele și tastatura</caption>
+      <caption xml:lang="ru">Местоположение: карта, язык, форматы и клавиатура</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Boot loader: GRUB, systemd-boot or Limine</caption>
+      <caption xml:lang="es">Cargador de arranque: GRUB, systemd-boot o Limine</caption>
+      <caption xml:lang="fr">Chargeur d'amorçage : GRUB, systemd-boot ou Limine</caption>
+      <caption xml:lang="de">Bootloader: GRUB, systemd-boot oder Limine</caption>
+      <caption xml:lang="pt">Carregador de arranque: GRUB, systemd-boot ou Limine</caption>
+      <caption xml:lang="it">Caricatore di avvio: GRUB, systemd-boot o Limine</caption>
+      <caption xml:lang="ro">Bootloader: GRUB, systemd-boot sau Limine</caption>
+      <caption xml:lang="ru">Загрузчик: GRUB, systemd-boot или Limine</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Kernel: the kind of installation and the Soplos kernel for the processor</caption>
+      <caption xml:lang="es">Kernel: el tipo de instalación y el kernel Soplos para el procesador</caption>
+      <caption xml:lang="fr">Noyau : le type d'installation et le noyau Soplos pour le processeur</caption>
+      <caption xml:lang="de">Kernel: die Art der Installation und der Soplos-Kernel für den Prozessor</caption>
+      <caption xml:lang="pt">Kernel: o tipo de instalação e o kernel Soplos para o processador</caption>
+      <caption xml:lang="it">Kernel: il tipo di installazione e il kernel Soplos per il processore</caption>
+      <caption xml:lang="ro">Kernel: tipul de instalare și kernelul Soplos pentru procesor</caption>
+      <caption xml:lang="ru">Ядро: тип установки и ядро Soplos для процессора</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot05.png</image>
+      <caption>Disk: the disk as it will be, before anything is touched</caption>
+      <caption xml:lang="es">Disco: el disco tal como quedará, antes de tocar nada</caption>
+      <caption xml:lang="fr">Disque : le disque tel qu'il sera, avant de toucher à quoi que ce soit</caption>
+      <caption xml:lang="de">Datenträger: der Datenträger, wie er sein wird, bevor etwas angefasst wird</caption>
+      <caption xml:lang="pt">Disco: o disco tal como ficará, antes de tocar em nada</caption>
+      <caption xml:lang="it">Disco: il disco come sarà, prima di toccare qualsiasi cosa</caption>
+      <caption xml:lang="ro">Disc: discul așa cum va fi, înainte de a atinge ceva</caption>
+      <caption xml:lang="ru">Диск: диск таким, каким он будет, прежде чем что-то трогать</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot06.png</image>
+      <caption>User: the account, the computer name and the passwords</caption>
+      <caption xml:lang="es">Usuario: la cuenta, el nombre del equipo y las contraseñas</caption>
+      <caption xml:lang="fr">Utilisateur : le compte, le nom de l'ordinateur et les mots de passe</caption>
+      <caption xml:lang="de">Benutzer: das Konto, der Computername und die Passwörter</caption>
+      <caption xml:lang="pt">Utilizador: a conta, o nome do computador e as palavras-passe</caption>
+      <caption xml:lang="it">Utente: l'account, il nome del computer e le password</caption>
+      <caption xml:lang="ro">Utilizator: contul, numele calculatorului și parolele</caption>
+      <caption xml:lang="ru">Пользователь: учётная запись, имя компьютера и пароли</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot07.png</image>
+      <caption>Summary: everything chosen, and what will be done to the disk</caption>
+      <caption xml:lang="es">Resumen: todo lo elegido y lo que se hará con el disco</caption>
+      <caption xml:lang="fr">Résumé : tout ce qui a été choisi et ce qui sera fait du disque</caption>
+      <caption xml:lang="de">Zusammenfassung: alles Gewählte und was mit dem Datenträger geschieht</caption>
+      <caption xml:lang="pt">Resumo: tudo o que foi escolhido e o que será feito no disco</caption>
+      <caption xml:lang="it">Riepilogo: tutto ciò che è stato scelto e cosa sarà fatto al disco</caption>
+      <caption xml:lang="ro">Rezumat: tot ce s-a ales și ce se va face cu discul</caption>
+      <caption xml:lang="ru">Сводка: всё выбранное и что будет сделано с диском</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot08.png</image>
+      <caption>Installation: the presentation of the three editions</caption>
+      <caption xml:lang="es">Instalación: la presentación de las tres ediciones</caption>
+      <caption xml:lang="fr">Installation : la présentation des trois éditions</caption>
+      <caption xml:lang="de">Installation: die Vorstellung der drei Editionen</caption>
+      <caption xml:lang="pt">Instalação: a apresentação das três edições</caption>
+      <caption xml:lang="it">Installazione: la presentazione delle tre edizioni</caption>
+      <caption xml:lang="ro">Instalare: prezentarea celor trei ediții</caption>
+      <caption xml:lang="ru">Установка: представление трёх выпусков</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-linux-installer-3.0/main/src-tauri/resources/screenshots/screenshot09.png</image>
+      <caption>Finished: install done, and the computer can restart</caption>
+      <caption xml:lang="es">Terminado: instalación hecha, y el equipo puede reiniciar</caption>
+      <caption xml:lang="fr">Terminé : installation terminée, et l'ordinateur peut redémarrer</caption>
+      <caption xml:lang="de">Fertig: Installation abgeschlossen, und der Rechner kann neu starten</caption>
+      <caption xml:lang="pt">Concluído: instalação feita, e o computador pode reiniciar</caption>
+      <caption xml:lang="it">Finito: installazione fatta, e il computer può riavviarsi</caption>
+      <caption xml:lang="ro">Terminat: instalarea e gata, iar calculatorul poate reporni</caption>
+      <caption xml:lang="ru">Готово: установка завершена, компьютер может перезагрузиться</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.1" date="2026-12-15">
+      <description>
+        <p>The Wi-Fi you used during the installation is kept in the installed system.</p>
+        <p xml:lang="es">La wifi que usaste durante la instalación se conserva en el sistema instalado.</p>
+        <p xml:lang="fr">Le Wi-Fi que tu as utilisé pendant l’installation est conservé dans le système installé.</p>
+        <p xml:lang="pt">A rede Wi-Fi que usaste durante a instalação fica guardada no sistema instalado.</p>
+        <p xml:lang="de">Das WLAN, das du während der Installation benutzt hast, bleibt im installierten System erhalten.</p>
+        <p xml:lang="it">Il Wi-Fi che hai usato durante l’installazione viene mantenuto nel sistema installato.</p>
+        <p xml:lang="ru">Сеть Wi-Fi, которой ты пользовался во время установки, сохраняется в установленной системе.</p>
+        <p xml:lang="ro">Rețeaua Wi-Fi pe care ai folosit-o în timpul instalării este păstrată în sistemul instalat.</p>
+        <ul>
+          <li>Fixed: the network connections of the live session, Wi-Fi passwords included, are copied to the installed system, so you do not have to enter them again after the first restart.</li>
+          <li xml:lang="es">Corregido: las conexiones de red de la sesión live, contraseñas de wifi incluidas, se copian al sistema instalado, así que no tienes que escribirlas de nuevo tras el primer reinicio.</li>
+          <li xml:lang="fr">Corrigé : les connexions réseau de la session live, mots de passe Wi-Fi compris, sont copiées dans le système installé, donc tu n’as pas à les saisir de nouveau après le premier redémarrage.</li>
+          <li xml:lang="pt">Corrigido: as ligações de rede da sessão live, incluindo as palavras-passe do Wi-Fi, são copiadas para o sistema instalado, por isso não tens de as introduzir de novo após o primeiro reinício.</li>
+          <li xml:lang="de">Behoben: Die Netzwerkverbindungen der Live-Sitzung, einschließlich der WLAN-Passwörter, werden in das installierte System kopiert, sodass du sie nach dem ersten Neustart nicht erneut eingeben musst.</li>
+          <li xml:lang="it">Risolto: le connessioni di rete della sessione live, password Wi-Fi comprese, vengono copiate nel sistema installato, così non devi inserirle di nuovo dopo il primo riavvio.</li>
+          <li xml:lang="ru">Исправлено: сетевые подключения live-сессии, включая пароли Wi-Fi, копируются в установленную систему, поэтому после первой перезагрузки их не нужно вводить заново.</li>
+          <li xml:lang="ro">Corectat: conexiunile de rețea ale sesiunii live, inclusiv parolele Wi-Fi, sunt copiate în sistemul instalat, așa că nu trebuie să le introduci din nou după prima repornire.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-9" date="2026-12-11">
+      <description>
+        <p>Nothing of GRUB is left with Limine or systemd-boot, the presentation shows the new apps, and the installer speaks informally in every language.</p>
+        <p xml:lang="es">Con Limine o systemd-boot no queda nada de GRUB, la presentación muestra las apps nuevas y el instalador te tutea en todos los idiomas.</p>
+        <p xml:lang="fr">Avec Limine ou systemd-boot, il ne reste rien de GRUB, la présentation montre les nouvelles applications et l’installateur te tutoie dans toutes les langues.</p>
+        <p xml:lang="pt">Com o Limine ou o systemd-boot não fica nada do GRUB, a apresentação mostra as novas aplicações e o instalador trata-te por tu em todos os idiomas.</p>
+        <p xml:lang="de">Mit Limine oder systemd-boot bleibt nichts von GRUB übrig, die Präsentation zeigt die neuen Apps und das Installationsprogramm duzt dich in allen Sprachen.</p>
+        <p xml:lang="it">Con Limine o systemd-boot non resta nulla di GRUB, la presentazione mostra le nuove app e l’installatore ti dà del tu in tutte le lingue.</p>
+        <p xml:lang="ru">С Limine или systemd-boot от GRUB ничего не остаётся, презентация показывает новые приложения, а установщик обращается к тебе на «ты» на всех языках.</p>
+        <p xml:lang="ro">Cu Limine sau systemd-boot nu mai rămâne nimic din GRUB, prezentarea arată aplicațiile noi și programul de instalare îți vorbește cu „tu” în toate limbile.</p>
+        <ul>
+          <li>Fixed: with Limine or systemd-boot, soplos-grub-theme, /boot/grub, /etc/default/grub and /etc/grub.d are removed too, and a failed GRUB purge is written to the log.</li>
+          <li xml:lang="es">Corregido: con Limine o systemd-boot también se quitan soplos-grub-theme, /boot/grub, /etc/default/grub y /etc/grub.d, y si la purga de GRUB falla queda escrito en el registro.</li>
+          <li xml:lang="fr">Corrigé : avec Limine ou systemd-boot, soplos-grub-theme, /boot/grub, /etc/default/grub et /etc/grub.d sont aussi supprimés, et un échec de la purge de GRUB est écrit dans le journal.</li>
+          <li xml:lang="pt">Corrigido: com o Limine ou o systemd-boot também se removem o soplos-grub-theme, /boot/grub, /etc/default/grub e /etc/grub.d, e uma falha na purga do GRUB fica escrita no registo.</li>
+          <li xml:lang="de">Behoben: Mit Limine oder systemd-boot werden auch soplos-grub-theme, /boot/grub, /etc/default/grub und /etc/grub.d entfernt, und ein Fehler beim Entfernen von GRUB wird protokolliert.</li>
+          <li xml:lang="it">Risolto: con Limine o systemd-boot vengono rimossi anche soplos-grub-theme, /boot/grub, /etc/default/grub e /etc/grub.d, e un errore nella rimozione di GRUB viene scritto nel registro.</li>
+          <li xml:lang="ru">Исправлено: с Limine или systemd-boot также удаляются soplos-grub-theme, /boot/grub, /etc/default/grub и /etc/grub.d, а ошибка удаления GRUB записывается в журнал.</li>
+          <li xml:lang="ro">Corectat: cu Limine sau systemd-boot sunt eliminate și soplos-grub-theme, /boot/grub, /etc/default/grub și /etc/grub.d, iar o eroare la eliminarea GRUB este scrisă în jurnal.</li>
+          <li>Changed: the presentation shows systemd-boot Editor and Limine Editor with their boot loader, all 21 Soplos apps in the closing wall, and the texts of the current Apps 3.0 presentation.</li>
+          <li xml:lang="es">Cambiado: la presentación muestra systemd-boot Editor y Limine Editor con su cargador de arranque, las 21 apps de Soplos en el muro final y los textos de la presentación Apps 3.0 actual.</li>
+          <li xml:lang="fr">Modifié : la présentation montre systemd-boot Editor et Limine Editor avec leur chargeur d’amorçage, les 21 applications Soplos dans le mur final et les textes de la présentation Apps 3.0 actuelle.</li>
+          <li xml:lang="pt">Alterado: a apresentação mostra o systemd-boot Editor e o Limine Editor com o seu gestor de arranque, as 21 aplicações Soplos no mural final e os textos da apresentação Apps 3.0 atual.</li>
+          <li xml:lang="de">Geändert: Die Präsentation zeigt systemd-boot Editor und Limine Editor mit ihrem Bootloader, alle 21 Soplos-Apps in der Abschlusswand und die Texte der aktuellen Apps-3.0-Präsentation.</li>
+          <li xml:lang="it">Modificato: la presentazione mostra systemd-boot Editor e Limine Editor con il loro bootloader, tutte le 21 app di Soplos nel muro finale e i testi dell’attuale presentazione Apps 3.0.</li>
+          <li xml:lang="ru">Изменено: презентация показывает systemd-boot Editor и Limine Editor с их загрузчиком, все 21 приложение Soplos на заключительной стене и тексты текущей презентации Apps 3.0.</li>
+          <li xml:lang="ro">Modificat: prezentarea arată systemd-boot Editor și Limine Editor cu încărcătorul lor de pornire, toate cele 21 de aplicații Soplos în peretele final și textele prezentării Apps 3.0 actuale.</li>
+          <li>Changed: the installer addresses you informally in all eight languages; German, Romanian, French, Portuguese and Russian were formal.</li>
+          <li xml:lang="es">Cambiado: el instalador te tutea en los ocho idiomas; alemán, rumano, francés, portugués y ruso trataban de usted.</li>
+          <li xml:lang="fr">Modifié : l’installateur te tutoie dans les huit langues ; l’allemand, le roumain, le français, le portugais et le russe vouvoyaient.</li>
+          <li xml:lang="pt">Alterado: o instalador trata-te por tu nos oito idiomas; alemão, romeno, francês, português e russo usavam um tratamento formal.</li>
+          <li xml:lang="de">Geändert: Das Installationsprogramm duzt dich in allen acht Sprachen; Deutsch, Rumänisch, Französisch, Portugiesisch und Russisch siezten.</li>
+          <li xml:lang="it">Modificato: l’installatore ti dà del tu in tutte le otto lingue; tedesco, rumeno, francese, portoghese e russo davano del lei.</li>
+          <li xml:lang="ru">Изменено: установщик обращается к тебе на «ты» на всех восьми языках; немецкий, румынский, французский, португальский и русский обращались на «вы».</li>
+          <li xml:lang="ro">Modificat: programul de instalare îți vorbește cu „tu” în toate cele opt limbi; germana, româna, franceza, portugheza și rusa foloseau un ton formal.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-8" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-7" date="2026-12-09">
+      <description>
+        <p>Fixes the window showing in pieces in virtual machines with WebKitGTK 2.54, and a new fixed header in the style of the other Soplos 3.0 programs.</p>
+        <p xml:lang="es">Corrige la ventana que se veía a trozos en máquinas virtuales con WebKitGTK 2.54, y una nueva cabecera fija con el estilo de los demás programas 3.0 de Soplos.</p>
+        <p xml:lang="fr">Corrige la fenêtre qui s'affichait par morceaux dans les machines virtuelles avec WebKitGTK 2.54, et une nouvelle en-tête fixe dans le style des autres programmes 3.0 de Soplos.</p>
+        <p xml:lang="de">Behebt das stückweise dargestellte Fenster in virtuellen Maschinen mit WebKitGTK 2.54 und bringt eine neue feste Kopfzeile im Stil der anderen Soplos-3.0-Programme.</p>
+        <p xml:lang="pt">Corrige a janela que aparecia aos pedaços em máquinas virtuais com WebKitGTK 2.54, e um novo cabeçalho fixo no estilo dos outros programas 3.0 do Soplos.</p>
+        <p xml:lang="it">Risolve la finestra mostrata a pezzi nelle macchine virtuali con WebKitGTK 2.54 e introduce una nuova intestazione fissa nello stile degli altri programmi 3.0 di Soplos.</p>
+        <p xml:lang="ro">Remediază fereastra afișată pe bucăți în mașinile virtuale cu WebKitGTK 2.54 și aduce un antet fix nou, în stilul celorlalte programe 3.0 Soplos.</p>
+        <p xml:lang="ru">Исправляет окно, которое отображалось кусками в виртуальных машинах с WebKitGTK 2.54, и добавляет новую фиксированную шапку в стиле других программ Soplos 3.0.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li>Changed: new fixed header across the top of the window with the icon, the title and the subtitle of the step, which stays in place while the step scrolls. The location, disk, summary and installation steps keep having none.</li>
+          <li xml:lang="es">Cambiado: nueva cabecera fija en la parte superior de la ventana con el icono, el título y el subtítulo del paso, que se queda en su sitio mientras el paso se desplaza. Los pasos de ubicación, disco, resumen e instalación siguen sin ella.</li>
+          <li xml:lang="fr">Modifié : nouvelle en-tête fixe en haut de la fenêtre avec l'icône, le titre et le sous-titre de l'étape, qui reste en place pendant le défilement de l'étape. Les étapes d'emplacement, de disque, de résumé et d'installation n'en ont toujours pas.</li>
+          <li xml:lang="de">Geändert: neue feste Kopfzeile oben im Fenster mit dem Symbol, dem Titel und dem Untertitel des Schritts, die beim Scrollen des Schritts an Ort und Stelle bleibt. Die Schritte Standort, Datenträger, Zusammenfassung und Installation haben weiterhin keine.</li>
+          <li xml:lang="pt">Alterado: novo cabeçalho fixo no topo da janela com o ícone, o título e o subtítulo do passo, que fica no sítio enquanto o passo se desloca. Os passos de localização, disco, resumo e instalação continuam sem ele.</li>
+          <li xml:lang="it">Modificato: nuova intestazione fissa in cima alla finestra con l'icona, il titolo e il sottotitolo del passaggio, che resta ferma mentre il passaggio scorre. I passaggi di posizione, disco, riepilogo e installazione continuano a non averla.</li>
+          <li xml:lang="ro">Modificat: antet fix nou în partea de sus a ferestrei, cu pictograma, titlul și subtitlul pasului, care rămâne pe loc când pasul derulează. Pașii de locație, disc, rezumat și instalare nu îl au în continuare.</li>
+          <li xml:lang="ru">Изменено: новая фиксированная шапка вверху окна со значком, названием и подзаголовком шага, которая остаётся на месте при прокрутке шага. У шагов расположения, диска, сводки и установки её по-прежнему нет.</li>
+          <li>Changed: new screenshots.</li>
+          <li xml:lang="es">Cambiado: nuevas capturas de pantalla.</li>
+          <li xml:lang="fr">Modifié : nouvelles captures d'écran.</li>
+          <li xml:lang="de">Geändert: neue Bildschirmfotos.</li>
+          <li xml:lang="pt">Alterado: novas capturas de ecrã.</li>
+          <li xml:lang="it">Modificato: nuovi screenshot.</li>
+          <li xml:lang="ro">Modificat: capturi de ecran noi.</li>
+          <li xml:lang="ru">Изменено: новые снимки экрана.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-6" date="2026-12-08">
+      <description>
+        <p>The installer completes the progress bar fix and avoids recommended packages during edition package installation.</p>
+        <p xml:lang="es">El instalador completa la corrección de la barra de progreso y evita paquetes recomendados al instalar los paquetes de la edición.</p>
+        <p xml:lang="fr">L’installateur complète la correction de la barre de progression et évite les paquets recommandés lors de l’installation des paquets de l’édition.</p>
+        <p xml:lang="de">Das Installationsprogramm vervollständigt die Korrektur des Fortschrittsbalkens und vermeidet empfohlene Pakete bei der Installation der Editionspakete.</p>
+        <p xml:lang="pt">O instalador conclui a correção da barra de progresso e evita pacotes recomendados ao instalar os pacotes da edição.</p>
+        <p xml:lang="it">Il programma di installazione completa la correzione della barra di avanzamento ed evita pacchetti raccomandati durante l’installazione dei pacchetti dell’edizione.</p>
+        <p xml:lang="ro">Programul de instalare finalizează corectarea barei de progres și evită pachetele recomandate la instalarea pachetelor ediției.</p>
+        <p xml:lang="ru">Установщик завершает исправление индикатора прогресса и избегает установки рекомендуемых пакетов при установке пакетов редакции.</p>
+        <ul>
+          <li>apt-get install for edition packages now runs with --no-install-recommends as well.</li>
+          <li xml:lang="es">apt-get install para los paquetes de la edición también se ejecuta ahora con --no-install-recommends.</li>
+          <li xml:lang="fr">apt-get install pour les paquets de l’édition s’exécute désormais aussi avec --no-install-recommends.</li>
+          <li xml:lang="de">apt-get install für Editionspakete wird nun ebenfalls mit --no-install-recommends ausgeführt.</li>
+          <li xml:lang="pt">O apt-get install para os pacotes da edição passa também a ser executado com --no-install-recommends.</li>
+          <li xml:lang="it">apt-get install per i pacchetti dell’edizione viene ora eseguito anch’esso con --no-install-recommends.</li>
+          <li xml:lang="ro">apt-get install pentru pachetele ediției rulează acum și el cu --no-install-recommends.</li>
+          <li xml:lang="ru">apt-get install для пакетов редакции теперь также запускается с --no-install-recommends.</li>
+          <li>The sliding progress bar in the update dialog and install footer now has explicit base dimensions in WebKitGTK.</li>
+          <li xml:lang="es">La barra de progreso deslizante en el diálogo de actualización y en el pie de instalación tiene ahora dimensiones base explícitas en WebKitGTK.</li>
+          <li xml:lang="fr">La barre de progression glissante dans la fenêtre de mise à jour et le pied d’installation dispose désormais de dimensions de base explicites dans WebKitGTK.</li>
+          <li xml:lang="de">Der gleitende Fortschrittsbalken im Aktualisierungsdialog und im Installationsfuß besitzt nun explizite Basisabmessungen in WebKitGTK.</li>
+          <li xml:lang="pt">A barra de progresso deslizante na janela de atualização e no rodapé da instalação passa a ter dimensões base explícitas no WebKitGTK.</li>
+          <li xml:lang="it">La barra di avanzamento scorrevole nella finestra di aggiornamento e nel piè di pagina dell’installazione ora ha dimensioni di base esplicite in WebKitGTK.</li>
+          <li xml:lang="ro">Bara de progres glisantă din fereastra de actualizare și din subsolul instalării are acum dimensiuni de bază explicite în WebKitGTK.</li>
+          <li xml:lang="ru">Скользящий индикатор прогресса в окне обновления и в нижней части установки теперь имеет явные базовые размеры в WebKitGTK.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-5" date="2026-12-08">
+      <description>
+        <p>The system update during installation no longer pulls in recommended packages that the image does not ship.</p>
+        <p xml:lang="es">La actualización del sistema durante la instalación ya no instala paquetes recomendados que la imagen no incluye.</p>
+        <p xml:lang="fr">La mise à jour du système pendant l’installation n’installe plus les paquets recommandés que l’image n’inclut pas.</p>
+        <p xml:lang="de">Die Systemaktualisierung während der Installation zieht keine empfohlenen Pakete mehr nach, die das Image nicht enthält.</p>
+        <p xml:lang="pt">A atualização do sistema durante a instalação já não instala pacotes recomendados que a imagem não inclui.</p>
+        <p xml:lang="it">L’aggiornamento del sistema durante l’installazione non installa più pacchetti raccomandati non inclusi nell’immagine.</p>
+        <p xml:lang="ro">Actualizarea sistemului din timpul instalării nu mai trage pachete recomandate care nu sunt incluse în imagine.</p>
+        <p xml:lang="ru">Обновление системы во время установки больше не подтягивает рекомендуемые пакеты, которых нет в образе.</p>
+        <ul>
+          <li>apt-get full-upgrade during installation now runs with --no-install-recommends, so upgrading existing packages no longer installs uninstalled Recommends such as plasma-discover on Tyson.</li>
+          <li xml:lang="es">apt-get full-upgrade durante la instalación se ejecuta ahora con --no-install-recommends, de modo que actualizar los paquetes existentes ya no instala recomendados ausentes como plasma-discover en Tyson.</li>
+          <li xml:lang="fr">apt-get full-upgrade pendant l’installation s’exécute désormais avec --no-install-recommends, afin que la mise à jour des paquets existants n’installe plus les paquets recommandés absents comme plasma-discover sur Tyson.</li>
+          <li xml:lang="de">apt-get full-upgrade wird während der Installation nun mit --no-install-recommends ausgeführt, sodass beim Aktualisieren vorhandener Pakete keine fehlenden empfohlenen Pakete wie plasma-discover unter Tyson mehr installiert werden.</li>
+          <li xml:lang="pt">O apt-get full-upgrade durante a instalação passa a ser executado com --no-install-recommends, para que a atualização dos pacotes existentes deixe de instalar recomendações ausentes como o plasma-discover no Tyson.</li>
+          <li xml:lang="it">apt-get full-upgrade durante l’installazione viene ora eseguito con --no-install-recommends, così l’aggiornamento dei pacchetti esistenti non installa più pacchetti raccomandati assenti come plasma-discover su Tyson.</li>
+          <li xml:lang="ro">apt-get full-upgrade din timpul instalării rulează acum cu --no-install-recommends, astfel încât actualizarea pachetelor existente să nu mai instaleze pachete recomandate lipsă precum plasma-discover pe Tyson.</li>
+          <li xml:lang="ru">apt-get full-upgrade во время установки теперь запускается с --no-install-recommends, поэтому обновление существующих пакетов больше не устанавливает отсутствующие рекомендуемые пакеты вроде plasma-discover в Tyson.</li>
+          <li>No APT pinning is added, so users who want to install plasma-discover or other recommended packages manually after installation can still do so.</li>
+          <li xml:lang="es">No se añade ningún pinning de APT, de modo que quien quiera instalar plasma-discover u otros paquetes recomendados manualmente tras instalar el sistema puede hacerlo sin restricciones.</li>
+          <li xml:lang="fr">Aucun pinning APT n’est ajouté, afin que quiconque souhaite installer manuellement plasma-discover ou d’autres paquets recommandés après l’installation puisse le faire librement.</li>
+          <li xml:lang="de">Es wird kein APT-Pinning hinzugefügt, sodass Nutzer, die plasma-discover oder andere empfohlene Pakete nach der Installation manuell installieren möchten, dies weiterhin tun können.</li>
+          <li xml:lang="pt">Não é adicionado qualquer pinning de APT, pelo que quem quiser instalar o plasma-discover ou outros pacotes recomendados manualmente após a instalação continua a poder fazê-lo.</li>
+          <li xml:lang="it">Non viene aggiunto alcun pinning APT, così chi desidera installare manualmente plasma-discover o altri pacchetti raccomandati dopo l’installazione può continuare a farlo.</li>
+          <li xml:lang="ro">Nu se adaugă niciun pinning APT, astfel încât cei care doresc să instaleze manual plasma-discover sau alte pachete recomandate după instalare o pot face în continuare.</li>
+          <li xml:lang="ru">Никакой pinning APT не добавляется, поэтому пользователи, желающие установить plasma-discover или другие рекомендуемые пакеты вручную после установки системы, по-прежнему могут это сделать.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-4" date="2026-12-06">
+      <description>
+        <p>The installed system keeps what the image brings: the wallpaper of the login screen, the shell of the user and access to the system journal.</p>
+        <p xml:lang="es">El sistema instalado conserva lo que trae la imagen: el fondo de la pantalla de inicio de sesión, la shell del usuario y el acceso al registro del sistema.</p>
+        <p xml:lang="fr">Le système installé garde ce qu’apporte l’image : le fond de l’écran de connexion, le shell de l’utilisateur et l’accès au journal du système.</p>
+        <p xml:lang="de">Das installierte System behält, was das Image mitbringt: den Hintergrund des Anmeldebildschirms, die Shell des Benutzers und den Zugriff auf das Systemjournal.</p>
+        <p xml:lang="pt">O sistema instalado mantém o que a imagem traz: o fundo do ecrã de início de sessão, a shell do utilizador e o acesso ao registo do sistema.</p>
+        <p xml:lang="it">Il sistema installato mantiene ciò che porta l’immagine: lo sfondo della schermata di accesso, la shell dell’utente e l’accesso al registro di sistema.</p>
+        <p xml:lang="ro">Sistemul instalat păstrează ce aduce imaginea: fundalul ecranului de autentificare, shell-ul utilizatorului și accesul la jurnalul sistemului.</p>
+        <p xml:lang="ru">Установленная система сохраняет то, что несёт образ: фон экрана входа, оболочку пользователя и доступ к системному журналу.</p>
+        <ul>
+          <li>Tyron: the installer no longer puts a fixed picture on the login screen, which shows the wallpaper of each user.</li>
+          <li xml:lang="es">Tyron: el instalador ya no pone una imagen fija en la pantalla de inicio de sesión, que muestra el fondo de cada usuario.</li>
+          <li xml:lang="fr">Tyron : l’installateur ne met plus d’image fixe sur l’écran de connexion, qui affiche le fond de chaque utilisateur.</li>
+          <li xml:lang="de">Tyron: Das Installationsprogramm setzt kein festes Bild mehr auf den Anmeldebildschirm, der den Hintergrund jedes Benutzers zeigt.</li>
+          <li xml:lang="pt">Tyron: o instalador já não põe uma imagem fixa no ecrã de início de sessão, que mostra o fundo de cada utilizador.</li>
+          <li xml:lang="it">Tyron: il programma di installazione non mette più un’immagine fissa nella schermata di accesso, che mostra lo sfondo di ogni utente.</li>
+          <li xml:lang="ro">Tyron: programul de instalare nu mai pune o imagine fixă pe ecranul de autentificare, care arată fundalul fiecărui utilizator.</li>
+          <li xml:lang="ru">Tyron: установщик больше не ставит фиксированную картинку на экран входа, который показывает фон каждого пользователя.</li>
+          <li>The new user gets the shell the image gives its live user (zsh in Soplos) instead of always bash.</li>
+          <li xml:lang="es">El usuario nuevo recibe la shell que la imagen da a su usuario live (zsh en Soplos) en lugar de bash siempre.</li>
+          <li xml:lang="fr">Le nouvel utilisateur reçoit le shell que l’image donne à son utilisateur live (zsh dans Soplos) au lieu de toujours bash.</li>
+          <li xml:lang="de">Der neue Benutzer erhält die Shell, die das Image seinem Live-Benutzer gibt (zsh in Soplos), statt immer bash.</li>
+          <li xml:lang="pt">O novo utilizador recebe a shell que a imagem dá ao seu utilizador live (zsh no Soplos) em vez de sempre bash.</li>
+          <li xml:lang="it">Il nuovo utente riceve la shell che l’immagine dà al suo utente live (zsh in Soplos) invece di sempre bash.</li>
+          <li xml:lang="ro">Utilizatorul nou primește shell-ul pe care imaginea îl dă utilizatorului live (zsh în Soplos) în loc de bash mereu.</li>
+          <li xml:lang="ru">Новый пользователь получает оболочку, которую образ даёт своему live-пользователю (zsh в Soplos), а не всегда bash.</li>
+          <li>The new user is in the systemd-journal group, so Soplos System Service can show the earlier boots.</li>
+          <li xml:lang="es">El usuario nuevo está en el grupo systemd-journal, para que Soplos System Service pueda mostrar los arranques anteriores.</li>
+          <li xml:lang="fr">Le nouvel utilisateur est dans le groupe systemd-journal, pour que Soplos System Service puisse afficher les démarrages précédents.</li>
+          <li xml:lang="de">Der neue Benutzer ist in der Gruppe systemd-journal, damit Soplos System Service die früheren Starts anzeigen kann.</li>
+          <li xml:lang="pt">O novo utilizador está no grupo systemd-journal, para que o Soplos System Service possa mostrar os arranques anteriores.</li>
+          <li xml:lang="it">Il nuovo utente è nel gruppo systemd-journal, così Soplos System Service può mostrare gli avvii precedenti.</li>
+          <li xml:lang="ro">Utilizatorul nou este în grupul systemd-journal, ca Soplos System Service să poată arăta pornirile anterioare.</li>
+          <li xml:lang="ru">Новый пользователь входит в группу systemd-journal, чтобы Soplos System Service мог показывать прошлые загрузки.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-3" date="2026-12-02">
+      <description>
+        <p>The window that offers the update of the installer is clearer while it updates.</p>
+        <p xml:lang="es">La ventana que ofrece actualizar el instalador es más clara mientras actualiza.</p>
+        <p xml:lang="fr">La fenêtre qui propose la mise à jour de l’installateur est plus claire pendant la mise à jour.</p>
+        <p xml:lang="de">Das Fenster, das die Aktualisierung des Installationsprogramms anbietet, ist während der Aktualisierung klarer.</p>
+        <p xml:lang="pt">A janela que oferece a atualização do instalador é mais clara enquanto atualiza.</p>
+        <p xml:lang="it">La finestra che propone l’aggiornamento del programma di installazione è più chiara durante l’aggiornamento.</p>
+        <p xml:lang="ro">Fereastra care oferă actualizarea programului de instalare este mai clară în timpul actualizării.</p>
+        <p xml:lang="ru">Окно, предлагающее обновить установщик, стало понятнее во время обновления.</p>
+        <ul>
+          <li>It no longer shows the two buttons while it updates: before, the disabled one looked active and Continue without updating did nothing.</li>
+          <li xml:lang="es">Ya no muestra los dos botones mientras actualiza: antes, el desactivado parecía activo y Continuar sin actualizar no hacía nada.</li>
+          <li xml:lang="fr">Elle n’affiche plus les deux boutons pendant la mise à jour : avant, le bouton désactivé semblait actif et Continuer sans mettre à jour ne faisait rien.</li>
+          <li xml:lang="de">Es zeigt während der Aktualisierung nicht mehr die beiden Schaltflächen: Vorher wirkte die deaktivierte aktiv, und „Ohne Aktualisierung fortfahren“ tat nichts.</li>
+          <li xml:lang="pt">Já não mostra os dois botões enquanto atualiza: antes, o desativado parecia ativo e Continuar sem atualizar não fazia nada.</li>
+          <li xml:lang="it">Non mostra più i due pulsanti durante l’aggiornamento: prima quello disattivato sembrava attivo e Continua senza aggiornare non faceva nulla.</li>
+          <li xml:lang="ro">Nu mai arată cele două butoane în timpul actualizării: înainte, cel dezactivat părea activ, iar Continuă fără actualizare nu făcea nimic.</li>
+          <li xml:lang="ru">Во время обновления оно больше не показывает две кнопки: раньше отключённая выглядела активной, а «Продолжить без обновления» ничего не делала.</li>
+          <li>Its title now says that the installer is being updated, and a thin bar slides under the text, as in the other Soplos apps.</li>
+          <li xml:lang="es">Su título ahora dice que el instalador se está actualizando, y una barra fina se desliza bajo el texto, como en las demás apps de Soplos.</li>
+          <li xml:lang="fr">Son titre indique désormais que l’installateur est en cours de mise à jour, et une barre fine glisse sous le texte, comme dans les autres applications Soplos.</li>
+          <li xml:lang="de">Sein Titel sagt jetzt, dass das Installationsprogramm aktualisiert wird, und ein dünner Balken gleitet unter dem Text, wie in den anderen Soplos-Apps.</li>
+          <li xml:lang="pt">O título agora diz que o instalador está a ser atualizado, e uma barra fina desliza sob o texto, como nas outras apps do Soplos.</li>
+          <li xml:lang="it">Il titolo ora dice che il programma di installazione si sta aggiornando, e una barra sottile scorre sotto il testo, come nelle altre app Soplos.</li>
+          <li xml:lang="ro">Titlul spune acum că programul de instalare se actualizează, iar o bară subțire alunecă sub text, ca în celelalte aplicații Soplos.</li>
+          <li xml:lang="ru">Заголовок теперь сообщает, что установщик обновляется, а под текстом скользит тонкая полоса, как в других приложениях Soplos.</li>
+          <li>If the update fails, the buttons come back, so it can be tried again or the installation can continue with this version.</li>
+          <li xml:lang="es">Si la actualización falla, los botones vuelven, para poder intentarlo de nuevo o seguir con la instalación con esta versión.</li>
+          <li xml:lang="fr">Si la mise à jour échoue, les boutons reviennent, pour pouvoir réessayer ou poursuivre l’installation avec cette version.</li>
+          <li xml:lang="de">Schlägt die Aktualisierung fehl, kommen die Schaltflächen zurück, damit man es erneut versuchen oder die Installation mit dieser Version fortsetzen kann.</li>
+          <li xml:lang="pt">Se a atualização falhar, os botões voltam, para poder tentar de novo ou continuar a instalação com esta versão.</li>
+          <li xml:lang="it">Se l’aggiornamento fallisce, i pulsanti tornano, per poter riprovare o proseguire l’installazione con questa versione.</li>
+          <li xml:lang="ro">Dacă actualizarea eșuează, butoanele revin, ca să se poată încerca din nou sau să se continue instalarea cu această versiune.</li>
+          <li xml:lang="ru">Если обновление не удалось, кнопки возвращаются, чтобы можно было повторить попытку или продолжить установку с этой версией.</li>
+          <li>Pressing Enter while it updates no longer starts the update a second time.</li>
+          <li xml:lang="es">Pulsar Enter mientras actualiza ya no inicia la actualización una segunda vez.</li>
+          <li xml:lang="fr">Appuyer sur Entrée pendant la mise à jour ne lance plus la mise à jour une seconde fois.</li>
+          <li xml:lang="de">Enter während der Aktualisierung startet die Aktualisierung nicht mehr ein zweites Mal.</li>
+          <li xml:lang="pt">Premir Enter enquanto atualiza já não inicia a atualização uma segunda vez.</li>
+          <li xml:lang="it">Premere Invio durante l’aggiornamento non avvia più l’aggiornamento una seconda volta.</li>
+          <li xml:lang="ro">Apăsarea tastei Enter în timpul actualizării nu mai pornește actualizarea a doua oară.</li>
+          <li xml:lang="ru">Нажатие Enter во время обновления больше не запускает обновление второй раз.</li>
+          <li>The window is drawn by the version already installed, so the images that carry 3.0.0-1 or 3.0.0-2 keep showing the previous one while they update to this one.</li>
+          <li xml:lang="es">La ventana la dibuja la versión ya instalada, así que las imágenes que llevan la 3.0.0-1 o la 3.0.0-2 siguen mostrando la anterior mientras se actualizan a esta.</li>
+          <li xml:lang="fr">La fenêtre est dessinée par la version déjà installée, donc les images qui contiennent la 3.0.0-1 ou la 3.0.0-2 continuent d’afficher l’ancienne pendant qu’elles passent à celle-ci.</li>
+          <li xml:lang="de">Das Fenster wird von der bereits installierten Version gezeichnet, daher zeigen die Images mit 3.0.0-1 oder 3.0.0-2 weiterhin das vorherige, während sie auf diese aktualisieren.</li>
+          <li xml:lang="pt">A janela é desenhada pela versão já instalada, por isso as imagens que levam a 3.0.0-1 ou a 3.0.0-2 continuam a mostrar a anterior enquanto se atualizam para esta.</li>
+          <li xml:lang="it">La finestra è disegnata dalla versione già installata, quindi le immagini che contengono la 3.0.0-1 o la 3.0.0-2 continuano a mostrare la precedente mentre si aggiornano a questa.</li>
+          <li xml:lang="ro">Fereastra este desenată de versiunea deja instalată, așa că imaginile care conțin 3.0.0-1 sau 3.0.0-2 continuă să o arate pe cea veche cât timp se actualizează la aceasta.</li>
+          <li xml:lang="ru">Окно рисует уже установленная версия, поэтому образы с 3.0.0-1 или 3.0.0-2 продолжают показывать прежнее, пока обновляются до этой.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-2" date="2026-11-27">
+      <description>
+        <p>Manual partitioning now resizes existing NTFS, ext and btrfs partitions: the data is kept and the space freed takes new partitions.</p>
+        <p xml:lang="es">El particionado manual ahora redimensiona particiones NTFS, ext y btrfs existentes: los datos se conservan y en el espacio liberado se pueden crear particiones nuevas.</p>
+        <p xml:lang="fr">Le partitionnement manuel redimensionne désormais les partitions NTFS, ext et btrfs existantes : les données sont conservées et l’espace libéré accueille de nouvelles partitions.</p>
+        <p xml:lang="de">Die manuelle Partitionierung ändert jetzt die Größe vorhandener NTFS-, ext- und btrfs-Partitionen: Die Daten bleiben erhalten, und im frei gewordenen Platz lassen sich neue Partitionen anlegen.</p>
+        <p xml:lang="pt">O particionamento manual passa a redimensionar partições NTFS, ext e btrfs existentes: os dados são mantidos e o espaço libertado recebe partições novas.</p>
+        <p xml:lang="it">Il partizionamento manuale ora ridimensiona le partizioni NTFS, ext e btrfs esistenti: i dati vengono conservati e nello spazio liberato si possono creare nuove partizioni.</p>
+        <p xml:lang="ro">Partiționarea manuală redimensionează acum partițiile NTFS, ext și btrfs existente: datele se păstrează, iar în spațiul eliberat se pot crea partiții noi.</p>
+        <p xml:lang="ru">Ручная разметка теперь изменяет размер существующих разделов NTFS, ext и btrfs: данные сохраняются, а в освободившемся месте можно создать новые разделы.</p>
+        <p>Alongside another system, the slider no longer leaves the Next button disabled on disks with unaligned partitions, and it never goes past the size of the partition being shrunk.</p>
+        <p xml:lang="es">Junto a otro sistema, la barra ya no deja el botón Siguiente desactivado en discos con particiones sin alinear, y nunca supera el tamaño de la partición que se reduce.</p>
+        <p xml:lang="fr">À côté d’un autre système, le curseur ne laisse plus le bouton Suivant désactivé sur les disques aux partitions non alignées, et il ne dépasse jamais la taille de la partition réduite.</p>
+        <p xml:lang="de">Neben einem anderen System lässt der Schieberegler die Schaltfläche „Weiter“ auf Datenträgern mit nicht ausgerichteten Partitionen nicht mehr deaktiviert, und er geht nie über die Größe der zu verkleinernden Partition hinaus.</p>
+        <p xml:lang="pt">Ao lado de outro sistema, a barra já não deixa o botão Seguinte desativado em discos com partições desalinhadas, e nunca ultrapassa o tamanho da partição a reduzir.</p>
+        <p xml:lang="it">Accanto a un altro sistema, il cursore non lascia più disattivato il pulsante Avanti sui dischi con partizioni non allineate e non supera mai la dimensione della partizione da ridurre.</p>
+        <p xml:lang="ro">Lângă alt sistem, glisorul nu mai lasă butonul Înainte dezactivat pe discurile cu partiții nealiniate și nu depășește niciodată dimensiunea partiției care se micșorează.</p>
+        <p xml:lang="ru">При установке рядом с другой системой ползунок больше не оставляет кнопку «Далее» неактивной на дисках с невыровненными разделами и никогда не превышает размер уменьшаемого раздела.</p>
+      </description>
+    </release>
+    <release version="3.0.0-1" date="2026-11-25">
+      <description>
+        <p>From the live session the installer looks for a newer version of itself in the Soplos repository and offers to update: it updates, closes and opens again.</p>
+        <p xml:lang="es">Desde la sesión Live, el instalador busca una versión más nueva de sí mismo en el repositorio de Soplos y ofrece actualizarse: se actualiza, se cierra y se abre de nuevo.</p>
+        <p xml:lang="fr">Depuis la session live, l'installateur cherche une version plus récente de lui-même dans le dépôt Soplos et propose de se mettre à jour : il se met à jour, se ferme et s'ouvre à nouveau.</p>
+        <p xml:lang="de">In der Live-Sitzung sucht das Installationsprogramm im Soplos-Repository nach einer neueren Version von sich selbst und bietet die Aktualisierung an: Es aktualisiert sich, schließt sich und öffnet sich erneut.</p>
+        <p xml:lang="pt">A partir da sessão live, o instalador procura uma versão mais recente de si mesmo no repositório Soplos e oferece-se para atualizar: atualiza-se, fecha e abre de novo.</p>
+        <p xml:lang="it">Dalla sessione live, il programma di installazione cerca una versione più recente di sé nel repository Soplos e propone di aggiornarsi: si aggiorna, si chiude e si riapre.</p>
+        <p xml:lang="ro">Din sesiunea live, programul de instalare caută o versiune mai nouă a sa în depozitul Soplos și oferă actualizarea: se actualizează, se închide și se deschide din nou.</p>
+        <p xml:lang="ru">В live-сессии установщик ищет более новую версию самого себя в репозитории Soplos и предлагает обновиться: он обновляется, закрывается и открывается снова.</p>
+        <p>The kernel of the image no longer comes back next to the chosen one: its metapackage is removed with it, so a newer stock kernel in the repository is not installed.</p>
+        <p xml:lang="es">El kernel de la imagen ya no vuelve junto al elegido: su metapaquete se quita con él, así que no se instala un kernel de serie más nuevo del repositorio.</p>
+        <p xml:lang="fr">Le noyau de l'image ne revient plus à côté de celui choisi : son métapaquet est retiré avec lui, donc un noyau standard plus récent du dépôt n'est pas installé.</p>
+        <p xml:lang="de">Der Kernel des Images kommt nicht mehr neben dem gewählten zurück: Sein Metapaket wird mit ihm entfernt, sodass kein neuerer Standard-Kernel aus dem Repository installiert wird.</p>
+        <p xml:lang="pt">O kernel da imagem já não volta ao lado do escolhido: o seu metapacote é removido com ele, por isso não é instalado um kernel padrão mais recente do repositório.</p>
+        <p xml:lang="it">Il kernel dell'immagine non torna più accanto a quello scelto: il suo metapacchetto viene rimosso insieme, quindi non viene installato un kernel standard più recente del repository.</p>
+        <p xml:lang="ro">Kernelul imaginii nu mai revine lângă cel ales: metapachetul său este eliminat odată cu el, așa că nu se instalează un kernel standard mai nou din depozit.</p>
+        <p xml:lang="ru">Ядро образа больше не возвращается рядом с выбранным: его метапакет удаляется вместе с ним, поэтому более новое стандартное ядро из репозитория не устанавливается.</p>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-11-17">
+      <description>
+        <p>First stable release. It installs Tyron, Tyson and Boro with the boot loader you choose, the kernel for the level of the processor and the drivers the hardware needs, and it replaces Calamares.</p>
+        <p xml:lang="es">Primera versión estable. Instala Tyron, Tyson y Boro con el gestor de arranque que elijas, el kernel para el nivel del procesador y los controladores que necesita el hardware, y sustituye a Calamares.</p>
+        <p xml:lang="fr">Première version stable. Il installe Tyron, Tyson et Boro avec le chargeur d'amorçage que tu choisis, le noyau adapté au niveau du processeur et les pilotes dont le matériel a besoin, et il remplace Calamares.</p>
+        <p xml:lang="de">Erste stabile Version. Es installiert Tyron, Tyson und Boro mit dem gewählten Bootloader, dem Kernel für die Stufe des Prozessors und den Treibern, die die Hardware braucht, und ersetzt Calamares.</p>
+        <p xml:lang="pt">Primeira versão estável. Instala o Tyron, o Tyson e o Boro com o gestor de arranque que escolheres, o kernel para o nível do processador e os controladores de que o hardware precisa, e substitui o Calamares.</p>
+        <p xml:lang="it">Prima versione stabile. Installa Tyron, Tyson e Boro con il boot loader che scegli, il kernel per il livello del processore e i driver di cui l'hardware ha bisogno, e sostituisce Calamares.</p>
+        <p xml:lang="ro">Prima versiune stabilă. Instalează Tyron, Tyson și Boro cu încărcătorul de pornire ales, kernelul pentru nivelul procesorului și driverele de care are nevoie hardware-ul, și înlocuiește Calamares.</p>
+        <p xml:lang="ru">Первая стабильная версия. Устанавливает Tyron, Tyson и Boro с выбранным загрузчиком, ядром для уровня процессора и драйверами, нужными оборудованию, и заменяет Calamares.</p>
+        <p>Manual partitioning covers every mount point of Calamares and partitions of data of your own, with F2FS and JFS for the system and exFAT, NTFS and FAT32 for data.</p>
+        <p xml:lang="es">El particionado manual cubre todos los puntos de montaje de Calamares y particiones de datos propias, con F2FS y JFS para el sistema y exFAT, NTFS y FAT32 para datos.</p>
+        <p xml:lang="fr">Le partitionnement manuel couvre tous les points de montage de Calamares et tes propres partitions de données, avec F2FS et JFS pour le système et exFAT, NTFS et FAT32 pour les données.</p>
+        <p xml:lang="de">Die manuelle Partitionierung deckt alle Einhängepunkte von Calamares und eigene Datenpartitionen ab, mit F2FS und JFS für das System und exFAT, NTFS und FAT32 für Daten.</p>
+        <p xml:lang="pt">O particionamento manual cobre todos os pontos de montagem do Calamares e partições de dados próprias, com F2FS e JFS para o sistema e exFAT, NTFS e FAT32 para dados.</p>
+        <p xml:lang="it">Il partizionamento manuale copre tutti i punti di montaggio di Calamares e partizioni di dati proprie, con F2FS e JFS per il sistema ed exFAT, NTFS e FAT32 per i dati.</p>
+        <p xml:lang="ro">Partiționarea manuală acoperă toate punctele de montare din Calamares și partiții de date proprii, cu F2FS și JFS pentru sistem și exFAT, NTFS și FAT32 pentru date.</p>
+        <p xml:lang="ru">Ручная разметка охватывает все точки монтирования Calamares и собственные разделы данных, с F2FS и JFS для системы и exFAT, NTFS и FAT32 для данных.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

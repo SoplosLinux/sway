@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.gamingpanel</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Soplos Gaming Panel</name>
+  <summary>Live gaming companion for Soplos Linux</summary>
+  <description>
+    <p>
+      Soplos Gaming Panel is the visual surface of the machine while a game
+      runs: it controls GameMode, reads and writes the configuration of
+      MangoHud, watches the use of the processor, the graphics card, the
+      memory, the temperatures, the fans and the voltages, and opens the games
+      that are already installed, both from the menu of the desktop and from
+      Steam.
+    </p>
+    <p>
+      A small overlay can be drawn over the game, with the cells the player
+      ticks: frames per second, frametime, use and temperature of the processor
+      and the graphics card, watts, clocks, VRAM, memory and network.
+    </p>
+    <p>
+      The tools it controls are the ones that Soplos Welcome installs in its
+      Gaming Center. The panel does not install them again: it offers the
+      same installation as a fallback when they are missing.
+    </p>
+  </description>
+  <launchable type="desktop-id">soplos-gaming-panel.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-gaming-panel-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Monitor with the use of the processor, the graphics card and the memory</caption>
+      <caption xml:lang="es">Monitor con el uso del procesador, de la tarjeta gráfica y de la memoria</caption>
+      <caption xml:lang="en">Monitor with the use of the processor, the graphics card and the memory</caption>
+      <caption xml:lang="fr">Moniteur avec l'utilisation du processeur, de la carte graphique et de la mémoire</caption>
+      <caption xml:lang="de">Monitor mit der Auslastung von Prozessor, Grafikkarte und Arbeitsspeicher</caption>
+      <caption xml:lang="pt">Monitor com o uso do processador, da placa gráfica e da memória</caption>
+      <caption xml:lang="it">Monitor con l'uso del processore, della scheda grafica e della memoria</caption>
+      <caption xml:lang="ro">Monitor cu utilizarea procesorului, a plăcii grafice și a memoriei</caption>
+      <caption xml:lang="ru">Монитор с загрузкой процессора, видеокарты и памяти</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-gaming-panel-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>GameMode with the state of the mode, the profile and the optimizations of the system</caption>
+      <caption xml:lang="es">GameMode con el estado del modo, el perfil y las optimizaciones del sistema</caption>
+      <caption xml:lang="en">GameMode with the state of the mode, the profile and the optimizations of the system</caption>
+      <caption xml:lang="fr">GameMode avec l'état du mode, le profil et les optimisations du système</caption>
+      <caption xml:lang="de">GameMode mit Zustand des Modus, Profil und Systemoptimierungen</caption>
+      <caption xml:lang="pt">GameMode com o estado do modo, o perfil e as otimizações do sistema</caption>
+      <caption xml:lang="it">GameMode con lo stato della modalità, il profilo e le ottimizzazioni di sistema</caption>
+      <caption xml:lang="ro">GameMode cu starea modului, profilul și optimizările sistemului</caption>
+      <caption xml:lang="ru">GameMode с состоянием режима, профилем и оптимизациями системы</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-gaming-panel-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>The keys of the MangoHud file as boxes, grouped in sections</caption>
+      <caption xml:lang="es">Las claves del archivo de MangoHud como casillas, agrupadas en secciones</caption>
+      <caption xml:lang="en">The keys of the MangoHud file as boxes, grouped in sections</caption>
+      <caption xml:lang="fr">Les clés du fichier de MangoHud sous forme de cases, groupées en sections</caption>
+      <caption xml:lang="de">Die Schlüssel der MangoHud-Datei als Kästchen, in Abschnitten gruppiert</caption>
+      <caption xml:lang="pt">As chaves do ficheiro do MangoHud como caixas, agrupadas em secções</caption>
+      <caption xml:lang="it">Le chiavi del file di MangoHud come caselle, raggruppate in sezioni</caption>
+      <caption xml:lang="ro">Cheile fișierului MangoHud ca bifă, grupate în secțiuni</caption>
+      <caption xml:lang="ru">Ключи файла MangoHud в виде флажков, сгруппированные по разделам</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-gaming-panel-3.0/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>The library, with the games of the desktop menu and of Steam</caption>
+      <caption xml:lang="es">La biblioteca, con los juegos del menú del escritorio y de Steam</caption>
+      <caption xml:lang="en">The library, with the games of the desktop menu and of Steam</caption>
+      <caption xml:lang="fr">La bibliothèque, avec les jeux du menu du bureau et de Steam</caption>
+      <caption xml:lang="de">Die Bibliothek mit den Spielen aus dem Desktop-Menü und aus Steam</caption>
+      <caption xml:lang="pt">A biblioteca, com os jogos do menu do ambiente de trabalho e do Steam</caption>
+      <caption xml:lang="it">La libreria, con i giochi del menu del desktop e di Steam</caption>
+      <caption xml:lang="ro">Biblioteca, cu jocurile din meniul desktopului și din Steam</caption>
+      <caption xml:lang="ru">Библиотека с играми из меню рабочего стола и Steam</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-gaming-panel-3.0/main/src-tauri/resources/screenshots/screenshot05.png</image>
+      <caption>Settings with the shortcuts, the overlay and the start with the session</caption>
+      <caption xml:lang="es">Ajustes con los atajos, la superposición y el inicio con la sesión</caption>
+      <caption xml:lang="en">Settings with the shortcuts, the overlay and the start with the session</caption>
+      <caption xml:lang="fr">Réglages avec les raccourcis, la superposition et le démarrage avec la session</caption>
+      <caption xml:lang="de">Einstellungen mit Tastenkürzeln, Overlay und Start mit der Sitzung</caption>
+      <caption xml:lang="pt">Definições com os atalhos, a sobreposição e o arranque com a sessão</caption>
+      <caption xml:lang="it">Impostazioni con le scorciatoie, la sovrapposizione e l'avvio con la sessione</caption>
+      <caption xml:lang="ro">Setări cu scurtăturile, suprapunerea și pornirea cu sesiunea</caption>
+      <caption xml:lang="ru">Настройки с сочетаниями клавиш, оверлеем и запуском с сеансом</caption>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://soplos.org</url>
+  <url type="bugtracker">https://github.com/SoplosLinux/soplos-gaming-panel-3.0/issues</url>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Utility</category>
+    <category>Game</category>
+  </categories>
+  <releases>
+    <release version="3.0.0-3" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-2" date="2026-12-09">
+      <description>
+        <p>Fixes the window showing in pieces in virtual machines with WebKitGTK 2.54.</p>
+        <p xml:lang="es">Corrige la ventana que se veía a trozos en máquinas virtuales con WebKitGTK 2.54.</p>
+        <p xml:lang="fr">Corrige la fenêtre qui s'affichait par morceaux dans les machines virtuelles avec WebKitGTK 2.54.</p>
+        <p xml:lang="pt">Corrige a janela que aparecia aos pedaços em máquinas virtuais com WebKitGTK 2.54.</p>
+        <p xml:lang="de">Behebt das stückweise dargestellte Fenster in virtuellen Maschinen mit WebKitGTK 2.54.</p>
+        <p xml:lang="it">Risolve la finestra mostrata a pezzi nelle macchine virtuali con WebKitGTK 2.54.</p>
+        <p xml:lang="ru">Исправляет окно, которое отображалось кусками в виртуальных машинах с WebKitGTK 2.54.</p>
+        <p xml:lang="ro">Remediază fereastra afișată pe bucăți în mașinile virtuale cu WebKitGTK 2.54.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-1" date="2026-11-27">
+      <description>
+        <p>The descriptions of the schedulers follow scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal and scx_rvtime are new and marked as experimental, scx_tickless is experimental now, and scx_rustland and scx_rlfifo are gone.</p>
+        <p xml:lang="es">Las descripciones de los planificadores siguen a scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal y scx_rvtime son nuevos y están marcados como experimentales, scx_tickless pasa a ser experimental y desaparecen scx_rustland y scx_rlfifo.</p>
+        <p xml:lang="fr">Les descriptions des ordonnanceurs suivent scx 1.1.5 : scx_rburst, scx_reevdf, scx_rlocal et scx_rvtime sont nouveaux et signalés comme expérimentaux, scx_tickless devient expérimental, et scx_rustland et scx_rlfifo disparaissent.</p>
+        <p xml:lang="de">Die Beschreibungen der Scheduler folgen scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal und scx_rvtime sind neu und als experimentell markiert, scx_tickless ist jetzt experimentell, und scx_rustland und scx_rlfifo entfallen.</p>
+        <p xml:lang="pt">As descrições dos escalonadores seguem o scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal e scx_rvtime são novos e estão marcados como experimentais, scx_tickless passa a ser experimental e saem scx_rustland e scx_rlfifo.</p>
+        <p xml:lang="it">Le descrizioni degli scheduler seguono scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal e scx_rvtime sono nuovi e segnati come sperimentali, scx_tickless ora è sperimentale, e scx_rustland e scx_rlfifo non ci sono più.</p>
+        <p xml:lang="ro">Descrierile planificatoarelor urmează scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal și scx_rvtime sunt noi și marcate ca experimentale, scx_tickless devine experimental, iar scx_rustland și scx_rlfifo dispar.</p>
+        <p xml:lang="ru">Описания планировщиков соответствуют scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal и scx_rvtime новые и отмечены как экспериментальные, scx_tickless теперь экспериментальный, а scx_rustland и scx_rlfifo убраны.</p>
+        <p>The corner of the window no longer shows the Debian revision of the version.</p>
+        <p xml:lang="es">La esquina de la ventana ya no muestra la revisión Debian de la versión.</p>
+        <p xml:lang="fr">Le coin de la fenêtre n’affiche plus la révision Debian de la version.</p>
+        <p xml:lang="de">Die Ecke des Fensters zeigt die Debian-Revision der Version nicht mehr an.</p>
+        <p xml:lang="pt">O canto da janela já não mostra a revisão Debian da versão.</p>
+        <p xml:lang="it">L’angolo della finestra non mostra più la revisione Debian della versione.</p>
+        <p xml:lang="ro">Colțul ferestrei nu mai afișează revizia Debian a versiunii.</p>
+        <p xml:lang="ru">В углу окна больше не показывается ревизия Debian версии.</p>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-11-18">
+      <description>
+        <p>First stable release, in the 3.0 stack of Soplos Linux.</p>
+        <p xml:lang="es">Primera versión estable, en el stack 3.0 de Soplos Linux.</p>
+        <p xml:lang="fr">Première version stable, dans la pile 3.0 de Soplos Linux.</p>
+        <p xml:lang="de">Erste stabile Version, im 3.0-Stack von Soplos Linux.</p>
+        <p xml:lang="pt">Primeira versão estável, no stack 3.0 do Soplos Linux.</p>
+        <p xml:lang="it">Prima versione stabile, nello stack 3.0 di Soplos Linux.</p>
+        <p xml:lang="ro">Prima versiune stabilă, în stiva 3.0 a Soplos Linux.</p>
+        <p xml:lang="ru">Первая стабильная версия в стеке 3.0 Soplos Linux.</p>
+        <p>Control of GameMode and of the sched_ext schedulers, one profile and
+        one scheduler per game, the levers of the kernel with their value while
+        a game runs, and the history of the games played.</p>
+        <p xml:lang="es">Control de GameMode y de los planificadores sched_ext, un perfil y un planificador por juego, los ajustes del kernel con su valor mientras se ejecuta un juego y el historial de partidas.</p>
+        <p xml:lang="fr">Contrôle de GameMode et des ordonnanceurs sched_ext, un profil et un ordonnanceur par jeu, les réglages du noyau avec leur valeur pendant qu’un jeu tourne, et l’historique des parties.</p>
+        <p xml:lang="de">Steuerung von GameMode und den sched_ext-Schedulern, ein Profil und ein Scheduler pro Spiel, die Stellschrauben des Kernels mit ihrem Wert während eines Spiels und der Verlauf der gespielten Spiele.</p>
+        <p xml:lang="pt">Controlo do GameMode e dos escalonadores sched_ext, um perfil e um escalonador por jogo, os ajustes do kernel com o seu valor enquanto um jogo corre e o histórico dos jogos jogados.</p>
+        <p xml:lang="it">Controllo di GameMode e degli scheduler sched_ext, un profilo e uno scheduler per gioco, le leve del kernel con il loro valore mentre un gioco è in esecuzione e la cronologia delle partite.</p>
+        <p xml:lang="ro">Controlul GameMode și al planificatoarelor sched_ext, un profil și un planificator pentru fiecare joc, reglajele kernelului cu valoarea lor cât rulează un joc și istoricul jocurilor jucate.</p>
+        <p xml:lang="ru">Управление GameMode и планировщиками sched_ext, свой профиль и планировщик для каждой игры, параметры ядра с их значениями во время игры и история сыгранного.</p>
+        <p>Monitor of the machine with the temperatures, the fans, the voltages
+        and the watts of every sensor, the processes with the most load and a
+        chart of the last hour.</p>
+        <p xml:lang="es">Monitor del equipo con las temperaturas, los ventiladores, los voltajes y los vatios de cada sensor, los procesos con más carga y una gráfica de la última hora.</p>
+        <p xml:lang="fr">Moniteur de la machine avec les températures, les ventilateurs, les tensions et les watts de chaque capteur, les processus les plus chargés et un graphique de la dernière heure.</p>
+        <p xml:lang="de">Systemmonitor mit Temperaturen, Lüftern, Spannungen und Watt jedes Sensors, den Prozessen mit der höchsten Last und einem Diagramm der letzten Stunde.</p>
+        <p xml:lang="pt">Monitor da máquina com as temperaturas, as ventoinhas, as tensões e os watts de cada sensor, os processos com mais carga e um gráfico da última hora.</p>
+        <p xml:lang="it">Monitor del computer con le temperature, le ventole, le tensioni e i watt di ogni sensore, i processi con più carico e un grafico dell’ultima ora.</p>
+        <p xml:lang="ro">Monitor al calculatorului cu temperaturile, ventilatoarele, tensiunile și wații fiecărui senzor, procesele cu cea mai mare încărcare și un grafic al ultimei ore.</p>
+        <p xml:lang="ru">Монитор компьютера с температурами, вентиляторами, напряжениями и ваттами каждого датчика, самыми нагружающими процессами и графиком за последний час.</p>
+        <p>Overlay whose cells the user ticks, and MangoHud configuration with
+        the keys of its file as boxes, a key added by hand and the log the panel
+        reads the frames per second from.</p>
+        <p xml:lang="es">Overlay con las celdas que marque el usuario, y configuración de MangoHud con las claves de su archivo como casillas, claves añadidas a mano y el registro del que el panel lee los fotogramas por segundo.</p>
+        <p xml:lang="fr">Overlay dont l’utilisateur coche les cases, et configuration de MangoHud avec les clés de son fichier sous forme de cases, une clé ajoutée à la main et le journal d’où le panneau lit les images par seconde.</p>
+        <p xml:lang="de">Overlay, dessen Zellen der Benutzer ankreuzt, und MangoHud-Konfiguration mit den Schlüsseln der Datei als Kästchen, einem von Hand ergänzten Schlüssel und dem Protokoll, aus dem das Panel die Bilder pro Sekunde liest.</p>
+        <p xml:lang="pt">Overlay com as células que o utilizador marcar, e configuração do MangoHud com as chaves do seu ficheiro em caixas, uma chave acrescentada à mão e o registo de onde o painel lê os fotogramas por segundo.</p>
+        <p xml:lang="it">Overlay con le celle spuntate dall’utente, e configurazione di MangoHud con le chiavi del suo file come caselle, una chiave aggiunta a mano e il log da cui il pannello legge i fotogrammi al secondo.</p>
+        <p xml:lang="ro">Overlay cu celulele bifate de utilizator și configurarea MangoHud cu cheile fișierului ca bife, o cheie adăugată de mână și jurnalul din care panoul citește cadrele pe secundă.</p>
+        <p xml:lang="ru">Оверлей с ячейками, отмеченными пользователем, и настройка MangoHud: ключи его файла в виде флажков, добавление ключа вручную и журнал, из которого панель читает кадры в секунду.</p>
+        <p>Library of the installed games, taken from the desktop menu and from
+        the manifests of Steam, with the cover of each one.</p>
+        <p xml:lang="es">Biblioteca de los juegos instalados, tomada del menú del escritorio y de los manifiestos de Steam, con la carátula de cada uno.</p>
+        <p xml:lang="fr">Bibliothèque des jeux installés, tirée du menu du bureau et des manifestes de Steam, avec la jaquette de chacun.</p>
+        <p xml:lang="de">Bibliothek der installierten Spiele aus dem Anwendungsmenü und den Steam-Manifesten, mit dem Cover jedes Spiels.</p>
+        <p xml:lang="pt">Biblioteca dos jogos instalados, tirada do menu do ambiente de trabalho e dos manifestos do Steam, com a capa de cada um.</p>
+        <p xml:lang="it">Libreria dei giochi installati, presa dal menu del desktop e dai manifest di Steam, con la copertina di ognuno.</p>
+        <p xml:lang="ro">Biblioteca jocurilor instalate, preluată din meniul desktopului și din manifestele Steam, cu coperta fiecăruia.</p>
+        <p xml:lang="ru">Библиотека установленных игр из меню рабочего стола и манифестов Steam, с обложкой каждой.</p>
+      </description>
+    </release>
+  </releases>
+</component>

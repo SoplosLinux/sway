@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.plymouthmanager</id>
+  <pkgname>soplos-plymouth-manager</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Plymouth Manager</name>
+  <name xml:lang="es">Gestor Plymouth Soplos</name>
+  <name xml:lang="fr">Gestionnaire Plymouth Soplos</name>
+  <name xml:lang="de">Soplos Plymouth-Manager</name>
+  <name xml:lang="pt">Gestor Plymouth Soplos</name>
+  <name xml:lang="it">Gestore Plymouth Soplos</name>
+  <name xml:lang="ro">Manager Plymouth Soplos</name>
+  <name xml:lang="ru">Менеджер Plymouth Soplos</name>
+
+  <summary>Plymouth boot splash theme manager for Soplos Linux</summary>
+  <summary xml:lang="es">Gestor de temas de arranque Plymouth para Soplos Linux</summary>
+  <summary xml:lang="fr">Gestionnaire de thèmes de démarrage Plymouth pour Soplos Linux</summary>
+  <summary xml:lang="de">Plymouth-Manager für die Startbildschirm-Themes von Soplos Linux</summary>
+  <summary xml:lang="pt">Gestor de temas de arranque Plymouth para o Soplos Linux</summary>
+  <summary xml:lang="it">Gestore dei temi di avvio Plymouth per Soplos Linux</summary>
+  <summary xml:lang="ro">Manager de teme de pornire Plymouth pentru Soplos Linux</summary>
+  <summary xml:lang="ru">Менеджер тем загрузочного экрана Plymouth для Soplos Linux</summary>
+
+  <description>
+    <p>
+      Soplos Plymouth Manager chooses, previews, installs and removes the
+      Plymouth boot splash themes of Soplos Linux. It works on Xfce, Plasma and
+      GNOME, with X11 or Wayland, and rebuilds the initramfs with dracut or with
+      initramfs-tools, whichever the system uses. Every change to the system
+      goes through a Polkit-authenticated helper and the window never runs as
+      root.
+    </p>
+    <p xml:lang="es">
+      El Gestor Plymouth Soplos elige, previsualiza, instala y quita los temas
+      de arranque Plymouth de Soplos Linux. Funciona en Xfce, Plasma y GNOME,
+      con X11 o Wayland, y reconstruye el initramfs con dracut o con
+      initramfs-tools, el que use el sistema. Cada cambio en el sistema pasa por
+      un ayudante autenticado con Polkit y la ventana nunca se ejecuta como root.
+    </p>
+    <p xml:lang="fr">
+      Le Gestionnaire Plymouth Soplos choisit, prévisualise, installe et
+      supprime les thèmes de démarrage Plymouth de Soplos Linux. Il fonctionne
+      sur Xfce, Plasma et GNOME, avec X11 ou Wayland, et reconstruit l'initramfs
+      avec dracut ou initramfs-tools, selon le système. Chaque modification du
+      système passe par un assistant authentifié par Polkit et la fenêtre ne
+      s'exécute jamais en root.
+    </p>
+    <p xml:lang="de">
+      Der Soplos Plymouth-Manager wählt die Plymouth-Themes des Startbildschirms
+      von Soplos Linux aus, zeigt sie in der Vorschau, installiert und entfernt
+      sie. Er läuft unter Xfce, Plasma und GNOME, mit X11 oder Wayland, und
+      erzeugt das Initramfs mit dracut oder initramfs-tools neu, je nachdem, was
+      das System verwendet. Jede Änderung am System läuft über einen per Polkit
+      authentifizierten Helfer, und das Fenster läuft nie als root.
+    </p>
+    <p xml:lang="pt">
+      O Gestor Plymouth Soplos escolhe, pré-visualiza, instala e remove os temas
+      de arranque Plymouth do Soplos Linux. Funciona no Xfce, Plasma e GNOME,
+      com X11 ou Wayland, e reconstrói o initramfs com o dracut ou com o
+      initramfs-tools, consoante o que o sistema usa. Cada alteração ao sistema
+      passa por um auxiliar autenticado com o Polkit e a janela nunca corre como
+      root.
+    </p>
+    <p xml:lang="it">
+      Il Gestore Plymouth Soplos sceglie, visualizza in anteprima, installa e
+      rimuove i temi di avvio Plymouth di Soplos Linux. Funziona su Xfce, Plasma
+      e GNOME, con X11 o Wayland, e ricostruisce l'initramfs con dracut o con
+      initramfs-tools, a seconda di ciò che usa il sistema. Ogni modifica al
+      sistema passa da un helper autenticato con Polkit e la finestra non gira
+      mai come root.
+    </p>
+    <p xml:lang="ro">
+      Managerul Plymouth Soplos alege, previzualizează, instalează și elimină
+      temele de pornire Plymouth ale Soplos Linux. Funcționează pe Xfce, Plasma
+      și GNOME, cu X11 sau Wayland, și reconstruiește initramfs cu dracut sau cu
+      initramfs-tools, după cum folosește sistemul. Fiecare modificare a
+      sistemului trece printr-un ajutor autentificat cu Polkit, iar fereastra nu
+      rulează niciodată ca root.
+    </p>
+    <p xml:lang="ru">
+      Менеджер Plymouth Soplos выбирает, показывает в предпросмотре,
+      устанавливает и удаляет темы загрузочного экрана Plymouth в Soplos Linux.
+      Он работает в Xfce, Plasma и GNOME с X11 или Wayland и пересобирает
+      initramfs с помощью dracut или initramfs-tools, в зависимости от системы.
+      Каждое изменение системы проходит через помощник с аутентификацией
+      Polkit, а окно никогда не работает от root.
+    </p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+
+  <keywords>
+    <keyword>plymouth</keyword>
+    <keyword>boot</keyword>
+    <keyword>splash</keyword>
+    <keyword>theme</keyword>
+    <keyword>themes</keyword>
+    <keyword>soplos</keyword>
+    <keyword xml:lang="es">arranque</keyword>
+    <keyword xml:lang="es">tema</keyword>
+    <keyword xml:lang="es">temas</keyword>
+    <keyword xml:lang="fr">démarrage</keyword>
+    <keyword xml:lang="fr">thème</keyword>
+    <keyword xml:lang="fr">thèmes</keyword>
+    <keyword xml:lang="de">theme</keyword>
+    <keyword xml:lang="de">themes</keyword>
+    <keyword xml:lang="pt">arranque</keyword>
+    <keyword xml:lang="pt">tema</keyword>
+    <keyword xml:lang="pt">temas</keyword>
+    <keyword xml:lang="it">avvio</keyword>
+    <keyword xml:lang="it">tema</keyword>
+    <keyword xml:lang="it">temi</keyword>
+    <keyword xml:lang="ro">temă</keyword>
+    <keyword xml:lang="ro">teme</keyword>
+    <keyword xml:lang="ru">загрузка</keyword>
+    <keyword xml:lang="ru">тема</keyword>
+    <keyword xml:lang="ru">темы</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-plymouth-manager.desktop</launchable>
+
+  <provides>
+    <binary>soplos-plymouth-manager</binary>
+  </provides>
+
+  <url type="homepage">https://soplos.org</url>
+
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-plymouth-manager-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>The gallery of boot screen themes, with the one in use marked</caption>
+      <caption xml:lang="es">La galería de temas de arranque, con el tema en uso marcado</caption>
+      <caption xml:lang="fr">La galerie des thèmes de démarrage, avec le thème utilisé marqué</caption>
+      <caption xml:lang="de">Die Galerie der Startbildschirm-Themes, das verwendete Theme ist markiert</caption>
+      <caption xml:lang="pt">A galeria de temas de arranque, com o tema em uso marcado</caption>
+      <caption xml:lang="it">La galleria dei temi di avvio, con il tema in uso evidenziato</caption>
+      <caption xml:lang="ro">Galeria temelor de pornire, cu tema în uz marcată</caption>
+      <caption xml:lang="ru">Галерея тем загрузочного экрана с отмеченной используемой темой</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-plymouth-manager-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Removing several selected themes at once</caption>
+      <caption xml:lang="es">Quitar varios temas seleccionados a la vez</caption>
+      <caption xml:lang="fr">Suppression de plusieurs thèmes sélectionnés en une fois</caption>
+      <caption xml:lang="de">Mehrere ausgewählte Themes gleichzeitig entfernen</caption>
+      <caption xml:lang="pt">Remover vários temas selecionados de uma só vez</caption>
+      <caption xml:lang="it">Rimozione di più temi selezionati in una volta</caption>
+      <caption xml:lang="ro">Eliminarea mai multor teme selectate deodată</caption>
+      <caption xml:lang="ru">Удаление нескольких выбранных тем одновременно</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-plymouth-manager-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>A theme shown by the preview before applying it</caption>
+      <caption xml:lang="es">Un tema mostrado por la previsualización antes de aplicarlo</caption>
+      <caption xml:lang="fr">Un thème affiché par la prévisualisation avant de l'appliquer</caption>
+      <caption xml:lang="de">Ein Theme in der Vorschau, bevor es angewendet wird</caption>
+      <caption xml:lang="pt">Um tema mostrado pela pré-visualização antes de o aplicar</caption>
+      <caption xml:lang="it">Un tema mostrato dall'anteprima prima di applicarlo</caption>
+      <caption xml:lang="ro">O temă afișată de previzualizare înainte de a fi aplicată</caption>
+      <caption xml:lang="ru">Тема в предпросмотре перед применением</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0-2" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>The fixed hero banner now uses the same layout as the other 3.0 Soplos applications, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows. The language selector remains in the banner, and the screenshots have been updated.</p>
+        <p xml:lang="es">La cabecera fija usa ahora el mismo diseño que las demás aplicaciones 3.0 de Soplos, y las máquinas virtuales usan renderizado WebKitGTK con memoria compartida para evitar ventanas vacías o dibujadas a medias. El selector de idioma sigue en la cabecera y las capturas se han actualizado.</p>
+        <p xml:lang="fr">La bannière fixe utilise désormais la même mise en page que les autres applications 3.0 de Soplos, et les machines virtuelles utilisent le rendu WebKitGTK en mémoire partagée pour éviter les fenêtres vides ou incomplètes. Le sélecteur de langue reste dans la bannière et les captures ont été mises à jour.</p>
+        <p xml:lang="de">Der feste Hero-Bereich verwendet jetzt dasselbe Layout wie die anderen Soplos-Anwendungen 3.0, und virtuelle Maschinen verwenden WebKitGTK-Rendering im gemeinsamen Speicher, um leere oder teilweise gezeichnete Fenster zu vermeiden. Die Sprachwahl bleibt im Bereich, die Bildschirmfotos wurden aktualisiert.</p>
+        <p xml:lang="pt">A faixa fixa usa agora o mesmo esquema das outras aplicações 3.0 do Soplos, e as máquinas virtuais usam renderização WebKitGTK em memória partilhada para evitar janelas vazias ou parcialmente pintadas. O seletor de idioma permanece na faixa e as capturas foram atualizadas.</p>
+        <p xml:lang="it">La fascia fissa usa ora la stessa disposizione delle altre applicazioni 3.0 di Soplos e le macchine virtuali usano il rendering WebKitGTK in memoria condivisa per evitare finestre vuote o dipinte a metà. Il selettore della lingua resta nella fascia e gli screenshot sono stati aggiornati.</p>
+        <p xml:lang="ro">Zona fixă principală folosește acum același aspect ca celelalte aplicații 3.0 Soplos, iar mașinile virtuale folosesc randarea WebKitGTK în memorie partajată pentru a evita ferestrele goale sau desenate parțial. Selectorul de limbă rămâne în zonă, iar capturile au fost actualizate.</p>
+        <p xml:lang="ru">Фиксированная верхняя панель теперь использует тот же макет, что и другие приложения Soplos 3.0, а виртуальные машины используют общий буфер WebKitGTK для избежания пустых или частично отрисованных окон. Выбор языка остаётся на панели, а снимки экрана обновлены.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 keeps the renderer active and uses shared memory instead of disabling DMA-BUF.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mantiene activo el renderizador y usa memoria compartida en lugar de desactivar DMA-BUF.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 garde le moteur de rendu actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen hält WebKitGTK 2.54 den Renderer aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mantém o renderizador ativo e usa memória partilhada em vez de desativar DMA-BUF.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mantiene attivo il renderer e usa memoria condivisa invece di disattivare DMA-BUF.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 păstrează motorul de randare activ și folosește memorie partajată în loc să dezactiveze DMA-BUF.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 оставляет отрисовщик активным и использует общую память вместо отключения DMA-BUF.</li>
+
+          <li>Changed: the fixed hero banner now matches the 3.0 Soplos layout, with floating window controls and the language selector in the banner.</li>
+          <li xml:lang="es">Cambiado: la cabecera fija coincide ahora con el diseño 3.0 de Soplos, con controles flotantes y el selector de idioma en la cabecera.</li>
+          <li xml:lang="fr">Modifié : la bannière fixe correspond désormais à la disposition 3.0 de Soplos, avec les boutons flottants et le sélecteur de langue dans la bannière.</li>
+          <li xml:lang="de">Geändert: Der feste Hero-Bereich entspricht jetzt dem Soplos-Layout 3.0, mit schwebenden Fensterschaltflächen und Sprachwahl im Bereich.</li>
+          <li xml:lang="pt">Alterado: a faixa fixa coincide agora com o esquema 3.0 do Soplos, com controles flutuantes e seletor de idioma na faixa.</li>
+          <li xml:lang="it">Modificato: l'intestazione fissa corrisponde ora al layout 3.0 di Soplos, con controlli flottanti e selettore della lingua nell'intestazione.</li>
+          <li xml:lang="ro">Modificat: zona principală fixă corespunde acum aspectului 3.0 Soplos, cu butoane flotante și selectorul de limbă în zonă.</li>
+          <li xml:lang="ru">Изменено: фиксированная верхняя панель теперь соответствует макету Soplos 3.0, с плавающими кнопками окна и выбором языка на панели.</li>
+
+          <li>Changed: the screenshot set has been updated.</li>
+          <li xml:lang="es">Cambiado: el conjunto de capturas de pantalla se ha actualizado.</li>
+          <li xml:lang="fr">Modifié : les captures d’écran ont été mises à jour.</li>
+          <li xml:lang="de">Geändert: Die Bildschirmfotos wurden aktualisiert.</li>
+          <li xml:lang="pt">Alterado: o conjunto de capturas de ecrã foi atualizado.</li>
+          <li xml:lang="it">Modificato: la raccolta di screenshot è stata aggiornata.</li>
+          <li xml:lang="ro">Modificat: setul de capturi de ecran a fost actualizat.</li>
+          <li xml:lang="ru">Изменено: набор снимков экрана обновлён.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-11-17">
+      <description>
+        <p>First stable release.</p>
+      </description>
+    </release>
+    <release version="3.0.0-4-beta" date="2026-11-14">
+      <description>
+        <p>Applying a theme rebuilds the initramfs of every kernel with update-initramfs, which also copies it to the EFI partition when the system boots with systemd-boot, so the new theme is seen with the three boot loaders of Soplos Linux Installer.</p>
+      </description>
+    </release>
+    <release version="3.0.0-3-beta" date="2026-11-04">
+      <description>
+        <p>The screenshots are installed with the package, the application metadata points to the installed launcher, and the manual page is the same in the project and in the package.</p>
+      </description>
+    </release>
+    <release version="3.0.0-2-beta" date="2026-10-29">
+      <description>
+        <p>The window no longer has the frame of the system: it is a card with rounded corners and its own minimize, maximize and close buttons.</p>
+      </description>
+    </release>
+    <release version="3.0.0-1-beta" date="2026-10-28">
+      <description>
+        <p>New application icon, new hero image and new screenshots, taken with the interface in English.</p>
+      </description>
+    </release>
+    <release version="3.0.0-beta" date="2026-10-25">
+      <description>
+        <p>First beta of the rewrite of Soplos Plymouth Manager, after the alpha was tested on real hardware.</p>
+      </description>
+    </release>
+    <release version="3.0.0-alpha" date="2026-10-24">
+      <description>
+        <p>First alpha of the rewrite of Soplos Plymouth Manager, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend. It applies, previews, installs and removes themes for real, with dracut or initramfs-tools, on X11 and Wayland. It has not yet been tested on real hardware.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

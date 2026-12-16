@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.welcome</id>
+  <pkgname>soplos-welcome</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Welcome</name>
+  <name xml:lang="es">Bienvenida a Soplos</name>
+  <name xml:lang="en">Soplos Welcome</name>
+  <name xml:lang="fr">Bienvenue à Soplos</name>
+  <name xml:lang="pt">Bem-vindo ao Soplos</name>
+  <name xml:lang="de">Willkommen bei Soplos</name>
+  <name xml:lang="it">Benvenuto in Soplos</name>
+  <name xml:lang="ru">Добро пожаловать в Soplos</name>
+  <name xml:lang="ro">Bun venit la Soplos</name>
+
+  <summary>Welcome screen for Soplos Linux</summary>
+  <summary xml:lang="es">Aplicación de bienvenida y configuración para Soplos Linux</summary>
+  <summary xml:lang="en">Welcome and system setup application for Soplos Linux</summary>
+  <summary xml:lang="fr">Application d'accueil et de configuration pour Soplos Linux</summary>
+  <summary xml:lang="pt">Aplicação de boas-vindas e configuração para o Soplos Linux</summary>
+  <summary xml:lang="de">Willkommens- und Einrichtungsanwendung für Soplos Linux</summary>
+  <summary xml:lang="it">Applicazione di benvenuto e configurazione per Soplos Linux</summary>
+  <summary xml:lang="ru">Приложение приветствия и настройки для Soplos Linux</summary>
+  <summary xml:lang="ro">Aplicație de bun venit și configurare pentru Soplos Linux</summary>
+
+  <description>
+    <p>
+      A welcome application for new users of Soplos Linux. Provides easy access
+      to common system configuration and software installation tasks: driver
+      setup, recommended applications, kernel management, security tools,
+      customization and gaming optimizations.
+    </p>
+    <p xml:lang="es">
+      Aplicación de bienvenida para nuevos usuarios de Soplos Linux. Proporciona
+      acceso rápido a la configuración del sistema y tareas de instalación:
+      instalación de controladores, aplicaciones recomendadas, gestión de kernels,
+      herramientas de seguridad, personalización y optimizaciones para juegos.
+    </p>
+    <p xml:lang="fr">
+      Application d'accueil pour les nouveaux utilisateurs de Soplos Linux. Fournit un
+      accès facile à la configuration du système et à l'installation de logiciels :
+      pilotes, applications recommandées, gestion des noyaux, outils de sécurité,
+      personnalisation et optimisations pour les jeux.
+    </p>
+    <p xml:lang="de">
+      Willkommensanwendung für neue Benutzer von Soplos Linux. Bietet einfachen Zugriff
+      auf gängige Systemkonfigurationen und Softwareinstallationen: Treiber,
+      empfohlene Anwendungen, Kernelverwaltung, Sicherheitswerkzeuge, Anpassungen
+      und Gaming-Optimierungen.
+    </p>
+    <p xml:lang="pt">
+      Aplicação de boas-vindas para novos utilizadores do Soplos Linux. Facilita o
+      acesso à configuração do sistema e tarefas de instalação: controladores,
+      aplicações recomendadas, gestão de kernels, ferramentas de segurança,
+      personalização e otimizações para jogos.
+    </p>
+    <p xml:lang="it">
+      Applicazione di benvenuto per i nuovi utenti di Soplos Linux. Offre facile accesso
+      alla configurazione del sistema e alle attività di installazione: driver,
+      applicazioni consigliate, gestione dei kernel, strumenti di sicurezza,
+      personalizzazione e ottimizzazioni per i giochi.
+    </p>
+    <p xml:lang="ro">
+      Aplicație de bun venit pentru noii utilizatori de Soplos Linux. Oferă acces
+      rapid la configurarea sistemului și instalarea software-ului: drivere,
+      aplicații recomandate, gestionarea kernelurilor, securitate, personalizare
+      și optimizări pentru jocuri.
+    </p>
+    <p xml:lang="ru">
+      Приложение приветствия для новых пользователей Soplos Linux. Обеспечивает
+      быстрый доступ к настройке системы и установке программ: установка драйверов,
+      рекомендуемые приложения, управление ядрами, безопасность, персонализация
+      и оптимизация для игр.
+    </p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+
+  <keywords>
+    <keyword>welcome</keyword>
+    <keyword>setup</keyword>
+    <keyword>config</keyword>
+    <keyword>drivers</keyword>
+    <keyword>software</keyword>
+    <keyword>gaming</keyword>
+    <keyword>kernels</keyword>
+    <keyword xml:lang="es">bienvenida</keyword>
+    <keyword xml:lang="es">configuración</keyword>
+    <keyword xml:lang="es">instalación</keyword>
+    <keyword xml:lang="es">drivers</keyword>
+    <keyword xml:lang="es">controladores</keyword>
+    <keyword xml:lang="es">software</keyword>
+    <keyword xml:lang="es">juegos</keyword>
+    <keyword xml:lang="es">kernels</keyword>
+    <keyword xml:lang="fr">accueil</keyword>
+    <keyword xml:lang="fr">configuration</keyword>
+    <keyword xml:lang="fr">installation</keyword>
+    <keyword xml:lang="fr">pilotes</keyword>
+    <keyword xml:lang="fr">logiciels</keyword>
+    <keyword xml:lang="fr">jeux</keyword>
+    <keyword xml:lang="fr">noyaux</keyword>
+    <keyword xml:lang="de">willkommen</keyword>
+    <keyword xml:lang="de">einrichtung</keyword>
+    <keyword xml:lang="de">konfiguration</keyword>
+    <keyword xml:lang="de">treiber</keyword>
+    <keyword xml:lang="de">software</keyword>
+    <keyword xml:lang="de">gaming</keyword>
+    <keyword xml:lang="de">kernel</keyword>
+    <keyword xml:lang="pt">bem-vindo</keyword>
+    <keyword xml:lang="pt">configuração</keyword>
+    <keyword xml:lang="pt">instalação</keyword>
+    <keyword xml:lang="pt">controladores</keyword>
+    <keyword xml:lang="pt">software</keyword>
+    <keyword xml:lang="pt">jogos</keyword>
+    <keyword xml:lang="pt">kernels</keyword>
+    <keyword xml:lang="it">benvenuto</keyword>
+    <keyword xml:lang="it">configurazione</keyword>
+    <keyword xml:lang="it">installazione</keyword>
+    <keyword xml:lang="it">driver</keyword>
+    <keyword xml:lang="it">software</keyword>
+    <keyword xml:lang="it">giochi</keyword>
+    <keyword xml:lang="it">kernel</keyword>
+    <keyword xml:lang="ro">bun venit</keyword>
+    <keyword xml:lang="ro">configurare</keyword>
+    <keyword xml:lang="ro">instalare</keyword>
+    <keyword xml:lang="ro">drivere</keyword>
+    <keyword xml:lang="ro">software</keyword>
+    <keyword xml:lang="ro">jocuri</keyword>
+    <keyword xml:lang="ro">kernel</keyword>
+    <keyword xml:lang="ru">добро пожаловать</keyword>
+    <keyword xml:lang="ru">настройка</keyword>
+    <keyword xml:lang="ru">установка</keyword>
+    <keyword xml:lang="ru">драйверы</keyword>
+    <keyword xml:lang="ru">программы</keyword>
+    <keyword xml:lang="ru">игры</keyword>
+    <keyword xml:lang="ru">ядра</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-welcome.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Home screen with system overview and quick links</caption>
+      <caption xml:lang="es">Pantalla de inicio con información del sistema y accesos rápidos</caption>
+      <caption xml:lang="en">Home screen with system overview and quick links</caption>
+      <caption xml:lang="fr">Écran d'accueil avec vue d'ensemble du système et liens rapides</caption>
+      <caption xml:lang="de">Startbildschirm mit Systemübersicht und Schnellzugriffen</caption>
+      <caption xml:lang="pt">Ecrã inicial com visão geral do sistema e atalhos rápidos</caption>
+      <caption xml:lang="it">Schermata iniziale con panoramica di sistema e collegamenti rapidi</caption>
+      <caption xml:lang="ro">Ecran principal cu prezentare generală a sistemului și comenzi rapide</caption>
+      <caption xml:lang="ru">Главный экран с обзором системы и быстрыми ссылками</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Software management with package managers and repositories</caption>
+      <caption xml:lang="es">Gestión de software con gestores de paquetes y repositorios</caption>
+      <caption xml:lang="en">Software management with package managers and repositories</caption>
+      <caption xml:lang="fr">Gestion des logiciels avec gestionnaires de paquets et dépôts</caption>
+      <caption xml:lang="de">Softwareverwaltung mit Paketmanagern und Repositories</caption>
+      <caption xml:lang="pt">Gestão de software com gestores de pacotes e repositórios</caption>
+      <caption xml:lang="it">Gestione software con gestori di pacchetti e repository</caption>
+      <caption xml:lang="ro">Gestionarea software-ului cu manageri de pachete și depozite</caption>
+      <caption xml:lang="ru">Управление программами с менеджерами пакетов и репозиториями</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Drivers and hardware detection</caption>
+      <caption xml:lang="es">Controladores y detección de hardware</caption>
+      <caption xml:lang="en">Drivers and hardware detection</caption>
+      <caption xml:lang="fr">Pilotes et détection du matériel</caption>
+      <caption xml:lang="de">Treiber und Hardware-Erkennung</caption>
+      <caption xml:lang="pt">Controladores e deteção de hardware</caption>
+      <caption xml:lang="it">Driver e rilevamento hardware</caption>
+      <caption xml:lang="ro">Drivere și detectare hardware</caption>
+      <caption xml:lang="ru">Драйверы и обнаружение оборудования</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Kernel management and Soplos Kernels repository</caption>
+      <caption xml:lang="es">Gestión de núcleos y repositorio Soplos Kernels</caption>
+      <caption xml:lang="en">Kernel management and Soplos Kernels repository</caption>
+      <caption xml:lang="fr">Gestion des noyaux et dépôt Soplos Kernels</caption>
+      <caption xml:lang="de">Kernel-Verwaltung und Soplos Kernels-Repository</caption>
+      <caption xml:lang="pt">Gestão de kernels e repositório Soplos Kernels</caption>
+      <caption xml:lang="it">Gestione kernel e repository Soplos Kernels</caption>
+      <caption xml:lang="ro">Gestionarea kernelurilor și depozitul Soplos Kernels</caption>
+      <caption xml:lang="ru">Управление ядрами и репозиторий Soplos Kernels</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot05.png</image>
+      <caption>Security and system protection tools</caption>
+      <caption xml:lang="es">Herramientas de seguridad y protección del sistema</caption>
+      <caption xml:lang="en">Security and system protection tools</caption>
+      <caption xml:lang="fr">Outils de sécurité et de protection du système</caption>
+      <caption xml:lang="de">Sicherheits- und Systemschutzwerkzeuge</caption>
+      <caption xml:lang="pt">Ferramentas de segurança e proteção do sistema</caption>
+      <caption xml:lang="it">Strumenti di sicurezza e protezione del sistema</caption>
+      <caption xml:lang="ro">Instrumente de securitate și protecție a sistemului</caption>
+      <caption xml:lang="ru">Инструменты безопасности и защиты системы</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot06.png</image>
+      <caption>Recommended applications by category</caption>
+      <caption xml:lang="es">Aplicaciones recomendadas por categoría</caption>
+      <caption xml:lang="en">Recommended applications by category</caption>
+      <caption xml:lang="fr">Applications recommandées par catégorie</caption>
+      <caption xml:lang="de">Empfohlene Anwendungen nach Kategorie</caption>
+      <caption xml:lang="pt">Aplicações recomendadas por categoria</caption>
+      <caption xml:lang="it">Applicazioni consigliate per categoria</caption>
+      <caption xml:lang="ro">Aplicații recomandate pe categorii</caption>
+      <caption xml:lang="ru">Рекомендуемые приложения по категориям</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot07.png</image>
+      <caption>Desktop customization tools</caption>
+      <caption xml:lang="es">Herramientas de personalización del escritorio</caption>
+      <caption xml:lang="en">Desktop customization tools</caption>
+      <caption xml:lang="fr">Outils de personnalisation du bureau</caption>
+      <caption xml:lang="de">Werkzeuge zur Desktop-Anpassung</caption>
+      <caption xml:lang="pt">Ferramentas de personalização do ambiente de trabalho</caption>
+      <caption xml:lang="it">Strumenti di personalizzazione del desktop</caption>
+      <caption xml:lang="ro">Instrumente de personalizare a spațiului de lucru</caption>
+      <caption xml:lang="ru">Инструменты настройки рабочего стола</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-welcome-3.0/main/src-tauri/resources/screenshots/screenshot08.png</image>
+      <caption>Gaming center with optimizations and launchers</caption>
+      <caption xml:lang="es">Centro de juegos con optimizaciones y lanzadores</caption>
+      <caption xml:lang="en">Gaming center with optimizations and launchers</caption>
+      <caption xml:lang="fr">Centre de jeux avec optimisations et lanceurs</caption>
+      <caption xml:lang="de">Gaming-Zentrum mit Optimierungen und Launchern</caption>
+      <caption xml:lang="pt">Centro de jogos com otimizações e lançadores</caption>
+      <caption xml:lang="it">Centro giochi con ottimizzazioni e launcher</caption>
+      <caption xml:lang="ro">Centru de jocuri cu optimizări și lansatoare</caption>
+      <caption xml:lang="ru">Игровой центр с оптимизациями и лаунчерами</caption>
+    </screenshot>
+  </screenshots>
+
+  <provides>
+    <binary>soplos-welcome</binary>
+  </provides>
+
+  <url type="homepage">https://soplos.org</url>
+
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <releases>
+    <release version="3.0.1-1" date="2026-12-12">
+      <description>
+        <p>The banners at the top of the pages are now JPG images, as in the other Soplos apps.</p>
+        <p xml:lang="es">Los banners de la parte superior de las páginas son ahora imágenes JPG, como en las demás apps de Soplos.</p>
+        <p xml:lang="fr">Les bannières en haut des pages sont désormais des images JPG, comme dans les autres applications Soplos.</p>
+        <p xml:lang="pt">As faixas no topo das páginas são agora imagens JPG, como nas outras aplicações Soplos.</p>
+        <p xml:lang="de">Die Banner oben auf den Seiten sind jetzt JPG-Bilder, wie in den anderen Soplos-Apps.</p>
+        <p xml:lang="it">I banner in cima alle pagine sono ora immagini JPG, come nelle altre app Soplos.</p>
+        <p xml:lang="ru">Баннеры в верхней части страниц теперь изображения JPG, как в других приложениях Soplos.</p>
+        <p xml:lang="ro">Bannerele din partea de sus a paginilor sunt acum imagini JPG, ca în celelalte aplicații Soplos.</p>
+        <ul>
+          <li>Changed: the banners of Software, Drivers, Kernels, Security, Recommended, Customization and Gaming are JPG images instead of PNG, with the same size and the same look.</li>
+          <li>Colored horizontal stripes were seen in those banners on some computers with Intel Haswell graphics. This change tries to avoid them, and it is not confirmed that it does.</li>
+          <li xml:lang="es">Cambiado: los banners de Software, Drivers, Kernels, Seguridad, Recomendados, Personalización y Gaming son imágenes JPG en lugar de PNG, con el mismo tamaño y el mismo aspecto.</li>
+          <li xml:lang="es">Se vieron rayas horizontales de colores en esos banners en algunos equipos con gráficos Intel Haswell. Este cambio intenta evitarlas, y no está confirmado que lo consiga.</li>
+          <li xml:lang="fr">Modifié : les bannières de Logiciels, Pilotes, Noyaux, Sécurité, Recommandés, Personnalisation et Jeux sont des images JPG au lieu de PNG, avec la même taille et le même aspect.</li>
+          <li xml:lang="fr">Des bandes horizontales de couleur ont été vues dans ces bannières sur certains ordinateurs avec des graphiques Intel Haswell. Ce changement essaie de les éviter, et il n'est pas confirmé qu'il y parvienne.</li>
+          <li xml:lang="pt">Alterado: as faixas de Software, Drivers, Kernels, Segurança, Recomendados, Personalização e Gaming são imagens JPG em vez de PNG, com o mesmo tamanho e o mesmo aspeto.</li>
+          <li xml:lang="pt">Foram vistas riscas horizontais coloridas nessas faixas em alguns computadores com gráficos Intel Haswell. Esta alteração tenta evitá-las, e não está confirmado que o consiga.</li>
+          <li xml:lang="de">Geändert: Die Banner von Software, Treiber, Kernel, Sicherheit, Empfohlen, Anpassung und Gaming sind JPG-Bilder statt PNG, mit gleicher Größe und gleichem Aussehen.</li>
+          <li xml:lang="de">In diesen Bannern wurden auf einigen Computern mit Intel-Haswell-Grafik farbige waagerechte Streifen gesehen. Diese Änderung soll sie vermeiden; es ist nicht bestätigt, dass sie das tut.</li>
+          <li xml:lang="it">Modificato: i banner di Software, Driver, Kernel, Sicurezza, Consigliati, Personalizzazione e Gaming sono immagini JPG invece di PNG, con la stessa dimensione e lo stesso aspetto.</li>
+          <li xml:lang="it">In quei banner sono state viste strisce orizzontali colorate su alcuni computer con grafica Intel Haswell. Questa modifica cerca di evitarle, e non è confermato che ci riesca.</li>
+          <li xml:lang="ru">Изменено: баннеры разделов «Программы», «Драйверы», «Ядра», «Безопасность», «Рекомендуемые», «Персонализация» и «Игры» теперь изображения JPG вместо PNG, с тем же размером и тем же видом.</li>
+          <li xml:lang="ru">На этих баннерах на некоторых компьютерах с графикой Intel Haswell были замечены цветные горизонтальные полосы. Это изменение пытается их избежать, но не подтверждено, что оно это делает.</li>
+          <li xml:lang="ro">Modificat: bannerele din Software, Drivere, Nuclee, Securitate, Recomandate, Personalizare și Gaming sunt imagini JPG în loc de PNG, cu aceeași dimensiune și același aspect.</li>
+          <li xml:lang="ro">Pe aceste bannere au fost văzute dungi orizontale colorate pe unele calculatoare cu grafică Intel Haswell. Această modificare încearcă să le evite și nu este confirmat că reușește.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.1" date="2026-12-11">
+      <description>
+        <p>The banners at the top of the pages no longer show colored stripes with WebKitGTK 2.54.</p>
+        <p xml:lang="es">Los banners de la parte superior de las páginas ya no muestran rayas de colores con WebKitGTK 2.54.</p>
+        <p xml:lang="fr">Les bannières en haut des pages n'affichent plus de bandes de couleur avec WebKitGTK 2.54.</p>
+        <p xml:lang="pt">As faixas no topo das páginas já não mostram riscas coloridas com o WebKitGTK 2.54.</p>
+        <p xml:lang="de">Die Banner oben auf den Seiten zeigen mit WebKitGTK 2.54 keine farbigen Streifen mehr.</p>
+        <p xml:lang="it">I banner in cima alle pagine non mostrano più strisce colorate con WebKitGTK 2.54.</p>
+        <p xml:lang="ru">Баннеры в верхней части страниц больше не показывают цветные полосы с WebKitGTK 2.54.</p>
+        <p xml:lang="ro">Bannerele din partea de sus a paginilor nu mai afișează dungi colorate cu WebKitGTK 2.54.</p>
+        <ul>
+          <li>Fixed: the banners of Home, Software, Drivers, Kernels, Security, Recommended, Customization and Gaming could show colored horizontal stripes with WebKitGTK 2.54.</li>
+          <li>Every banner now has a solid color under its picture, as in the other Soplos apps, so WebKitGTK paints it whole. The look is the same as before.</li>
+          <li xml:lang="es">Corregido: los banners de Inicio, Software, Drivers, Kernels, Seguridad, Recomendados, Personalización y Gaming podían mostrar rayas horizontales de colores con WebKitGTK 2.54.</li>
+          <li xml:lang="es">Cada banner tiene ahora un color sólido bajo su imagen, como en las demás apps de Soplos, y WebKitGTK lo pinta entero. El aspecto es el mismo que antes.</li>
+          <li xml:lang="fr">Corrigé : les bannières d'Accueil, Logiciels, Pilotes, Noyaux, Sécurité, Recommandés, Personnalisation et Jeux pouvaient afficher des bandes horizontales de couleur avec WebKitGTK 2.54.</li>
+          <li xml:lang="fr">Chaque bannière a désormais une couleur unie sous son image, comme dans les autres applications Soplos, et WebKitGTK la dessine en entier. L'apparence reste la même.</li>
+          <li xml:lang="pt">Corrigido: as faixas de Início, Software, Drivers, Kernels, Segurança, Recomendados, Personalização e Gaming podiam mostrar riscas horizontais coloridas com o WebKitGTK 2.54.</li>
+          <li xml:lang="pt">Cada faixa tem agora uma cor sólida por baixo da imagem, como nas outras aplicações Soplos, e o WebKitGTK desenha-a inteira. O aspeto é o mesmo de antes.</li>
+          <li xml:lang="de">Behoben: Die Banner von Start, Software, Treiber, Kernel, Sicherheit, Empfohlen, Anpassung und Gaming konnten mit WebKitGTK 2.54 farbige waagerechte Streifen zeigen.</li>
+          <li xml:lang="de">Jedes Banner hat jetzt eine feste Farbe unter seinem Bild, wie in den anderen Soplos-Apps, und WebKitGTK zeichnet es vollständig. Das Aussehen bleibt gleich.</li>
+          <li xml:lang="it">Risolto: i banner di Home, Software, Driver, Kernel, Sicurezza, Consigliati, Personalizzazione e Gaming potevano mostrare strisce orizzontali colorate con WebKitGTK 2.54.</li>
+          <li xml:lang="it">Ogni banner ha ora un colore pieno sotto l'immagine, come nelle altre app Soplos, e WebKitGTK lo disegna per intero. L'aspetto è lo stesso di prima.</li>
+          <li xml:lang="ru">Исправлено: баннеры разделов «Главная», «Программы», «Драйверы», «Ядра», «Безопасность», «Рекомендуемые», «Персонализация» и «Игры» могли показывать цветные горизонтальные полосы с WebKitGTK 2.54.</li>
+          <li xml:lang="ru">Теперь под изображением каждого баннера есть сплошной цвет, как в других приложениях Soplos, и WebKitGTK рисует его целиком. Внешний вид не изменился.</li>
+          <li xml:lang="ro">Corectat: bannerele din Acasă, Software, Drivere, Nuclee, Securitate, Recomandate, Personalizare și Gaming puteau afișa dungi orizontale colorate cu WebKitGTK 2.54.</li>
+          <li xml:lang="ro">Fiecare banner are acum o culoare plină sub imagine, ca în celelalte aplicații Soplos, iar WebKitGTK îl desenează întreg. Aspectul este același ca înainte.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-9" date="2026-12-11">
+      <description>
+        <p>Welcome now detects systemd-boot correctly.</p>
+        <p xml:lang="es">Welcome detecta ahora correctamente systemd-boot.</p>
+        <p xml:lang="fr">Welcome détecte désormais correctement systemd-boot.</p>
+        <p xml:lang="pt">O Welcome deteta agora corretamente o systemd-boot.</p>
+        <p xml:lang="de">Welcome erkennt systemd-boot jetzt richtig.</p>
+        <p xml:lang="it">Welcome ora rileva correttamente systemd-boot.</p>
+        <p xml:lang="ru">Welcome теперь правильно определяет systemd-boot.</p>
+        <p xml:lang="ro">Welcome detectează acum corect systemd-boot.</p>
+        <ul>
+          <li>Fixed: systems that boot with systemd-boot were taken as GRUB. Customization and Security now enable the tools of systemd-boot and grey out those of GRUB.</li>
+          <li xml:lang="es">Corregido: los sistemas que arrancan con systemd-boot se tomaban como GRUB. Personalización y Seguridad activan ahora las herramientas de systemd-boot y dejan en gris las de GRUB.</li>
+          <li xml:lang="fr">Corrigé : les systèmes qui démarrent avec systemd-boot étaient pris pour GRUB. Personnalisation et Sécurité activent désormais les outils de systemd-boot et grisent ceux de GRUB.</li>
+          <li xml:lang="pt">Corrigido: os sistemas que arrancam com o systemd-boot eram tomados como GRUB. A Personalização e a Segurança ativam agora as ferramentas do systemd-boot e deixam a cinzento as do GRUB.</li>
+          <li xml:lang="de">Behoben: Systeme, die mit systemd-boot starten, wurden für GRUB gehalten. Anpassung und Sicherheit aktivieren nun die Werkzeuge für systemd-boot und grauen die für GRUB aus.</li>
+          <li xml:lang="it">Risolto: i sistemi che si avviano con systemd-boot venivano scambiati per GRUB. Personalizzazione e Sicurezza ora attivano gli strumenti di systemd-boot e mostrano in grigio quelli di GRUB.</li>
+          <li xml:lang="ru">Исправлено: системы, загружающиеся через systemd-boot, принимались за GRUB. Теперь разделы «Персонализация» и «Безопасность» включают инструменты systemd-boot и делают неактивными инструменты GRUB.</li>
+          <li xml:lang="ro">Corectat: sistemele care pornesc cu systemd-boot erau considerate GRUB. Personalizare și Securitate activează acum instrumentele systemd-boot și le dezactivează pe cele GRUB.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-8" date="2026-12-10">
+      <description>
+        <p>Soplos Panel and the editors for Limine and systemd-boot join Welcome.</p>
+        <p xml:lang="es">Soplos Panel y los editores de Limine y systemd-boot llegan a Welcome.</p>
+        <p xml:lang="fr">Soplos Panel et les éditeurs de Limine et de systemd-boot arrivent dans Welcome.</p>
+        <p xml:lang="pt">O Soplos Panel e os editores do Limine e do systemd-boot chegam ao Welcome.</p>
+        <p xml:lang="de">Soplos Panel und die Editoren für Limine und systemd-boot kommen zu Welcome.</p>
+        <p xml:lang="it">Soplos Panel e gli editor di Limine e systemd-boot arrivano in Welcome.</p>
+        <p xml:lang="ru">В Welcome появились Soplos Panel и редакторы Limine и systemd-boot.</p>
+        <p xml:lang="ro">Soplos Panel și editoarele pentru Limine și systemd-boot ajung în Welcome.</p>
+        <ul>
+          <li>New in Software: Soplos Panel, the catalog of the Soplos Linux applications.</li>
+          <li>New in Customization: Limine Editor and systemd-boot Editor. Each boot editor is only active with its own boot loader.</li>
+          <li>Warehouse is no longer listed in Software. It is still available in Recommended.</li>
+          <li xml:lang="es">Nuevo en Software: Soplos Panel, el catálogo de las aplicaciones de Soplos Linux.</li>
+          <li xml:lang="es">Nuevo en Personalización: Limine Editor y systemd-boot Editor. Cada editor de arranque solo se activa con su propio gestor de arranque.</li>
+          <li xml:lang="es">Warehouse ya no aparece en Software. Sigue disponible en Recomendados.</li>
+          <li xml:lang="fr">Nouveau dans Logiciels : Soplos Panel, le catalogue des applications de Soplos Linux.</li>
+          <li xml:lang="fr">Nouveau dans Personnalisation : Limine Editor et systemd-boot Editor. Chaque éditeur de démarrage n'est actif qu'avec son propre chargeur d'amorçage.</li>
+          <li xml:lang="fr">Warehouse ne figure plus dans Logiciels. Il reste disponible dans Recommandés.</li>
+          <li xml:lang="pt">Novo em Software: Soplos Panel, o catálogo das aplicações do Soplos Linux.</li>
+          <li xml:lang="pt">Novo em Personalização: Limine Editor e systemd-boot Editor. Cada editor de arranque só fica ativo com o seu próprio gestor de arranque.</li>
+          <li xml:lang="pt">O Warehouse já não aparece em Software. Continua disponível em Recomendados.</li>
+          <li xml:lang="de">Neu unter Software: Soplos Panel, der Katalog der Anwendungen von Soplos Linux.</li>
+          <li xml:lang="de">Neu unter Anpassung: Limine Editor und systemd-boot Editor. Jeder Boot-Editor ist nur mit seinem eigenen Bootloader aktiv.</li>
+          <li xml:lang="de">Warehouse wird nicht mehr unter Software aufgeführt. Es ist weiterhin unter Empfohlen verfügbar.</li>
+          <li xml:lang="it">Novità in Software: Soplos Panel, il catalogo delle applicazioni di Soplos Linux.</li>
+          <li xml:lang="it">Novità in Personalizzazione: Limine Editor e systemd-boot Editor. Ogni editor di avvio è attivo solo con il proprio boot loader.</li>
+          <li xml:lang="it">Warehouse non compare più in Software. Resta disponibile in Consigliati.</li>
+          <li xml:lang="ru">Новое в разделе «Программы»: Soplos Panel, каталог приложений Soplos Linux.</li>
+          <li xml:lang="ru">Новое в разделе «Персонализация»: Limine Editor и systemd-boot Editor. Каждый редактор загрузки активен только со своим загрузчиком.</li>
+          <li xml:lang="ru">Warehouse больше не отображается в разделе «Программы». Он по-прежнему доступен в разделе «Рекомендуемое».</li>
+          <li xml:lang="ro">Nou în Software: Soplos Panel, catalogul aplicațiilor Soplos Linux.</li>
+          <li xml:lang="ro">Nou în Personalizare: Limine Editor și systemd-boot Editor. Fiecare editor de pornire este activ doar cu propriul încărcător de sistem.</li>
+          <li xml:lang="ro">Warehouse nu mai apare în Software. Este disponibil în continuare în Recomandate.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-7" date="2026-12-10">
+      <description>
+        <p>DaVinci Resolve can be uninstalled again from Recommended.</p>
+        <p xml:lang="es">DaVinci Resolve vuelve a poder desinstalarse desde Recomendados.</p>
+        <p xml:lang="fr">DaVinci Resolve peut de nouveau être désinstallé depuis Recommandés.</p>
+        <p xml:lang="pt">O DaVinci Resolve volta a poder ser desinstalado em Recomendados.</p>
+        <p xml:lang="de">DaVinci Resolve lässt sich wieder unter Empfohlen deinstallieren.</p>
+        <p xml:lang="it">DaVinci Resolve può di nuovo essere disinstallato da Consigliati.</p>
+        <p xml:lang="ru">DaVinci Resolve снова можно удалить в разделе «Рекомендуемое».</p>
+        <p xml:lang="ro">DaVinci Resolve poate fi dezinstalat din nou din Recomandate.</p>
+        <ul>
+          <li>Fixed: uninstalling DaVinci Resolve found no package. It now removes the packages that MakeResolveDeb installs, for both the free and the Studio edition.</li>
+          <li xml:lang="es">Corregido: al desinstalar DaVinci Resolve no se encontraba ningún paquete. Ahora se quitan los paquetes que instala MakeResolveDeb, tanto en la edición gratuita como en Studio.</li>
+          <li xml:lang="fr">Corrigé : la désinstallation de DaVinci Resolve ne trouvait aucun paquet. Elle supprime désormais les paquets installés par MakeResolveDeb, pour l'édition gratuite comme pour Studio.</li>
+          <li xml:lang="pt">Corrigido: a desinstalação do DaVinci Resolve não encontrava nenhum pacote. Agora remove os pacotes que o MakeResolveDeb instala, tanto na edição gratuita como na Studio.</li>
+          <li xml:lang="de">Behoben: Beim Deinstallieren von DaVinci Resolve wurde kein Paket gefunden. Jetzt werden die von MakeResolveDeb installierten Pakete entfernt, bei der kostenlosen wie bei der Studio-Edition.</li>
+          <li xml:lang="it">Risolto: la disinstallazione di DaVinci Resolve non trovava alcun pacchetto. Ora rimuove i pacchetti installati da MakeResolveDeb, sia per l'edizione gratuita sia per Studio.</li>
+          <li xml:lang="ru">Исправлено: при удалении DaVinci Resolve не находился ни один пакет. Теперь удаляются пакеты, которые устанавливает MakeResolveDeb, как для бесплатной редакции, так и для Studio.</li>
+          <li xml:lang="ro">Corectat: la dezinstalarea DaVinci Resolve nu se găsea niciun pachet. Acum sunt eliminate pachetele instalate de MakeResolveDeb, atât pentru ediția gratuită, cât și pentru Studio.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-6" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-5" date="2026-12-09">
+      <description>
+        <p>In virtual machines, Soplos Welcome keeps WebKitGTK 2.54 rendering active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows.</p>
+        <p xml:lang="es">En máquinas virtuales, Soplos Welcome mantiene activo el renderizado de WebKitGTK 2.54 y usa memoria compartida en lugar de desactivar DMA-BUF, evitando ventanas vacías o dibujadas a medias.</p>
+        <p xml:lang="fr">Dans les machines virtuelles, Soplos Welcome garde le rendu de WebKitGTK 2.54 actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF, évitant les fenêtres vides ou incomplètes.</p>
+        <p xml:lang="de">In virtuellen Maschinen hält Soplos Welcome das Rendering von WebKitGTK 2.54 aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren, sodass leere oder teilweise gezeichnete Fenster vermieden werden.</p>
+        <p xml:lang="pt">Em máquinas virtuais, o Soplos Welcome mantém ativo o renderizador do WebKitGTK 2.54 e usa memória partilhada em vez de desativar DMA-BUF, evitando janelas vazias ou parcialmente pintadas.</p>
+        <p xml:lang="it">Nelle macchine virtuali, Soplos Welcome mantiene attivo il rendering di WebKitGTK 2.54 e usa memoria condivisa invece di disattivare DMA-BUF, evitando finestre vuote o dipinte a metà.</p>
+        <p xml:lang="ro">În mașinile virtuale, Soplos Welcome păstrează randarea WebKitGTK 2.54 activă și folosește memorie partajată în loc să dezactiveze DMA-BUF, evitând ferestrele goale sau desenate parțial.</p>
+        <p xml:lang="ru">В виртуальных машинах Soplos Welcome оставляет отрисовку WebKitGTK 2.54 активной и использует общую память вместо отключения DMA-BUF, предотвращая пустые или частично отрисованные окна.</p>
+        <ul>
+          <li>Fixed: virtual machines keep WebKitGTK rendering active and use shared-memory DMA-BUF with WebKitGTK 2.54.</li>
+          <li xml:lang="es">Corregido: las máquinas virtuales mantienen activo el renderizado de WebKitGTK y usan DMA-BUF con memoria compartida con WebKitGTK 2.54.</li>
+          <li xml:lang="fr">Corrigé : les machines virtuelles gardent le rendu WebKitGTK actif et utilisent DMA-BUF en mémoire partagée avec WebKitGTK 2.54.</li>
+          <li xml:lang="de">Behoben: Virtuelle Maschinen halten das WebKitGTK-Rendering aktiv und verwenden DMA-BUF mit gemeinsamem Speicher unter WebKitGTK 2.54.</li>
+          <li xml:lang="pt">Corrigido: as máquinas virtuais mantêm o renderizador WebKitGTK ativo e usam DMA-BUF em memória partilhada com WebKitGTK 2.54.</li>
+          <li xml:lang="it">Risolto: le macchine virtuali mantengono attivo il rendering WebKitGTK e usano DMA-BUF in memoria condivisa con WebKitGTK 2.54.</li>
+          <li xml:lang="ro">Corectat: mașinile virtuale păstrează randarea WebKitGTK activă și folosesc DMA-BUF în memorie partajată cu WebKitGTK 2.54.</li>
+          <li xml:lang="ru">Исправлено: виртуальные машины оставляют отрисовку WebKitGTK активной и используют DMA-BUF с общей памятью для WebKitGTK 2.54.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0-4" date="2026-12-08">
+      <description>
+        <p>In the Software page, Flatpak and Snap now install only flatpak and snapd across Tyron (Xfce), Boro (GNOME), and Tyson (Plasma), without pulling in GNOME Software or Discover plugins unless the user explicitly installs those stores.</p>
+        <p xml:lang="es">En la página de Software, Flatpak y Snap ahora instalan únicamente flatpak y snapd en Tyron (Xfce), Boro (GNOME) y Tyson (Plasma), sin arrastrar complementos de GNOME Software o Discover salvo que el usuario instale esas tiendas explícitamente.</p>
+        <p xml:lang="fr">Dans la page Logiciels, Flatpak et Snap installent désormais uniquement flatpak et snapd sur Tyron (Xfce), Boro (GNOME) et Tyson (Plasma), sans installer de greffons GNOME Software ou Discover sauf si l'utilisateur installe explicitement ces boutiques.</p>
+        <p xml:lang="de">Auf der Software-Seite installieren Flatpak und Snap nun auf Tyron (Xfce), Boro (GNOME) und Tyson (Plasma) ausschließlich flatpak und snapd, ohne GNOME Software- oder Discover-Plugins nachzuziehen, sofern der Benutzer diese Stores nicht ausdrücklich installiert.</p>
+        <p xml:lang="pt">Na página de Software, o Flatpak e o Snap agora instalam apenas flatpak e snapd no Tyron (Xfce), Boro (GNOME) e Tyson (Plasma), sem incluir plugins do GNOME Software ou Discover, a menos que o usuário instale essas lojas explicitamente.</p>
+        <p xml:lang="it">Nella pagina Software, Flatpak e Snap ora installano solo flatpak e snapd su Tyron (Xfce), Boro (GNOME) e Tyson (Plasma), senza installare plugin di GNOME Software o Discover a meno che l'utente non installi esplicitamente tali store.</p>
+        <p xml:lang="ro">În pagina Software, Flatpak și Snap instalează acum doar flatpak și snapd pe Tyron (Xfce), Boro (GNOME) și Tyson (Plasma), fără a instala pluginuri GNOME Software sau Discover decât dacă utilizatorul instalează explicit acele magazine.</p>
+        <p xml:lang="ru">На странице «Программы» Flatpak и Snap теперь устанавливают только flatpak и snapd в Tyron (Xfce), Boro (GNOME) и Tyson (Plasma), не подтягивая плагины GNOME Software или Discover, если пользователь не устанавливает эти магазины явно.</p>
+      </description>
+    </release>
+    <release version="3.0.0-3" date="2026-12-07">
+      <description>
+        <p>Security: added Limine BTRFS and systemd-boot BTRFS snapshot integration options for Btrfs systems using Limine or systemd-boot.</p>
+        <p xml:lang="es">Seguridad: añadidas las opciones Limine BTRFS y systemd-boot BTRFS para integrar instantáneas Btrfs en sistemas con Limine o systemd-boot.</p>
+        <p xml:lang="fr">Sécurité : ajout des options Limine BTRFS et systemd-boot BTRFS pour intégrer les instantanés Btrfs sur les systèmes utilisant Limine ou systemd-boot.</p>
+        <p xml:lang="de">Sicherheit: Optionen für Limine BTRFS und systemd-boot BTRFS hinzugefügt, um Btrfs-Snapshots auf Systemen mit Limine oder systemd-boot zu integrieren.</p>
+        <p xml:lang="pt">Segurança: adicionadas as opções Limine BTRFS e systemd-boot BTRFS para integrar instantâneos Btrfs em sistemas com Limine ou systemd-boot.</p>
+        <p xml:lang="it">Sicurezza: aggiunte le opzioni Limine BTRFS e systemd-boot BTRFS per integrare gli snapshot Btrfs sui sistemi con Limine o systemd-boot.</p>
+        <p xml:lang="ro">Securitate: adăugate opțiunile Limine BTRFS și systemd-boot BTRFS pentru integrarea instantaneelor Btrfs pe sistemele cu Limine sau systemd-boot.</p>
+        <p xml:lang="ru">Безопасность: добавлены параметры Limine BTRFS и systemd-boot BTRFS для интеграции снимков Btrfs в системах с Limine или systemd-boot.</p>
+      </description>
+    </release>
+    <release version="3.0.0-2" date="2026-11-20">
+      <description>
+        <p>Flatpak installation on Tyron (Xfce) now installs only flatpak without pulling in GNOME Software.</p>
+        <p xml:lang="es">La instalación de Flatpak en Tyron (Xfce) ahora instala solo flatpak sin arrastrar GNOME Software.</p>
+        <p xml:lang="fr">L'installation de Flatpak sur Tyron (Xfce) installe désormais uniquement flatpak sans installer GNOME Software.</p>
+        <p xml:lang="de">Die Flatpak-Installation unter Tyron (Xfce) installiert nun ausschließlich flatpak, ohne GNOME Software nachzuziehen.</p>
+        <p xml:lang="pt">A instalação do Flatpak no Tyron (Xfce) passa a instalar apenas o flatpak, sem incluir o GNOME Software.</p>
+        <p xml:lang="it">L'installazione di Flatpak su Tyron (Xfce) ora installa solo flatpak senza includere GNOME Software.</p>
+        <p xml:lang="ro">Instalarea Flatpak pe Tyron (Xfce) instalează acum doar flatpak, fără a instala și GNOME Software.</p>
+        <p xml:lang="ru">Установка Flatpak в Tyron (Xfce) теперь устанавливает только flatpak без установки GNOME Software.</p>
+      </description>
+    </release>
+    <release version="3.0.0-1" date="2026-11-19">
+      <description>
+        <p>Soplos Gaming Panel in the Gaming page, first among the programs, installed from the Soplos repository.</p>
+        <p xml:lang="es">Soplos Gaming Panel en la página Gaming, el primero entre los programas, instalado desde el repositorio de Soplos.</p>
+        <p xml:lang="fr">Soplos Gaming Panel dans la page Gaming, en première position parmi les programmes, installé depuis le dépôt Soplos.</p>
+        <p xml:lang="de">Soplos Gaming Panel auf der Seite Gaming, als erstes Programm, installiert aus dem Soplos-Repository.</p>
+        <p xml:lang="pt">Soplos Gaming Panel na página Gaming, em primeiro lugar entre os programas, instalado a partir do repositório Soplos.</p>
+        <p xml:lang="it">Soplos Gaming Panel nella pagina Gaming, al primo posto tra i programmi, installato dal repository di Soplos.</p>
+        <p xml:lang="ro">Soplos Gaming Panel în pagina Gaming, primul dintre programe, instalat din depozitul Soplos.</p>
+        <p xml:lang="ru">Soplos Gaming Panel на странице Gaming, первым среди программ, устанавливается из репозитория Soplos.</p>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-11-15">
+      <description>
+        <p>First stable release of Soplos Welcome 3.0. The Epic Games Launcher installs from Epic's own Linux package, Antigravity follows its latest release, and every download address was checked.</p>
+        <p xml:lang="es">Primera versión estable de Soplos Welcome 3.0. Epic Games Launcher se instala desde el paquete oficial de Epic para Linux, Antigravity sigue su última versión y se han verificado todas las direcciones de descarga.</p>
+        <p xml:lang="fr">Première version stable de Soplos Welcome 3.0. Epic Games Launcher s'installe depuis le paquet Linux officiel d'Epic, Antigravity suit sa dernière version et toutes les adresses de téléchargement ont été vérifiées.</p>
+        <p xml:lang="de">Erste stabile Version von Soplos Welcome 3.0. Der Epic Games Launcher wird aus dem offiziellen Linux-Paket von Epic installiert, Antigravity folgt der neuesten Version und alle Download-Adressen wurden überprüft.</p>
+        <p xml:lang="pt">Primeira versão estável do Soplos Welcome 3.0. O Epic Games Launcher é instalado a partir do pacote oficial da Epic para Linux, o Antigravity acompanha a versão mais recente e todos os endereços de transferência foram verificados.</p>
+        <p xml:lang="it">Prima versione stabile di Soplos Welcome 3.0. Epic Games Launcher si installa dal pacchetto Linux ufficiale di Epic, Antigravity segue l'ultima versione e tutti gli indirizzi di download sono stati verificati.</p>
+        <p xml:lang="ro">Prima versiune stabilă a Soplos Welcome 3.0. Epic Games Launcher se instalează din pachetul oficial Epic pentru Linux, Antigravity urmărește cea mai nouă versiune și toate adresele de descărcare au fost verificate.</p>
+        <p xml:lang="ru">Первый стабильный выпуск Soplos Welcome 3.0. Epic Games Launcher устанавливается из официального пакета Epic для Linux, Antigravity отслеживает последнюю версию, а все адреса загрузки проверены.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>
