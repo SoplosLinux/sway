@@ -682,6 +682,27 @@ MD5sum: 0ab7452eb2c3ccf7f2b6a9a05f9e9d6d
 Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
+Package: soplos-sway-config
+Version: 0.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: sway, swaybg, swayidle, swaylock, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, waybar, fuzzel, mako-notifier, wlogout, slurp, wl-clipboard, grim, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli
+Recommends: pavucontrol, blueman
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.1_all.deb
+Size: 2673932
+SHA256: 68255ee51ec8c954ee915a13537b8b698142032b29df536666a0e121641199c3
+SHA1: 5e57a2c913981c28859ca61be24757698ddd0aaa
+MD5sum: 1014fc7917b31a217b3d94d901c1cd44
+Description: Soplos Linux Sway desktop session and configuration
+ Sway session for Soplos Linux: configuration for Sway, Waybar, Mako,
+ Fuzzel, Swaylock and SwayOSD, the lock screen, the power menu, the volume
+ popup, the session script that applies the keyboard layout of the system,
+ and the system theme defaults (dconf).
+ .
+ It does not change the login manager. The greeter is in soplos-sway-greeter.
+
 Package: soplos-sway-greeter
 Version: 0.0.1
 Architecture: all
