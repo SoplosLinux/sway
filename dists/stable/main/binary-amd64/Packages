@@ -1,3 +1,20 @@
+Package: branding-soplos
+Version: 0.0.4
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Replaces: soplos-release (<= 0.1.4)
+Conflicts: soplos-release (<= 0.1.4)
+Priority: optional
+Section: misc
+Filename: pool/main/b/branding-soplos/branding-soplos_0.0.4_all.deb
+Size: 8234672
+SHA256: 67735a557145d308cea6eb42166d97baf7a2feb2d4cbaf31634737e80d800f5a
+SHA1: 156da7c133e84776fe8c444b99888977aa329b41
+MD5sum: c083c0d14dce6961e1afd39ab7844b9d
+Description: Branding y recursos gráficos de SopLOS
+ Este paquete contiene los archivos de branding y recursos gráficos
+ para SopLOS Linux Sway.
+
 Package: soplos-release
 Version: 1.0.1-5
 Architecture: all
@@ -79,6 +96,50 @@ Description: Wallpaper selector with a honeycomb of hexagons
  wallpaper, one click (or Enter) sets it. It reads /usr/share/backgrounds,
  ~/Pictures and ~/.local/share/backgrounds, and works with mouse and keyboard.
  It currently sets the wallpaper through swaymsg.
+
+Package: soplos-wallpapers01
+Version: 1.0.0
+Architecture: all
+Maintainer: SopLOS <info@soploslinux.com>
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-wallpapers01/soplos-wallpapers01_1.0.0_all.deb
+Size: 34258264
+SHA256: cac6756b9932e29dd7e678cdb5499b6ecd1e27e4b725f756f8d5753598b7c6a3
+SHA1: 3f53a7233c9b1402885f4fde9acc7ef74ef2e0c7
+MD5sum: b629161e4f0c6f2f390c34da1a21b07e
+Description: Fondos de pantalla para SopLOS
+ Este paquete contiene una colección de fondos de pantalla 
+ para el sistema operativo Soplos Linux Sway.
+
+Package: soplos-wallpapers02
+Version: 1.0.0
+Architecture: all
+Maintainer: SopLOS <info@soploslinux.com>
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-wallpapers02/soplos-wallpapers02_1.0.0_all.deb
+Size: 32269568
+SHA256: edbb2a3cc460fc40791fb8ffe0444c38a98029012866bfa5f69ebbf7ba2fa124
+SHA1: 0fc733b81aed9f5bafb2f9fc484ffe001529a4b0
+MD5sum: 31dd48a0b2bd22902d3d1f9a46a08add
+Description: Fondos de pantalla para SopLOS
+ Este paquete contiene una colección de fondos de pantalla 
+ para el sistema operativo Soplos Linux Sway.
+
+Package: soplos-wallpapers2027
+Version: 1.0.1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Priority: optional
+Section: x11
+Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.1_all.deb
+Size: 26081636
+SHA256: 272760fc0b86f6f6622e0baccfcd7ad67d0737d7e870d067c47e9bfee6cb006f
+SHA1: 822fc9ba35cf8255b983378804a36960bf75e76f
+MD5sum: 8e3f6e9652dd2ee0e66c4ea4c2f00b34
+Description: Soplos Linux 2027 wallpapers
+ Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Sway.
 
 Package: soplos-welcome-live
 Version: 3.0.0-2
