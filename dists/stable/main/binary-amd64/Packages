@@ -682,6 +682,26 @@ MD5sum: 0ab7452eb2c3ccf7f2b6a9a05f9e9d6d
 Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
+Package: soplos-sway
+Version: 0.0.2
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Depends: soplos-sway-config (>= 0.0.1), soplos-sway-greeter (>= 0.0.1), thunar, thunar-volman, thunar-archive-plugin, thunar-media-tags-plugin, tumbler, xarchiver, unzip
+Priority: optional
+Section: metapackages
+Filename: pool/main/s/soplos-sway/soplos-sway_0.0.2_all.deb
+Size: 956
+SHA256: 324878667239ff8ee98c302cdb0e8150de6d30ec40e1db2e88b23e0a684bd0ac
+SHA1: 1e371cda2cb2903eb448fa901572aacc954844d9
+MD5sum: caebe0a2b3474d556fc7ae0b2191ae98
+Description: Soplos Linux Sway desktop (metapackage)
+ Installs the Sway desktop of Soplos Linux: the session and its configuration
+ (soplos-sway-config), the login screen (soplos-sway-greeter) and the file
+ manager with its thumbnails and archive support (Thunar).
+ .
+ It contains no files. Installing it makes greetd the display manager from the
+ next boot.
+
 Package: soplos-sway-config
 Version: 0.0.1
 Architecture: all
