@@ -574,6 +574,23 @@ Description: Soplos Linux look for the Limine boot menu
  boot menu. limine-soplos reads them from /etc/limine-soplos/theme.conf
  and copies the background to the FAT partition Limine boots from.
 
+Package: soplos-linux-installer
+Version: 3.0.1
+Architecture: amd64
+Installed-Size: 16263
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1_amd64.deb
+Size: 12473376
+SHA256: 1508855844fcf6a7252678dddb9a10b16df82307993e93316906591ef622c56c
+SHA1: 4feb2ba647c522273a3b018af6fc8ae71dd12ffd
+MD5sum: b152f79131cd68cdda630285ed83c864
+Description: Installer of Soplos Linux
+ The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
+
 Package: soplos-panel
 Version: 3.0.0-2
 Architecture: amd64
@@ -917,6 +934,24 @@ SHA1: 5798a056b6700e5be6616666456f65696919c90c
 MD5sum: 5f85c58cd4ebe1c37b6e5a2564118653
 Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
+
+Package: soplos-welcome-live
+Version: 3.0.0-3
+Architecture: amd64
+Installed-Size: 7579
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: sudo, pkexec | policykit-1, util-linux, locales, x11-xkb-utils, xdg-user-dirs, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: gparted, soplos-linux-installer, numlockx
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-3_amd64.deb
+Size: 4044794
+SHA256: 9ef392f4b761c3f63a1d2029750858aa50adfd159aeb944ab23b59e2d35ed2ca
+SHA1: a3885a7213199f183e9e9ae880c4a5fd2a2a0941
+MD5sum: a743c398c085bee1e20a4065d25caf35
+Description: Welcome screen for Soplos Linux live sessions
+ The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
 
 Package: systemd-boot-btrfs
 Version: 1.0.1
