@@ -575,19 +575,19 @@ Description: Soplos Linux look for the Limine boot menu
  and copies the background to the FAT partition Limine boots from.
 
 Package: soplos-linux-installer
-Version: 3.0.1
+Version: 3.0.1-1
 Architecture: amd64
-Installed-Size: 16263
+Installed-Size: 16268
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1_amd64.deb
-Size: 12473376
-SHA256: 1508855844fcf6a7252678dddb9a10b16df82307993e93316906591ef622c56c
-SHA1: 4feb2ba647c522273a3b018af6fc8ae71dd12ffd
-MD5sum: b152f79131cd68cdda630285ed83c864
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1-1_amd64.deb
+Size: 12475420
+SHA256: 04c21f42eb72397f8c613d97161ffffc98e9882c668c82c817de11bc273083b8
+SHA1: 0a8d8035ecdc63b036640a66db31a8e8cd59da77
+MD5sum: 5baabe497b16b8a1d787ee71ecac68f5
 Description: Installer of Soplos Linux
  The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
 
@@ -936,20 +936,20 @@ Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
 
 Package: soplos-welcome-live
-Version: 3.0.0-2
+Version: 3.0.0-3
 Architecture: amd64
-Installed-Size: 7572
+Installed-Size: 7579
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, pkexec | policykit-1, util-linux, locales, x11-xkb-utils, xdg-user-dirs, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gparted, soplos-linux-installer, numlockx
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-2_amd64.deb
-Size: 4041464
-SHA256: efb9fc74c9e4972e9fa171786925529ce4a67250f56d5a4015d8f4a4f5ac1c63
-SHA1: 0bd00429c1bf039cbf1e92a802ebdcefac1734a0
-MD5sum: 7a46c0aedef4650cbdaf2231b801a141
+Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-3_amd64.deb
+Size: 4044652
+SHA256: bdbb5eeb9cf55363be783125f689fbab7004427b062dbc02d67cce181d61e160
+SHA1: 43ef08fe7d0410d437df353ec9e4be66e9b1bb2f
+MD5sum: 6a171e3f4e52846266139ebd717442e8
 Description: Welcome screen for Soplos Linux live sessions
  The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
 
