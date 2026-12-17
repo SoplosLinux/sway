@@ -276,6 +276,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-2" date="2026-12-17">
+      <description>
+        <p>The data of the Sway edition is now installed with the package.</p>
+        <p xml:lang="es">Los datos de la edición Sway ahora se instalan con el paquete.</p>
+        <p xml:lang="fr">Les données de l’édition Sway sont désormais installées avec le paquet.</p>
+        <p xml:lang="pt">Os dados da edição Sway agora são instalados com o pacote.</p>
+        <p xml:lang="de">Die Daten der Sway-Edition werden jetzt mit dem Paket installiert.</p>
+        <p xml:lang="it">I dati dell’edizione Sway ora vengono installati con il pacchetto.</p>
+        <p xml:lang="ro">Datele ediției Sway sunt acum instalate împreună cu pachetul.</p>
+        <p xml:lang="ru">Данные выпуска Sway теперь устанавливаются вместе с пакетом.</p>
+        <ul>
+          <li>Fixed: sway.json was missing from the package, so the Sway edition data was not installed in /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="es">Corregido: faltaba sway.json en el paquete, por lo que los datos de la edición Sway no se instalaban en /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="fr">Corrigé : sway.json manquait dans le paquet, les données de l’édition Sway n’étaient donc pas installées dans /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="pt">Corrigido: faltava o sway.json no pacote, por isso os dados da edição Sway não eram instalados em /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="de">Behoben: sway.json fehlte im Paket, daher wurden die Daten der Sway-Edition nicht in /usr/share/soplos-linux-installer/editions/ installiert.</li>
+          <li xml:lang="it">Corretto: sway.json mancava nel pacchetto, quindi i dati dell’edizione Sway non venivano installati in /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="ro">Corectat: lipsea sway.json din pachet, așa că datele ediției Sway nu erau instalate în /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="ru">Исправлено: в пакете отсутствовал sway.json, поэтому данные выпуска Sway не устанавливались в /usr/share/soplos-linux-installer/editions/.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-1" date="2026-12-17">
       <description>
         <p>Support for installing Soplos Linux Sway.</p>

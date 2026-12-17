@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261217T052952
+Time: 20261217T055003
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1779,6 +1779,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.1-2"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>The data of the Sway edition is now installed with the package.</p><ul><li>Fixed: sway.json was missing from the package, so the Sway edition data was not installed in /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      de: "<p>Die Daten der Sway-Edition werden jetzt mit dem Paket installiert.</p><ul><li>Behoben: sway.json fehlte im Paket, daher wurden die Daten der Sway-Edition nicht in /usr/share/soplos-linux-installer/editions/ installiert.</li></ul>"
+      es: "<p>Los datos de la edición Sway ahora se instalan con el paquete.</p><ul><li>Corregido: faltaba sway.json en el paquete, por lo que los datos de la edición Sway no se instalaban en /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      fr: "<p>Les données de l’édition Sway sont désormais installées avec le paquet.</p><ul><li>Corrigé : sway.json manquait dans le paquet, les données de l’édition Sway n’étaient donc pas installées dans /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      it: "<p>I dati dell’edizione Sway ora vengono installati con il pacchetto.</p><ul><li>Corretto: sway.json mancava nel pacchetto, quindi i dati dell’edizione Sway non venivano installati in /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      pt: "<p>Os dados da edição Sway agora são instalados com o pacote.</p><ul><li>Corrigido: faltava o sway.json no pacote, por isso os dados da edição Sway não eram instalados em /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      ro: "<p>Datele ediției Sway sunt acum instalate împreună cu pachetul.</p><ul><li>Corectat: lipsea sway.json din pachet, așa că datele ediției Sway nu erau instalate în /usr/share/soplos-linux-installer/editions/.</li></ul>"
+      ru: "<p>Данные выпуска Sway теперь устанавливаются вместе с пакетом.</p><ul><li>Исправлено: в пакете отсутствовал sway.json, поэтому данные выпуска Sway не устанавливались в /usr/share/soplos-linux-installer/editions/.</li></ul>"
   - version: "3.0.1-1"
     type: stable
     unix-timestamp: 1797465600
