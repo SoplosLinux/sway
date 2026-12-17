@@ -276,6 +276,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-1" date="2026-12-17">
+      <description>
+        <p>Support for installing Soplos Linux Sway.</p>
+        <p xml:lang="es">Soporte para instalar Soplos Linux Sway.</p>
+        <p xml:lang="fr">Prise en charge de l’installation de Soplos Linux Sway.</p>
+        <p xml:lang="pt">Suporte para instalar o Soplos Linux Sway.</p>
+        <p xml:lang="de">Unterstützung für die Installation von Soplos Linux Sway.</p>
+        <p xml:lang="it">Supporto per l’installazione di Soplos Linux Sway.</p>
+        <p xml:lang="ro">Suport pentru instalarea Soplos Linux Sway.</p>
+        <p xml:lang="ru">Поддержка установки Soplos Linux Sway.</p>
+        <ul>
+          <li>Added: Sway edition metadata, greetd live autologin cleanup and live keyboard switching via swaymsg.</li>
+          <li xml:lang="es">Añadido: ficha de edición Sway, limpieza de autologin de greetd y cambio de teclado en vivo con swaymsg.</li>
+          <li xml:lang="fr">Ajouté : métadonnées de l’édition Sway, nettoyage de la connexion automatique greetd et clavier en direct via swaymsg.</li>
+          <li xml:lang="pt">Adicionado: metadados da edição Sway, limpeza de autologin do greetd e troca de teclado ao vivo via swaymsg.</li>
+          <li xml:lang="de">Neu: Sway-Editionsdaten, Bereinigung des greetd-Autologins und Live-Tastaturwechsel über swaymsg.</li>
+          <li xml:lang="it">Aggiunto: metadati dell’edizione Sway, pulizia dell’autologin di greetd e cambio tastiera dal vivo tramite swaymsg.</li>
+          <li xml:lang="ro">Adăugat: metadate pentru ediția Sway, curățare autologin greetd și schimbare tastatură live prin swaymsg.</li>
+          <li xml:lang="ru">Добавлено: метаданные выпуска Sway, очистка автовхода greetd и переключение раскладки через swaymsg.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1" date="2026-12-15">
       <description>
         <p>The Wi-Fi you used during the installation is kept in the installed system.</p>

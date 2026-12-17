@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261217T051524
+Time: 20261217T052952
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1779,6 +1779,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.1-1"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>Support for installing Soplos Linux Sway.</p><ul><li>Added: Sway edition metadata, greetd live autologin cleanup and live keyboard switching via swaymsg.</li></ul>"
+      de: "<p>Unterstützung für die Installation von Soplos Linux Sway.</p><ul><li>Neu: Sway-Editionsdaten, Bereinigung des greetd-Autologins und Live-Tastaturwechsel über swaymsg.</li></ul>"
+      es: "<p>Soporte para instalar Soplos Linux Sway.</p><ul><li>Añadido: ficha de edición Sway, limpieza de autologin de greetd y cambio de teclado en vivo con swaymsg.</li></ul>"
+      fr: "<p>Prise en charge de l’installation de Soplos Linux Sway.</p><ul><li>Ajouté : métadonnées de l’édition Sway, nettoyage de la connexion automatique greetd et clavier en direct via swaymsg.</li></ul>"
+      it: "<p>Supporto per l’installazione di Soplos Linux Sway.</p><ul><li>Aggiunto: metadati dell’edizione Sway, pulizia dell’autologin di greetd e cambio tastiera dal vivo tramite swaymsg.</li></ul>"
+      pt: "<p>Suporte para instalar o Soplos Linux Sway.</p><ul><li>Adicionado: metadados da edição Sway, limpeza de autologin do greetd e troca de teclado ao vivo via swaymsg.</li></ul>"
+      ro: "<p>Suport pentru instalarea Soplos Linux Sway.</p><ul><li>Adăugat: metadate pentru ediția Sway, curățare autologin greetd și schimbare tastatură live prin swaymsg.</li></ul>"
+      ru: "<p>Поддержка установки Soplos Linux Sway.</p><ul><li>Добавлено: метаданные выпуска Sway, очистка автовхода greetd и переключение раскладки через swaymsg.</li></ul>"
   - version: "3.0.1"
     type: stable
     unix-timestamp: 1797292800
