@@ -839,18 +839,18 @@ Description: VMware kernel modules builder for Soplos Linux
  vmware.service systemd unit.
 
 Package: soplos-wallpaper
-Version: 0.0.1
+Version: 0.0.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gtklayershell-0.1
 Recommends: sway
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-wallpaper/soplos-wallpaper_0.0.1_all.deb
-Size: 5444
-SHA256: 5dafc9628f945ce368786cdcf678ea7d0549665578f1ae5c9cef7a10adb0e099
-SHA1: 54c9390bc24cf51d3cdf7c46e0abd6a23244a1fb
-MD5sum: b2a52478324d43ab547a0939e01a10bb
+Filename: pool/main/s/soplos-wallpaper/soplos-wallpaper_0.0.1-1_all.deb
+Size: 5500
+SHA256: a824dc699a1e981703e3e2676a0a502cdb1313cea21bdfbfbbd4dc4de54f2bd0
+SHA1: e0c8ba1e54e7d222c95cdd63e614fa2d7bc8bbc4
+MD5sum: 92f9b3d17e2df1146f7de3eb3bd613f3
 Description: Wallpaper selector with a honeycomb of hexagons
  Floating honeycomb of wallpapers over the desktop: every hexagon is a
  wallpaper, one click (or Enter) sets it. It reads /usr/share/backgrounds,
