@@ -743,24 +743,6 @@ Description: Soplos Linux Sway login screen (greetd greeter)
  The configuration of greetd is installed in /etc/greetd, and the original
  files are kept as *.soplos-orig and restored when this package is removed.
 
-Package: soplos-sway-ricing
-Version: 3.0.0
-Architecture: amd64
-Installed-Size: 10331
-Maintainer: Sergi Perich <info@soploslinux.com>
-Homepage: https://soplos.org
-Depends: sway, waybar, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: fuzzel, mako-notifier | mako, dconf-cli
-Priority: optional
-Section: utils
-Filename: pool/main/s/soplos-sway-ricing/soplos-sway-ricing_3.0.0_amd64.deb
-Size: 6710288
-SHA256: cdc9615adaaf26566cdd584c2ecd573eb5bc1ed71f8f3098b6b0001ea4a1ebf2
-SHA1: 9d7c4de94b84def2fa0103eb12d1664af787d961
-MD5sum: bc74c64990556d340fafa3038a7d3ae0
-Description: Customize the look of Soplos Sway
- Soplos Sway Ricing changes the look of Soplos Sway without editing files: the bar, the windows, the launcher, the lock screen and the keyboard shortcuts. It writes next to the files of the user and can go back to the look of Soplos at any time.
-
 Package: soplos-sys-cleaner
 Version: 3.0.0-1
 Architecture: amd64
