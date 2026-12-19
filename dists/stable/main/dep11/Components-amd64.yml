@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261219T004230
+Time: 20261219T005242
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -2958,6 +2958,202 @@ Releases:
     unix-timestamp: 1792108800
     description:
       C: "<p>First release of Soplos Store, built with Tauri 2, a Rust backend and a Svelte frontend.</p><p>Explore carousels, a catalog built from Debian's AppStream metadata, Flathub and the Snap Store with ratings from ODRS, search, categories, install, uninstall and update for APT, Flatpak and Snap, an update notifier and settings.</p>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.swayricing"
+Package: "soplos-sway-ricing"
+Name:
+  C: "Soplos Sway Ricing"
+Summary:
+  C: "Wallpaper, windows, panel, launcher, lock screen and shortcuts of Sway"
+  de: "Hintergrund, Fenster, Leiste, Starter, Sperrbildschirm und Tastenkombinationen von Sway"
+  es: "Fondo, ventanas, panel, lanzador, pantalla de bloqueo y atajos de Sway"
+  fr: "Fond d'écran, fenêtres, panneau, lanceur, écran de verrouillage et raccourcis de Sway"
+  it: "Sfondo, finestre, pannello, lanciatore, schermata di blocco e scorciatoie di Sway"
+  pt: "Fundo, janelas, painel, lançador, ecrã de bloqueio e atalhos do Sway"
+  ro: "Fundal, ferestre, panou, lansator, ecran de blocare și scurtături Sway"
+  ru: "Обои, окна, панель, лаунчер, экран блокировки и сочетания клавиш Sway"
+Description:
+  C: "<p>Soplos Sway Ricing changes how Soplos Linux Sway looks, from one window and without editing files: the wallpaper, the windows, the panel, the launcher and the notices, the icons, the cursor, the font, the lock screen, the keyboard shortcuts and the workspaces.</p><ul><li>Shows the pictures of a folder, with small copies kept in the cache, and sets the wallpaper</li><li>Changes the border of the windows, the space between them and the focus, with a preview</li><li>Changes the Waybar panel: position, style, height, and the pieces it shows and where</li><li>Changes the launcher (Fuzzel) and the notices (Mako)</li><li>Chooses the icons, the window theme, the cursor and the font</li><li>Changes the picture of the lock screen</li><li>Changes the keys of the keyboard shortcuts, refusing the ones already in use</li><li>Adds and removes workspaces, and the panel shows as many</li><li>Writes only the lines it changes, keeps a copy of the original, and can go back to the look of Soplos</li></ul>"
+  de: "<p>Soplos Sway Ricing ändert das Aussehen von Soplos Linux Sway in einem einzigen Fenster und ohne Dateien zu bearbeiten: den Hintergrund, die Fenster, die Leiste, den Starter und die Benachrichtigungen, die Symbole, den Zeiger, die Schrift, den Sperrbildschirm, die Tastenkombinationen und die Arbeitsflächen.</p><ul><li>Zeigt die Bilder eines Ordners mit kleinen, im Cache gespeicherten Kopien und setzt den Hintergrund</li><li>Ändert den Fensterrand, den Abstand zwischen den Fenstern und den Fokus, mit Vorschau</li><li>Ändert die Waybar-Leiste: Position, Stil, Höhe sowie die angezeigten Teile und ihren Platz</li><li>Ändert den Starter (Fuzzel) und die Benachrichtigungen (Mako)</li><li>Wählt die Symbole, das Fenster-Theme, den Zeiger und die Schrift</li><li>Ändert das Bild des Sperrbildschirms</li><li>Ändert die Tasten der Tastenkombinationen und lehnt bereits belegte ab</li><li>Fügt Arbeitsflächen hinzu und entfernt sie, und die Leiste zeigt ebenso viele</li><li>Schreibt nur die Zeilen, die es ändert, behält eine Kopie des Originals und kann zum Soplos-Aussehen zurückkehren</li></ul>"
+  es: "<p>Soplos Sway Ricing cambia el aspecto de Soplos Linux Sway desde una sola ventana y sin editar ficheros: el fondo, las ventanas, el panel, el lanzador y los avisos, los iconos, el cursor, la fuente, la pantalla de bloqueo, los atajos de teclado y los espacios de trabajo.</p><ul><li>Muestra las imágenes de una carpeta, con copias pequeñas guardadas en la caché, y pone el fondo</li><li>Cambia el borde de las ventanas, el espacio entre ellas y el foco, con vista previa</li><li>Cambia el panel de Waybar: posición, estilo, altura, y las piezas que muestra y dónde</li><li>Cambia el lanzador (Fuzzel) y los avisos (Mako)</li><li>Elige los iconos, el tema de ventanas, el cursor y la fuente</li><li>Cambia la imagen de la pantalla de bloqueo</li><li>Cambia las teclas de los atajos de teclado, rechazando las que ya están en uso</li><li>Añade y quita espacios de trabajo, y el panel muestra tantos como haya</li><li>Escribe solo las líneas que cambia, guarda una copia del original y puede volver a lo de Soplos</li></ul>"
+  fr: "<p>Soplos Sway Ricing change l'apparence de Soplos Linux Sway depuis une seule fenêtre et sans modifier de fichiers : le fond d'écran, les fenêtres, le panneau, le lanceur et les notifications, les icônes, le curseur, la police, l'écran de verrouillage, les raccourcis clavier et les espaces de travail.</p><ul><li>Affiche les images d'un dossier, avec de petites copies gardées en cache, et définit le fond d'écran</li><li>Change la bordure des fenêtres, l'espace entre elles et le focus, avec un aperçu</li><li>Change le panneau Waybar : position, style, hauteur, et les éléments affichés et leur place</li><li>Change le lanceur (Fuzzel) et les notifications (Mako)</li><li>Choisit les icônes, le thème des fenêtres, le curseur et la police</li><li>Change l'image de l'écran de verrouillage</li><li>Change les touches des raccourcis clavier, en refusant celles déjà utilisées</li><li>Ajoute et supprime des espaces de travail, et le panneau en affiche autant</li><li>N'écrit que les lignes qu'il change, garde une copie de l'original et peut revenir au style Soplos</li></ul>"
+  it: "<p>Soplos Sway Ricing cambia l'aspetto di Soplos Linux Sway da un'unica finestra e senza modificare file: lo sfondo, le finestre, il pannello, il lanciatore e gli avvisi, le icone, il cursore, il carattere, la schermata di blocco, le scorciatoie da tastiera e gli spazi di lavoro.</p><ul><li>Mostra le immagini di una cartella, con copie piccole conservate nella cache, e imposta lo sfondo</li><li>Cambia il bordo delle finestre, lo spazio tra di esse e il focus, con anteprima</li><li>Cambia il pannello di Waybar: posizione, stile, altezza, e gli elementi mostrati e dove</li><li>Cambia il lanciatore (Fuzzel) e gli avvisi (Mako)</li><li>Sceglie le icone, il tema delle finestre, il cursore e il carattere</li><li>Cambia l'immagine della schermata di blocco</li><li>Cambia i tasti delle scorciatoie da tastiera, rifiutando quelli già in uso</li><li>Aggiunge e rimuove spazi di lavoro, e il pannello ne mostra altrettanti</li><li>Scrive solo le righe che cambia, conserva una copia dell'originale e può tornare allo stile di Soplos</li></ul>"
+  pt: "<p>O Soplos Sway Ricing altera o aspeto do Soplos Linux Sway numa só janela e sem editar ficheiros: o fundo, as janelas, o painel, o lançador e os avisos, os ícones, o cursor, a fonte, o ecrã de bloqueio, os atalhos de teclado e os espaços de trabalho.</p><ul><li>Mostra as imagens de uma pasta, com cópias pequenas guardadas na cache, e define o fundo</li><li>Altera a borda das janelas, o espaço entre elas e o foco, com pré-visualização</li><li>Altera o painel do Waybar: posição, estilo, altura, e as peças que mostra e onde</li><li>Altera o lançador (Fuzzel) e os avisos (Mako)</li><li>Escolhe os ícones, o tema das janelas, o cursor e a fonte</li><li>Altera a imagem do ecrã de bloqueio</li><li>Altera as teclas dos atalhos de teclado, recusando as que já estão em uso</li><li>Adiciona e remove espaços de trabalho, e o painel mostra tantos quantos houver</li><li>Escreve apenas as linhas que altera, guarda uma cópia do original e pode voltar ao visual do Soplos</li></ul>"
+  ro: "<p>Soplos Sway Ricing schimbă aspectul Soplos Linux Sway dintr-o singură fereastră și fără a edita fișiere: fundalul, ferestrele, panoul, lansatorul și notificările, pictogramele, cursorul, fontul, ecranul de blocare, scurtăturile de tastatură și spațiile de lucru.</p><ul><li>Arată imaginile unui dosar, cu copii mici păstrate în cache, și setează fundalul</li><li>Schimbă marginea ferestrelor, spațiul dintre ele și focalizarea, cu previzualizare</li><li>Schimbă panoul Waybar: poziția, stilul, înălțimea și piesele afișate și unde</li><li>Schimbă lansatorul (Fuzzel) și notificările (Mako)</li><li>Alege pictogramele, tema ferestrelor, cursorul și fontul</li><li>Schimbă imaginea ecranului de blocare</li><li>Schimbă tastele scurtăturilor de tastatură, refuzându-le pe cele deja folosite</li><li>Adaugă și elimină spații de lucru, iar panoul arată tot atâtea</li><li>Scrie doar liniile pe care le schimbă, păstrează o copie a originalului și poate reveni la stilul Soplos</li></ul>"
+  ru: "<p>Soplos Sway Ricing меняет внешний вид Soplos Linux Sway из одного окна и без правки файлов: обои, окна, панель, лаунчер и уведомления, значки, курсор, шрифт, экран блокировки, сочетания клавиш и рабочие пространства.</p><ul><li>Показывает изображения из папки с маленькими копиями в кэше и устанавливает обои</li><li>Меняет рамку окон, промежутки между ними и фокус с предпросмотром</li><li>Меняет панель Waybar: положение, стиль, высоту, а также элементы и их места</li><li>Меняет лаунчер (Fuzzel) и уведомления (Mako)</li><li>Выбирает значки, тему окон, курсор и шрифт</li><li>Меняет изображение экрана блокировки</li><li>Меняет клавиши сочетаний и отклоняет уже занятые</li><li>Добавляет и убирает рабочие пространства, панель показывает столько же</li><li>Записывает только изменяемые строки, хранит копию оригинала и может вернуть вид Soplos</li></ul>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-sway-ricing/issues"
+Categories:
+  - "Settings"
+  - "DesktopSettings"
+Icon:
+  cached:
+    - name: "soplos-sway-ricing.png"
+      width: 48
+      height: 48
+    - name: "soplos-sway-ricing.png"
+      width: 64
+      height: 64
+    - name: "soplos-sway-ricing.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-sway-ricing/icons/48x48/soplos-sway-ricing.png"
+      width: 48
+      height: 48
+    - url: "soplos-sway-ricing/icons/64x64/soplos-sway-ricing.png"
+      width: 64
+      height: 64
+    - url: "soplos-sway-ricing/icons/128x128/soplos-sway-ricing.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-sway-ricing.desktop"
+Provides:
+  binaries:
+    - "soplos-sway-ricing"
+Screenshots:
+  - default: true
+    caption:
+      C: "Wallpapers: the pictures of a folder"
+      de: "Hintergründe: die Bilder eines Ordners"
+      es: "Fondos: las imágenes de una carpeta"
+      fr: "Fonds d'écran : les images d'un dossier"
+      it: "Sfondi: le immagini di una cartella"
+      pt: "Fundos: as imagens de uma pasta"
+      ro: "Fundaluri: imaginile unui dosar"
+      ru: "Обои: изображения из папки"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot01.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Windows: border, spaces and focus, with a preview"
+      de: "Fenster: Rand, Abstände und Fokus, mit Vorschau"
+      es: "Ventanas: borde, espacios y foco, con vista previa"
+      fr: "Fenêtres : bordure, espaces et focus, avec un aperçu"
+      it: "Finestre: bordo, spazi e focus, con anteprima"
+      pt: "Janelas: borda, espaços e foco, com pré-visualização"
+      ro: "Ferestre: margine, spații și focalizare, cu previzualizare"
+      ru: "Окна: рамка, промежутки и фокус с предпросмотром"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot02.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Panel: position, style, height and distance from the edge"
+      de: "Leiste: Position, Stil, Höhe und Randabstand"
+      es: "Panel: posición, estilo, altura y distancia al borde"
+      fr: "Panneau : position, style, hauteur et distance au bord"
+      it: "Pannello: posizione, stile, altezza e distanza dal bordo"
+      pt: "Painel: posição, estilo, altura e distância à borda"
+      ro: "Panou: poziție, stil, înălțime și distanța față de margine"
+      ru: "Панель: положение, стиль, высота и отступ от края"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot03.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Panel: the pieces it shows and where"
+      de: "Leiste: die angezeigten Teile und ihr Platz"
+      es: "Panel: las piezas que muestra y dónde"
+      fr: "Panneau : les éléments affichés et leur place"
+      it: "Pannello: gli elementi mostrati e dove"
+      pt: "Painel: as peças que mostra e onde"
+      ro: "Panou: piesele afișate și unde"
+      ru: "Панель: элементы и их места"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot04.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Launcher and notices"
+      de: "Starter und Benachrichtigungen"
+      es: "Lanzador y avisos"
+      fr: "Lanceur et notifications"
+      it: "Lanciatore e avvisi"
+      pt: "Lançador e avisos"
+      ro: "Lansator și notificări"
+      ru: "Лаунчер и уведомления"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot05.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Appearance: icons, window theme, cursor and font"
+      de: "Erscheinungsbild: Symbole, Fenster-Theme, Zeiger und Schrift"
+      es: "Aspecto: iconos, tema de ventanas, cursor y fuente"
+      fr: "Apparence : icônes, thème des fenêtres, curseur et police"
+      it: "Aspetto: icone, tema delle finestre, cursore e carattere"
+      pt: "Aspeto: ícones, tema das janelas, cursor e fonte"
+      ro: "Aspect: pictograme, tema ferestrelor, cursor și font"
+      ru: "Внешний вид: значки, тема окон, курсор и шрифт"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot06.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Login and lock: the picture of the lock screen"
+      de: "Anmeldung und Sperre: das Bild des Sperrbildschirms"
+      es: "Inicio y bloqueo: la imagen de la pantalla de bloqueo"
+      fr: "Connexion et verrouillage : l'image de l'écran de verrouillage"
+      it: "Accesso e blocco: l'immagine della schermata di blocco"
+      pt: "Início e bloqueio: a imagem do ecrã de bloqueio"
+      ro: "Autentificare și blocare: imaginea ecranului de blocare"
+      ru: "Вход и блокировка: изображение экрана блокировки"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot07.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Shortcuts: change the keys of a shortcut"
+      de: "Tastenkombinationen: die Tasten einer Kombination ändern"
+      es: "Atajos: cambia las teclas de un atajo"
+      fr: "Raccourcis : change les touches d'un raccourci"
+      it: "Scorciatoie: cambia i tasti di una scorciatoia"
+      pt: "Atalhos: altere as teclas de um atalho"
+      ro: "Scurtături: schimbă tastele unei scurtături"
+      ru: "Сочетания клавиш: изменить клавиши сочетания"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot08.png"
+      width: 1904
+      height: 1022
+  - caption:
+      C: "Workspaces: how many there are and their keys"
+      de: "Arbeitsflächen: wie viele es gibt und ihre Tasten"
+      es: "Espacios de trabajo: cuántos hay y sus teclas"
+      fr: "Espaces de travail : combien il y en a et leurs touches"
+      it: "Spazi di lavoro: quanti sono e i loro tasti"
+      pt: "Espaços de trabalho: quantos há e as suas teclas"
+      ro: "Spații de lucru: câte sunt și tastele lor"
+      ru: "Рабочие пространства: сколько их и их клавиши"
+    source-image:
+      url: "soplos-sway-ricing/screenshots/screenshot09.png"
+      width: 1904
+      height: 1022
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1797638400
+    description:
+      C: "<p>First stable release: eight pages to change the look of Soplos Sway without editing files.</p>"
+      de: "<p>Erste stabile Version: acht Seiten, um das Aussehen von Soplos Sway ohne Dateibearbeitung zu ändern.</p>"
+      es: "<p>Primera versión estable: ocho páginas para cambiar el aspecto de Soplos Sway sin editar ficheros.</p>"
+      fr: "<p>Première version stable : huit pages pour changer l'apparence de Soplos Sway sans modifier de fichiers.</p>"
+      it: "<p>Prima versiune stabilă: opt pagini pentru a schimba aspectul Soplos Sway fără a modifica fișiere.</p>"
+      pt: "<p>Primeira versão estável: oito páginas para alterar o aspeto do Soplos Sway sem editar ficheiros.</p>"
+      ro: "<p>Prima versione stabile: otto pagine per cambiare l'aspetto di Soplos Sway senza modificare file.</p>"
+      ru: "<p>Первая стабильная версия: восемь страниц для изменения внешнего вида Soplos Sway без правки файлов.</p>"
 ContentRating:
   oars-1.1: {}
 ---
