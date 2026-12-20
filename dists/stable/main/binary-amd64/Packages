@@ -704,18 +704,18 @@ Description: Soplos Linux Sway desktop (metapackage)
  next boot.
 
 Package: soplos-sway-config
-Version: 0.0.1-6
+Version: 0.0.1-7
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
-Depends: sway, swaybg, swayidle, gtklock, gtklock-userinfo-module, gtklock-powerbar-module, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, waybar, fuzzel, mako-notifier, wlogout, slurp, wl-clipboard, grim, swappy, xdg-user-dirs, libnotify-bin, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli
+Depends: sway, swaybg, swayidle, gtklock, gtklock-userinfo-module, gtklock-powerbar-module, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, waybar, fuzzel, mako-notifier, wlogout, slurp, wl-clipboard, grim, swappy, xdg-user-dirs, libnotify-bin, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli, soplos-icons, tela-soplos-icons
 Recommends: pavucontrol, blueman
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.1-6_all.deb
-Size: 482964
-SHA256: 86592edc13fb035a09c958b506f97275d351d25e8895b1d6d07e24bbd95a9f38
-SHA1: 10af246a4b0e089d75c98c1990de7efd7dbf2ed9
-MD5sum: c0c624d1d74b6c7db4bc669b782acda0
+Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.1-7_all.deb
+Size: 482976
+SHA256: cf65dc524fcf81e0cab828028e32876ea21b8cc69ec853b0a4ec2ebfa8c01415
+SHA1: a2f8241525c84a436e7fa328433902bed89aabcb
+MD5sum: 984c5d436cf65558167959720c1bb4dd
 Description: Soplos Linux Sway desktop session and configuration
  Sway session for Soplos Linux: configuration for Sway, Waybar, Mako,
  Fuzzel and SwayOSD, the lock screen (gtklock, with the look of the greeter), the power menu, the volume
