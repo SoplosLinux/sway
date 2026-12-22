@@ -745,20 +745,20 @@ Description: Soplos Linux Sway login screen (greetd greeter)
  files are kept as *.soplos-orig and restored when this package is removed.
 
 Package: soplos-sway-ricing
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 10368
+Installed-Size: 10407
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sway, waybar, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: fuzzel, mako-notifier | mako, dconf-cli
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-sway-ricing/soplos-sway-ricing_3.0.0-1_amd64.deb
-Size: 6731262
-SHA256: ee180118b8eff4b3e8806d63bfb13968b969344c2efb214d3c86979de24f5a2a
-SHA1: 067f56004974dc858119c38f834cb793a74298b6
-MD5sum: df88c10e2a0442e0e19e5827fc797f1f
+Filename: pool/main/s/soplos-sway-ricing/soplos-sway-ricing_3.0.0-2_amd64.deb
+Size: 6754202
+SHA256: 7b560c03eb021d13ada37295e7d3c109a406fa7baa601a2f1721da3e52b768f8
+SHA1: c4e7ceea8aea7d81269a11098d206b349f7550a7
+MD5sum: 8ee9dfd12ef4f6c11f88264f55d4283c
 Description: Customize the look of Soplos Sway
  Soplos Sway Ricing changes the look of Soplos Sway without editing files: the bar, the windows, the launcher, the lock screen and the keyboard shortcuts. It writes next to the files of the user and can go back to the look of Soplos at any time.
 
