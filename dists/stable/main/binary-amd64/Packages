@@ -762,6 +762,24 @@ MD5sum: 1ce707ff9a8635e2e740fb6e87ec4eb7
 Description: Customize the look of Soplos Sway
  Soplos Sway Ricing changes the look of Soplos Sway without editing files: the bar, the windows, the launcher, the lock screen and the keyboard shortcuts. It writes next to the files of the user and can go back to the look of Soplos at any time.
 
+Package: soplos-sway-settings
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 7368
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: sway, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: nwg-displays, pavucontrol, network-manager-gnome, blueman, swayidle, xdg-utils
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-sway-settings/soplos-sway-settings_3.0.0_amd64.deb
+Size: 3856606
+SHA256: ddfe6806ffd9cf54d9efdbace5fd9c25edf00f809379ed13d002ba9e8c40346a
+SHA1: 8687685fc803a67479d5d5b2914fd3b30c4a1243
+MD5sum: 93bcefe7823f28a0933fb4469553b331
+Description: Settings of Soplos Sway
+ Soplos Sway Settings is the control panel of Soplos Sway: mouse and touchpad, keyboard, power and lock, date, time and language, default applications, and shortcuts to the tools for the screens, the sound, the network and the Bluetooth. It writes next to the files of the user and can go back to the settings of Soplos at any time.
+
 Package: soplos-sys-cleaner
 Version: 3.0.0-1
 Architecture: amd64

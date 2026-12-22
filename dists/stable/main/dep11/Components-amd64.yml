@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261222T215539
+Time: 20261222T230516
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3310,6 +3310,202 @@ Releases:
       pt: "<p>Primeira versão estável: oito páginas para alterar o aspeto do Soplos Sway sem editar ficheiros.</p>"
       ro: "<p>Prima versiune stabilă: opt pagini pentru a schimba aspectul Soplos Sway fără a modifica fișiere.</p>"
       ru: "<p>Первая стабильная версия: восемь страниц для изменения внешнего вида Soplos Sway без правки файлов.</p>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.swaysettings"
+Package: "soplos-sway-settings"
+Name:
+  C: "Soplos Sway Settings"
+Summary:
+  C: "The control panel of Soplos Sway: mouse, touchpad, keyboard, power and lock"
+  de: "Die Systemsteuerung von Soplos Sway: Maus, Touchpad, Tastatur, Energie und Sperre"
+  es: "El panel de control de Soplos Sway: ratón, touchpad, teclado, energía y bloqueo"
+  fr: "Le panneau de configuration de Soplos Sway : souris, pavé tactile, clavier, énergie et verrouillage"
+  it: "Il pannello di controllo di Soplos Sway: mouse, touchpad, tastiera, energia e blocco"
+  pt: "O painel de controlo do Soplos Sway: rato, touchpad, teclado, energia e bloqueio"
+  ro: "Panoul de control al Soplos Sway: mouse, touchpad, tastatură, energie și blocare"
+  ru: "Панель управления Soplos Sway: мышь, тачпад, клавиатура, питание и блокировка"
+Description:
+  C: "<p>Soplos Sway Settings is the control panel of Soplos Linux Sway, in the way the settings of GNOME, Plasma and Xfce are for their desktops: one window to change how the computer behaves, without editing files.</p><ul><li>Mouse and touchpad: tap to click, natural scrolling, speed, flat acceleration and left-handed mode</li><li>Keyboard: your own layouts with their variants, the keys that change the layout, and the repeat of the keys; they are yours and do not change the system</li><li>Power and lock: the minutes before the screen locks and before it turns off</li><li>Date, time and language: the time zone, the network time and the language of the system, and your own language</li><li>Default applications: the program that opens the web, the files, the mail, text, PDF, images, music and video</li><li>Screens, sound, network, Bluetooth and users: opens the program that does each job</li><li>Writes only the lines it changes, keeps a copy of the original, and can go back to the settings of Soplos</li></ul>"
+  de: "<p>Soplos Sway Settings ist die Systemsteuerung von Soplos Linux Sway, so wie die Einstellungen von GNOME, Plasma und Xfce es für ihre Desktops sind: ein einziges Fenster, um das Verhalten des Computers zu ändern, ohne Dateien zu bearbeiten.</p><ul><li>Maus und Touchpad: Tippen zum Klicken, natürliches Scrollen, Geschwindigkeit, flache Beschleunigung und Linkshänder-Modus</li><li>Tastatur: deine eigenen Belegungen mit ihren Varianten, die Tasten zum Wechseln der Belegung und die Tastenwiederholung; sie gehören dir und ändern das System nicht</li><li>Energie und Sperre: die Minuten, bis der Bildschirm sperrt und bis er sich ausschaltet</li><li>Datum, Uhrzeit und Sprache: die Zeitzone, die Netzwerkzeit und die Sprache des Systems sowie deine eigene Sprache</li><li>Standardanwendungen: das Programm, das Web, Dateien, E-Mail, Text, PDF, Bilder, Musik und Video öffnet</li><li>Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer: öffnet das Programm, das die jeweilige Aufgabe erledigt</li><li>Schreibt nur die Zeilen, die es ändert, behält eine Kopie des Originals und kann zu den Einstellungen von Soplos zurückkehren</li></ul>"
+  es: "<p>Soplos Sway Settings es el panel de control de Soplos Linux Sway, como lo son los ajustes de GNOME, Plasma y Xfce para sus escritorios: una sola ventana para cambiar cómo se comporta el equipo, sin editar ficheros.</p><ul><li>Ratón y touchpad: tocar para hacer clic, desplazamiento natural, velocidad, aceleración plana y modo zurdo</li><li>Teclado: tus propias distribuciones con sus variantes, las teclas que cambian de distribución y la repetición de teclas; son tuyas y no cambian el sistema</li><li>Energía y bloqueo: los minutos antes de que se bloquee la pantalla y antes de que se apague</li><li>Fecha, hora e idioma: la zona horaria, la hora de red y el idioma del sistema, y tu propio idioma</li><li>Aplicaciones predeterminadas: el programa que abre la web, los ficheros, el correo, el texto, los PDF, las imágenes, la música y el vídeo</li><li>Pantallas, sonido, red, Bluetooth y usuarios: abre el programa que hace cada tarea</li><li>Escribe solo las líneas que cambia, guarda una copia del original y puede volver a los ajustes de Soplos</li></ul>"
+  fr: "<p>Soplos Sway Settings est le panneau de configuration de Soplos Linux Sway, comme le sont les paramètres de GNOME, Plasma et Xfce pour leurs bureaux : une seule fenêtre pour changer le comportement de l'ordinateur, sans modifier de fichiers.</p><ul><li>Souris et pavé tactile : toucher pour cliquer, défilement naturel, vitesse, accélération plate et mode gaucher</li><li>Clavier : tes propres dispositions avec leurs variantes, les touches qui changent de disposition et la répétition des touches ; elles sont à toi et ne changent pas le système</li><li>Énergie et verrouillage : les minutes avant que l'écran se verrouille et avant qu'il s'éteigne</li><li>Date, heure et langue : le fuseau horaire, l'heure du réseau et la langue du système, et ta propre langue</li><li>Applications par défaut : le programme qui ouvre le web, les fichiers, le courrier, le texte, les PDF, les images, la musique et la vidéo</li><li>Écrans, son, réseau, Bluetooth et utilisateurs : ouvre le programme qui fait chaque tâche</li><li>N'écrit que les lignes qu'il change, garde une copie de l'original et peut revenir aux réglages de Soplos</li></ul>"
+  it: "<p>Soplos Sway Settings è il pannello di controllo di Soplos Linux Sway, come le impostazioni di GNOME, Plasma e Xfce lo sono per i loro desktop: un'unica finestra per cambiare il comportamento del computer, senza modificare file.</p><ul><li>Mouse e touchpad: tocca per fare clic, scorrimento naturale, velocità, accelerazione piatta e modalità mancino</li><li>Tastiera: i tuoi layout con le loro varianti, i tasti che cambiano layout e la ripetizione dei tasti; sono tuoi e non cambiano il sistema</li><li>Energia e blocco: i minuti prima che lo schermo si blocchi e prima che si spenga</li><li>Data, ora e lingua: il fuso orario, l'ora di rete e la lingua del sistema, e la tua lingua</li><li>Applicazioni predefinite: il programma che apre il web, i file, la posta, il testo, i PDF, le immagini, la musica e il video</li><li>Schermi, audio, rete, Bluetooth e utenti: apre il programma che svolge ogni compito</li><li>Scrive solo le righe che cambia, conserva una copia dell'originale e può tornare alle impostazioni di Soplos</li></ul>"
+  pt: "<p>O Soplos Sway Settings é o painel de controlo do Soplos Linux Sway, como são as definições do GNOME, do Plasma e do Xfce para os seus ambientes de trabalho: uma só janela para mudar o comportamento do computador, sem editar ficheiros.</p><ul><li>Rato e touchpad: tocar para clicar, deslocamento natural, velocidade, aceleração plana e modo canhoto</li><li>Teclado: as tuas próprias disposições com as suas variantes, as teclas que mudam de disposição e a repetição de teclas; são tuas e não mudam o sistema</li><li>Energia e bloqueio: os minutos antes de o ecrã bloquear e antes de se desligar</li><li>Data, hora e idioma: o fuso horário, a hora de rede e o idioma do sistema, e o teu próprio idioma</li><li>Aplicações predefinidas: o programa que abre a web, os ficheiros, o correio, o texto, os PDF, as imagens, a música e o vídeo</li><li>Ecrãs, som, rede, Bluetooth e utilizadores: abre o programa que faz cada tarefa</li><li>Escreve apenas as linhas que altera, guarda uma cópia do original e pode voltar às definições do Soplos</li></ul>"
+  ro: "<p>Soplos Sway Settings este panoul de control al Soplos Linux Sway, așa cum sunt setările GNOME, Plasma și Xfce pentru desktopurile lor: o singură fereastră pentru a schimba comportamentul calculatorului, fără a edita fișiere.</p><ul><li>Mouse și touchpad: atingere pentru clic, derulare naturală, viteză, accelerație plată și mod pentru stângaci</li><li>Tastatură: dispozițiile tale cu variantele lor, tastele care schimbă dispoziția și repetarea tastelor; sunt ale tale și nu schimbă sistemul</li><li>Energie și blocare: minutele înainte ca ecranul să se blocheze și înainte să se oprească</li><li>Data, ora și limba: fusul orar, ora din rețea și limba sistemului, și limba ta</li><li>Aplicații implicite: programul care deschide web-ul, fișierele, poșta, textul, PDF-urile, imaginile, muzica și video-ul</li><li>Ecrane, sunet, rețea, Bluetooth și utilizatori: deschide programul care face fiecare sarcină</li><li>Scrie doar liniile pe care le schimbă, păstrează o copie a originalului și poate reveni la setările Soplos</li></ul>"
+  ru: "<p>Soplos Sway Settings — панель управления Soplos Linux Sway, подобная настройкам GNOME, Plasma и Xfce для их рабочих столов: одно окно, чтобы менять поведение компьютера без правки файлов.</p><ul><li>Мышь и тачпад: касание как щелчок, естественная прокрутка, скорость, плоское ускорение и режим для левши</li><li>Клавиатура: твои собственные раскладки с вариантами, клавиши переключения раскладки и повтор клавиш; они твои и не меняют систему</li><li>Питание и блокировка: через сколько минут экран блокируется и выключается</li><li>Дата, время и язык: часовой пояс, сетевое время и язык системы, а также твой собственный язык</li><li>Приложения по умолчанию: программа, которая открывает веб, файлы, почту, текст, PDF, изображения, музыку и видео</li><li>Экраны, звук, сеть, Bluetooth и пользователи: открывает программу, которая решает каждую задачу</li><li>Записывает только изменяемые строки, хранит копию оригинала и может вернуть настройки Soplos</li></ul>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-sway-settings/issues"
+Categories:
+  - "Settings"
+  - "DesktopSettings"
+Icon:
+  cached:
+    - name: "soplos-sway-settings.png"
+      width: 48
+      height: 48
+    - name: "soplos-sway-settings.png"
+      width: 64
+      height: 64
+    - name: "soplos-sway-settings.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-sway-settings/icons/48x48/soplos-sway-settings.png"
+      width: 48
+      height: 48
+    - url: "soplos-sway-settings/icons/64x64/soplos-sway-settings.png"
+      width: 64
+      height: 64
+    - url: "soplos-sway-settings/icons/128x128/soplos-sway-settings.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-sway-settings.desktop"
+Provides:
+  binaries:
+    - "soplos-sway-settings"
+Screenshots:
+  - default: true
+    caption:
+      C: "Mouse and touchpad: speed, tap to click and natural scrolling"
+      de: "Maus und Touchpad: Geschwindigkeit, Tippen zum Klicken und natürliches Scrollen"
+      es: "Ratón y touchpad: velocidad, toque para hacer clic y desplazamiento natural"
+      fr: "Souris et pavé tactile : vitesse, toucher pour cliquer et défilement naturel"
+      it: "Mouse e touchpad: velocità, tocca per fare clic e scorrimento naturale"
+      pt: "Rato e touchpad: velocidade, tocar para clicar e deslocamento natural"
+      ro: "Mouse și touchpad: viteză, atingere pentru clic și derulare naturală"
+      ru: "Мышь и тачпад: скорость, касание как щелчок и естественная прокрутка"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot01.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Keyboard: your own layouts, the keys that change them and the repeat"
+      de: "Tastatur: deine Belegungen, die Tasten zum Wechseln und die Wiederholung"
+      es: "Teclado: tus distribuciones, las teclas que las cambian y la repetición"
+      fr: "Clavier : tes dispositions, les touches qui les changent et la répétition"
+      it: "Tastiera: i tuoi layout, i tasti che li cambiano e la ripetizione"
+      pt: "Teclado: as tuas disposições, as teclas que as mudam e a repetição"
+      ro: "Tastatură: dispozițiile tale, tastele care le schimbă și repetarea"
+      ru: "Клавиатура: твои раскладки, клавиши переключения и повтор"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot02.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Power and lock: minutes before the screen locks and turns off"
+      de: "Energie und Sperre: Minuten, bis der Bildschirm sperrt und sich ausschaltet"
+      es: "Energía y bloqueo: minutos hasta que la pantalla se bloquea y se apaga"
+      fr: "Énergie et verrouillage : minutes avant que l'écran se verrouille et s'éteigne"
+      it: "Energia e blocco: minuti prima che lo schermo si blocchi e si spenga"
+      pt: "Energia e bloqueio: minutos até o ecrã bloquear e desligar"
+      ro: "Energie și blocare: minute până când ecranul se blochează și se oprește"
+      ru: "Питание и блокировка: через сколько минут экран блокируется и выключается"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot03.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Date, time and language: the time zone, the network time and your language"
+      de: "Datum, Uhrzeit und Sprache: die Zeitzone, die Netzwerkzeit und deine Sprache"
+      es: "Fecha, hora e idioma: la zona horaria, la hora de red y tu idioma"
+      fr: "Date, heure et langue : le fuseau horaire, l'heure du réseau et ta langue"
+      it: "Data, ora e lingua: il fuso orario, l'ora di rete e la tua lingua"
+      pt: "Data, hora e idioma: o fuso horário, a hora de rede e o teu idioma"
+      ro: "Data, ora și limba: fusul orar, ora din rețea și limba ta"
+      ru: "Дата, время и язык: часовой пояс, сетевое время и твой язык"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot04.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Default applications: the program that opens each kind of file"
+      de: "Standardanwendungen: das Programm, das jede Dateiart öffnet"
+      es: "Aplicaciones predeterminadas: el programa que abre cada tipo de fichero"
+      fr: "Applications par défaut : le programme qui ouvre chaque type de fichier"
+      it: "Applicazioni predefinite: il programma che apre ogni tipo di file"
+      pt: "Aplicações predefinidas: o programa que abre cada tipo de ficheiro"
+      ro: "Aplicații implicite: programul care deschide fiecare tip de fișier"
+      ru: "Приложения по умолчанию: программа, которая открывает каждый тип файлов"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot05.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Screens: opens the program for the monitors"
+      de: "Bildschirme: öffnet das Programm für die Monitore"
+      es: "Pantallas: abre el programa de los monitores"
+      fr: "Écrans : ouvre le programme des moniteurs"
+      it: "Schermi: apre il programma dei monitor"
+      pt: "Ecrãs: abre o programa dos monitores"
+      ro: "Ecrane: deschide programul monitoarelor"
+      ru: "Экраны: открывает программу для мониторов"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot06.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Sound: opens the volume control"
+      de: "Ton: öffnet die Lautstärkeregelung"
+      es: "Sonido: abre el control de volumen"
+      fr: "Son : ouvre le contrôle du volume"
+      it: "Audio: apre il controllo del volume"
+      pt: "Som: abre o controlo de volume"
+      ro: "Sunet: deschide controlul volumului"
+      ru: "Звук: открывает управление громкостью"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot07.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Network and Bluetooth: opens the connection and device managers"
+      de: "Netzwerk und Bluetooth: öffnet die Verwaltung von Verbindungen und Geräten"
+      es: "Red y Bluetooth: abre los gestores de conexiones y dispositivos"
+      fr: "Réseau et Bluetooth : ouvre les gestionnaires de connexions et d'appareils"
+      it: "Rete e Bluetooth: apre i gestori di connessioni e dispositivi"
+      pt: "Rede e Bluetooth: abre os gestores de ligações e dispositivos"
+      ro: "Rețea și Bluetooth: deschide managerii de conexiuni și dispozitive"
+      ru: "Сеть и Bluetooth: открывает управление подключениями и устройствами"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot08.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Users: accounts, passwords and groups of the computer"
+      de: "Benutzer: Konten, Passwörter und Gruppen des Computers"
+      es: "Usuarios: cuentas, contraseñas y grupos del equipo"
+      fr: "Utilisateurs : comptes, mots de passe et groupes de l'ordinateur"
+      it: "Utenti: account, password e gruppi del computer"
+      pt: "Utilizadores: contas, palavras-passe e grupos do computador"
+      ro: "Utilizatori: conturile, parolele și grupurile calculatorului"
+      ru: "Пользователи: учётные записи, пароли и группы компьютера"
+    source-image:
+      url: "soplos-sway-settings/screenshots/screenshot09.png"
+      width: 1100
+      height: 720
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1797984000
+    description:
+      C: "<p>First release: the control panel of Soplos Sway, with nine pages.</p><ul><li>Mouse and touchpad: tap to click, natural scrolling, ignoring the touchpad while typing, speed, flat acceleration and left-handed mode</li><li>Keyboard: up to four layouts of your own with their variants, the keys that change the layout and the repeat of the keys; they are written in your file and do not change the system</li><li>Power and lock: the minutes without activity before the screen locks and before it turns off</li><li>Date, time and language: the time zone, the network time and the language of the system (the password is asked for), and your own language for your sessions</li><li>Default applications: the program that opens the web, the files, the mail, text, PDF, images, music and video, only for you</li><li>Screens, sound, network, Bluetooth and users: each page opens the program that does that job</li><li>Writes only the lines it changes, keeps a copy of the original the first time and can go back to the settings of Soplos in every page that writes</li><li>Nothing is written outside a session of Sway, and the window never runs as an administrator</li><li>The interface in English, Spanish, German, French, Italian, Portuguese, Romanian and Russian, with the light or dark theme of the system</li></ul>"
+      de: "<p>Erste Version: die Systemsteuerung von Soplos Sway mit neun Seiten.</p><ul><li>Maus und Touchpad: Tippen zum Klicken, natürliches Scrollen, Touchpad beim Tippen ignorieren, Geschwindigkeit, flache Beschleunigung und Linkshänder-Modus</li><li>Tastatur: bis zu vier eigene Belegungen mit ihren Varianten, die Tasten zum Wechseln der Belegung und die Tastenwiederholung; sie werden in deine Datei geschrieben und ändern das System nicht</li><li>Energie und Sperre: die Minuten ohne Aktivität, bis der Bildschirm sperrt und bis er sich ausschaltet</li><li>Datum, Uhrzeit und Sprache: die Zeitzone, die Netzwerkzeit und die Sprache des Systems (das Passwort wird verlangt) sowie deine eigene Sprache für deine Sitzungen</li><li>Standardanwendungen: das Programm, das Web, Dateien, E-Mail, Text, PDF, Bilder, Musik und Video öffnet, nur für dich</li><li>Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer: jede Seite öffnet das Programm, das diese Aufgabe erledigt</li><li>Schreibt nur die Zeilen, die es ändert, behält beim ersten Mal eine Kopie des Originals und kann auf jeder schreibenden Seite zu den Einstellungen von Soplos zurückkehren</li><li>Außerhalb einer Sway-Sitzung wird nichts geschrieben, und das Fenster läuft nie als Administrator</li><li>Die Oberfläche auf Englisch, Spanisch, Deutsch, Französisch, Italienisch, Portugiesisch, Rumänisch und Russisch, mit dem hellen oder dunklen Thema des Systems</li></ul>"
+      es: "<p>Primera versión: el panel de control de Soplos Sway, con nueve páginas.</p><ul><li>Ratón y touchpad: toque para hacer clic, desplazamiento natural, ignorar el touchpad al escribir, velocidad, aceleración plana y modo zurdo</li><li>Teclado: hasta cuatro distribuciones propias con sus variantes, las teclas que cambian de distribución y la repetición de teclas; se escriben en tu fichero y no cambian el sistema</li><li>Energía y bloqueo: los minutos sin actividad antes de que se bloquee la pantalla y antes de que se apague</li><li>Fecha, hora e idioma: la zona horaria, la hora de red y el idioma del sistema (se pide la contraseña), y tu propio idioma para tus sesiones</li><li>Aplicaciones predeterminadas: el programa que abre la web, los ficheros, el correo, el texto, los PDF, las imágenes, la música y el vídeo, solo para ti</li><li>Pantallas, sonido, red, Bluetooth y usuarios: cada página abre el programa que hace esa tarea</li><li>Escribe solo las líneas que cambia, guarda una copia del original la primera vez y puede volver a los ajustes de Soplos en cada página que escribe</li><li>No se escribe nada fuera de una sesión de Sway, y la ventana nunca se ejecuta como administrador</li><li>La interfaz en inglés, español, alemán, francés, italiano, portugués, rumano y ruso, con el tema claro u oscuro del sistema</li></ul>"
+      fr: "<p>Première version : le panneau de configuration de Soplos Sway, avec neuf pages.</p><ul><li>Souris et pavé tactile : toucher pour cliquer, défilement naturel, ignorer le pavé tactile pendant la frappe, vitesse, accélération plate et mode gaucher</li><li>Clavier : jusqu'à quatre dispositions à toi avec leurs variantes, les touches qui changent de disposition et la répétition des touches ; elles sont écrites dans ton fichier et ne changent pas le système</li><li>Énergie et verrouillage : les minutes d'inactivité avant que l'écran se verrouille et avant qu'il s'éteigne</li><li>Date, heure et langue : le fuseau horaire, l'heure du réseau et la langue du système (le mot de passe est demandé), et ta propre langue pour tes sessions</li><li>Applications par défaut : le programme qui ouvre le web, les fichiers, le courrier, le texte, les PDF, les images, la musique et la vidéo, seulement pour toi</li><li>Écrans, son, réseau, Bluetooth et utilisateurs : chaque page ouvre le programme qui fait cette tâche</li><li>N'écrit que les lignes qu'il change, garde une copie de l'original la première fois et peut revenir aux réglages de Soplos dans chaque page qui écrit</li><li>Rien n'est écrit en dehors d'une session Sway, et la fenêtre ne s'exécute jamais en administrateur</li><li>L'interface en anglais, espagnol, allemand, français, italien, portugais, roumain et russe, avec le thème clair ou sombre du système</li></ul>"
+      it: "<p>Prima versione: il pannello di controllo di Soplos Sway, con nove pagine.</p><ul><li>Mouse e touchpad: tocca per fare clic, scorrimento naturale, ignorare il touchpad mentre si scrive, velocità, accelerazione piatta e modalità mancino</li><li>Tastiera: fino a quattro layout tuoi con le loro varianti, i tasti che cambiano layout e la ripetizione dei tasti; vengono scritti nel tuo file e non cambiano il sistema</li><li>Energia e blocco: i minuti di inattività prima che lo schermo si blocchi e prima che si spenga</li><li>Data, ora e lingua: il fuso orario, l'ora di rete e la lingua del sistema (viene chiesta la password), e la tua lingua per le tue sessioni</li><li>Applicazioni predefinite: il programma che apre il web, i file, la posta, il testo, i PDF, le immagini, la musica e il video, solo per te</li><li>Schermi, audio, rete, Bluetooth e utenti: ogni pagina apre il programma che svolge quel compito</li><li>Scrive solo le righe che cambia, conserva una copia dell'originale la prima volta e può tornare alle impostazioni di Soplos in ogni pagina che scrive</li><li>Fuori da una sessione di Sway non viene scritto nulla, e la finestra non gira mai come amministratore</li><li>L'interfaccia in inglese, spagnolo, tedesco, francese, italiano, portoghese, rumeno e russo, con il tema chiaro o scuro del sistema</li></ul>"
+      pt: "<p>Primeira versão: o painel de controlo do Soplos Sway, com nove páginas.</p><ul><li>Rato e touchpad: tocar para clicar, deslocamento natural, ignorar o touchpad ao escrever, velocidade, aceleração plana e modo canhoto</li><li>Teclado: até quatro disposições tuas com as suas variantes, as teclas que mudam de disposição e a repetição de teclas; escrevem-se no teu ficheiro e não mudam o sistema</li><li>Energia e bloqueio: os minutos sem atividade antes de o ecrã bloquear e antes de se desligar</li><li>Data, hora e idioma: o fuso horário, a hora de rede e o idioma do sistema (é pedida a palavra-passe), e o teu próprio idioma para as tuas sessões</li><li>Aplicações predefinidas: o programa que abre a web, os ficheiros, o correio, o texto, os PDF, as imagens, a música e o vídeo, só para ti</li><li>Ecrãs, som, rede, Bluetooth e utilizadores: cada página abre o programa que faz essa tarefa</li><li>Escreve apenas as linhas que altera, guarda uma cópia do original na primeira vez e pode voltar às definições do Soplos em cada página que escreve</li><li>Nada é escrito fora de uma sessão do Sway, e a janela nunca é executada como administrador</li><li>A interface em inglês, espanhol, alemão, francês, italiano, português, romeno e russo, com o tema claro ou escuro do sistema</li></ul>"
+      ro: "<p>Prima versiune: panoul de control al Soplos Sway, cu nouă pagini.</p><ul><li>Mouse și touchpad: atingere pentru clic, derulare naturală, ignorarea touchpad-ului la tastare, viteză, accelerație plată și mod pentru stângaci</li><li>Tastatură: până la patru dispoziții ale tale cu variantele lor, tastele care schimbă dispoziția și repetarea tastelor; se scriu în fișierul tău și nu schimbă sistemul</li><li>Energie și blocare: minutele de inactivitate înainte ca ecranul să se blocheze și înainte să se oprească</li><li>Data, ora și limba: fusul orar, ora din rețea și limba sistemului (se cere parola), și limba ta pentru sesiunile tale</li><li>Aplicații implicite: programul care deschide web-ul, fișierele, poșta, textul, PDF-urile, imaginile, muzica și video-ul, doar pentru tine</li><li>Ecrane, sunet, rețea, Bluetooth și utilizatori: fiecare pagină deschide programul care face acea sarcină</li><li>Scrie doar liniile pe care le schimbă, păstrează o copie a originalului prima dată și poate reveni la setările Soplos în fiecare pagină care scrie</li><li>În afara unei sesiuni Sway nu se scrie nimic, iar fereastra nu rulează niciodată ca administrator</li><li>Interfața în engleză, spaniolă, germană, franceză, italiană, portugheză, română și rusă, cu tema deschisă sau închisă a sistemului</li></ul>"
+      ru: "<p>Первая версия: панель управления Soplos Sway с девятью страницами.</p><ul><li>Мышь и тачпад: касание как щелчок, естественная прокрутка, игнорирование тачпада при печати, скорость, плоское ускорение и режим для левши</li><li>Клавиатура: до четырёх собственных раскладок с вариантами, клавиши переключения раскладки и повтор клавиш; они записываются в твой файл и не меняют систему</li><li>Питание и блокировка: через сколько минут бездействия экран блокируется и выключается</li><li>Дата, время и язык: часовой пояс, сетевое время и язык системы (запрашивается пароль), а также твой собственный язык для твоих сеансов</li><li>Приложения по умолчанию: программа, которая открывает веб, файлы, почту, текст, PDF, изображения, музыку и видео, только для тебя</li><li>Экраны, звук, сеть, Bluetooth и пользователи: каждая страница открывает программу, которая решает эту задачу</li><li>Записывает только изменяемые строки, при первом изменении хранит копию оригинала и на каждой записывающей странице может вернуть настройки Soplos</li><li>Вне сеанса Sway ничего не записывается, а окно никогда не запускается от администратора</li><li>Интерфейс на английском, испанском, немецком, французском, итальянском, португальском, румынском и русском, со светлой или тёмной темой системы</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---
