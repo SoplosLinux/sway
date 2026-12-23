@@ -725,17 +725,17 @@ Description: Soplos Linux Sway desktop session and configuration
  It does not change the login manager. The greeter is in soplos-sway-greeter.
 
 Package: soplos-sway-greeter
-Version: 0.0.1
+Version: 0.0.2
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: soplos-sway-config (>= 0.0.1), greetd, gtkgreet, sway, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-sway-greeter/soplos-sway-greeter_0.0.1_all.deb
-Size: 466088
-SHA256: c55bbb98750925e5fd2e2a26d2f134f95b105ffb1c0765f581eb922fe2992851
-SHA1: ff5203610857630c101fc0c626131f50f9abb39b
-MD5sum: 81dc4178e92e7d8b0547b15d66da8915
+Filename: pool/main/s/soplos-sway-greeter/soplos-sway-greeter_0.0.2_all.deb
+Size: 466280
+SHA256: f0b8c11c94e670c7352d8018b8c7f9ba7cfd903f20b6c62467c0146dba809c3a
+SHA1: bdb33a45015f2924d97177e4ceb86c32c8df4087
+MD5sum: 6a82ef0c873b74256e870dc94013ec01
 Description: Soplos Linux Sway login screen (greetd greeter)
  Login screen for greetd: users with their avatars, password field, clock,
  reboot and power off buttons. If it fails to start, gtkgreet is the fallback.
