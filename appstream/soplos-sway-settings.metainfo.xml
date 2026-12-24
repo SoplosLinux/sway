@@ -204,6 +204,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-24">
+      <description>
+        <p>The window no longer freezes while it applies a change.</p>
+        <p xml:lang="es">La ventana ya no se congela al aplicar un cambio.</p>
+        <p xml:lang="fr">La fenêtre ne se fige plus en appliquant un changement.</p>
+        <p xml:lang="pt">A janela já não congela ao aplicar uma alteração.</p>
+        <p xml:lang="de">Das Fenster friert beim Anwenden einer Änderung nicht mehr ein.</p>
+        <p xml:lang="it">La finestra non si blocca più quando applica una modifica.</p>
+        <p xml:lang="ro">Fereastra nu mai îngheață când aplică o modificare.</p>
+        <p xml:lang="ru">Окно больше не зависает при применении изменения.</p>
+        <ul>
+          <li>Optimized: the window no longer freezes while a change is read, written or applied.</li>
+          <li xml:lang="es">Optimizado: la ventana ya no se congela mientras se lee, se escribe o se aplica un cambio.</li>
+          <li xml:lang="fr">Optimisé : la fenêtre ne se fige plus pendant la lecture, l’écriture ou l’application d’un changement.</li>
+          <li xml:lang="pt">Otimizado: a janela já não congela enquanto uma alteração é lida, escrita ou aplicada.</li>
+          <li xml:lang="de">Optimiert: Das Fenster friert nicht mehr ein, während eine Änderung gelesen, geschrieben oder angewendet wird.</li>
+          <li xml:lang="it">Ottimizzato: la finestra non si blocca più mentre una modifica viene letta, scritta o applicata.</li>
+          <li xml:lang="ro">Optimizat: fereastra nu mai îngheață cât timp o modificare este citită, scrisă sau aplicată.</li>
+          <li xml:lang="ru">Оптимизировано: окно больше не зависает, пока изменение читается, записывается или применяется.</li>
+          <li>Optimized: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li>
+          <li xml:lang="es">Optimizado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li>
+          <li xml:lang="fr">Optimisé : l’application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu’il signale que son thème a changé.</li>
+          <li xml:lang="pt">Otimizado: a aplicação já não pergunta a cada 4 segundos pelo tema claro ou escuro. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li>
+          <li xml:lang="de">Optimiert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li>
+          <li xml:lang="it">Ottimizzato: l’app non chiede più ogni 4 secondi il tema chiaro o scuro. Segue il desktop quando questo segnala che il suo tema è cambiato.</li>
+          <li xml:lang="ro">Optimizat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li>
+          <li xml:lang="ru">Оптимизировано: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-23">
       <description>
         <p>First release: the control panel of Soplos Sway, with nine pages.</p>

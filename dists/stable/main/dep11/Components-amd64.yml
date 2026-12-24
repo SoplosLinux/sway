@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261224T060141
+Time: 20261224T061614
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3286,6 +3286,18 @@ Screenshots:
       width: 1904
       height: 1022
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1798070400
+    description:
+      C: "<p>Light themes reach every program, and the window no longer freezes while it applies a change.</p><ul><li>Fixed: with a light GTK theme the programs that follow the desktop stayed dark. The light or dark preference now changes with the theme.</li><li>Fixed: a shortcut is only changed when it is still where the page read it. If another program changed the file of Sway, the list is read again.</li><li>Optimized: the window no longer freezes while a change is read, written or applied.</li><li>Optimized: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li></ul>"
+      de: "<p>Helle Designs erreichen alle Programme, und das Fenster friert beim Anwenden einer Änderung nicht mehr ein.</p><ul><li>Behoben: Mit einem hellen GTK-Design blieben die Programme, die dem Desktop folgen, dunkel. Die Vorliebe für hell oder dunkel ändert sich jetzt mit dem Design.</li><li>Behoben: Ein Tastenkürzel wird nur geändert, wenn es noch dort steht, wo die Seite es gelesen hat. Hat ein anderes Programm die Sway-Datei geändert, wird die Liste neu gelesen.</li><li>Optimiert: Das Fenster friert nicht mehr ein, während eine Änderung gelesen, geschrieben oder angewendet wird.</li><li>Optimiert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li></ul>"
+      es: "<p>Los temas claros llegan a todos los programas, y la ventana ya no se congela al aplicar un cambio.</p><ul><li>Corregido: con un tema GTK claro, los programas que siguen al escritorio se quedaban oscuros. La preferencia de claro u oscuro cambia ahora con el tema.</li><li>Corregido: un atajo solo se cambia si sigue donde la página lo leyó. Si otro programa ha cambiado el fichero de Sway, la lista se vuelve a leer.</li><li>Optimizado: la ventana ya no se congela mientras se lee, se escribe o se aplica un cambio.</li><li>Optimizado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li></ul>"
+      fr: "<p>Les thèmes clairs s’appliquent à tous les programmes, et la fenêtre ne se fige plus en appliquant un changement.</p><ul><li>Corrigé : avec un thème GTK clair, les programmes qui suivent le bureau restaient sombres. La préférence claire ou sombre change désormais avec le thème.</li><li>Corrigé : un raccourci n’est modifié que s’il se trouve toujours là où la page l’a lu. Si un autre programme a modifié le fichier de Sway, la liste est relue.</li><li>Optimisé : la fenêtre ne se fige plus pendant la lecture, l’écriture ou l’application d’un changement.</li><li>Optimisé : l’application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu’il signale que son thème a changé.</li></ul>"
+      it: "<p>I temi chiari arrivano a tutti i programmi, e la finestra non si blocca più quando applica una modifica.</p><ul><li>Corretto: con un tema GTK chiaro, i programmi che seguono il desktop restavano scuri. La preferenza chiaro o scuro cambia ora con il tema.</li><li>Corretto: una scorciatoia viene modificata solo se si trova ancora dove la pagina l’ha letta. Se un altro programma ha modificato il file di Sway, la lista viene riletta.</li><li>Ottimizzato: la finestra non si blocca più mentre una modifica viene letta, scritta o applicata.</li><li>Ottimizzato: l’app non chiede più ogni 4 secondi il tema chiaro o scuro. Segue il desktop quando questo segnala che il suo tema è cambiato.</li></ul>"
+      pt: "<p>Os temas claros chegam a todos os programas, e a janela já não congela ao aplicar uma alteração.</p><ul><li>Corrigido: com um tema GTK claro, os programas que seguem o ambiente de trabalho ficavam escuros. A preferência de claro ou escuro muda agora com o tema.</li><li>Corrigido: um atalho só é alterado se continuar onde a página o leu. Se outro programa alterou o ficheiro do Sway, a lista é lida de novo.</li><li>Otimizado: a janela já não congela enquanto uma alteração é lida, escrita ou aplicada.</li><li>Otimizado: a aplicação já não pergunta a cada 4 segundos pelo tema claro ou escuro. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li></ul>"
+      ro: "<p>Temele deschise ajung la toate programele, iar fereastra nu mai îngheață când aplică o modificare.</p><ul><li>Corectat: cu o temă GTK deschisă, programele care urmează desktopul rămâneau întunecate. Preferința pentru deschis sau închis se schimbă acum odată cu tema.</li><li>Corectat: o scurtătură este schimbată doar dacă se află tot acolo unde a citit-o pagina. Dacă alt program a modificat fișierul Sway, lista este citită din nou.</li><li>Optimizat: fereastra nu mai îngheață cât timp o modificare este citită, scrisă sau aplicată.</li><li>Optimizat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li></ul>"
+      ru: "<p>Светлые темы доходят до всех программ, а окно больше не зависает при применении изменения.</p><ul><li>Исправлено: со светлой темой GTK программы, следующие за рабочим столом, оставались тёмными. Предпочтение светлого или тёмного оформления теперь меняется вместе с темой.</li><li>Исправлено: сочетание клавиш меняется, только если оно осталось там, где его прочитала страница. Если другая программа изменила файл Sway, список читается заново.</li><li>Оптимизировано: окно больше не зависает, пока изменение читается, записывается или применяется.</li><li>Оптимизировано: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1797897600
@@ -3506,6 +3518,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798070400
+    description:
+      C: "<p>The window no longer freezes while it applies a change.</p><ul><li>Optimized: the window no longer freezes while a change is read, written or applied.</li><li>Optimized: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li></ul>"
+      de: "<p>Das Fenster friert beim Anwenden einer Änderung nicht mehr ein.</p><ul><li>Optimiert: Das Fenster friert nicht mehr ein, während eine Änderung gelesen, geschrieben oder angewendet wird.</li><li>Optimiert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li></ul>"
+      es: "<p>La ventana ya no se congela al aplicar un cambio.</p><ul><li>Optimizado: la ventana ya no se congela mientras se lee, se escribe o se aplica un cambio.</li><li>Optimizado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li></ul>"
+      fr: "<p>La fenêtre ne se fige plus en appliquant un changement.</p><ul><li>Optimisé : la fenêtre ne se fige plus pendant la lecture, l’écriture ou l’application d’un changement.</li><li>Optimisé : l’application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu’il signale que son thème a changé.</li></ul>"
+      it: "<p>La finestra non si blocca più quando applica una modifica.</p><ul><li>Ottimizzato: la finestra non si blocca più mentre una modifica viene letta, scritta o applicata.</li><li>Ottimizzato: l’app non chiede più ogni 4 secondi il tema chiaro o scuro. Segue il desktop quando questo segnala che il suo tema è cambiato.</li></ul>"
+      pt: "<p>A janela já não congela ao aplicar uma alteração.</p><ul><li>Otimizado: a janela já não congela enquanto uma alteração é lida, escrita ou aplicada.</li><li>Otimizado: a aplicação já não pergunta a cada 4 segundos pelo tema claro ou escuro. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li></ul>"
+      ro: "<p>Fereastra nu mai îngheață când aplică o modificare.</p><ul><li>Optimizat: fereastra nu mai îngheață cât timp o modificare este citită, scrisă sau aplicată.</li><li>Optimizat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li></ul>"
+      ru: "<p>Окно больше не зависает при применении изменения.</p><ul><li>Оптимизировано: окно больше не зависает, пока изменение читается, записывается или применяется.</li><li>Оптимизировано: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1797984000
