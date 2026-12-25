@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261224T080348
+Time: 20261225T162503
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3310,6 +3310,18 @@ Screenshots:
       width: 1904
       height: 1022
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1798156800
+    description:
+      C: "<p>The keyboard shortcuts can be changed again, with the keyboard of any country.</p><ul><li>Fixed: the dialog that changes a shortcut did not show the pressed key, and Apply stayed off.</li><li>Fixed: the key is saved as it is in your keyboard layout, so the ñ, the accents or the keys of a French or Russian keyboard work, and it is shown as printed on the keyboard.</li><li>Fixed: Ctrl+1 to Ctrl+9 change the page with a French keyboard too.</li></ul>"
+      de: "<p>Die Tastenkürzel lassen sich wieder ändern, mit der Tastatur jedes Landes.</p><ul><li>Behoben: Der Dialog zum Ändern eines Tastenkürzels zeigte die gedrückte Taste nicht an, und Anwenden blieb deaktiviert.</li><li>Behoben: Die Taste wird so gespeichert, wie sie auf Ihrer Tastatur belegt ist: ñ, Akzente oder die Tasten einer französischen oder russischen Tastatur funktionieren, und sie wird wie aufgedruckt angezeigt.</li><li>Behoben: Strg+1 bis Strg+9 wechseln die Seite auch mit einer französischen Tastatur.</li></ul>"
+      es: "<p>Los atajos de teclado se pueden cambiar de nuevo, con el teclado de cualquier país.</p><ul><li>Corregido: el cuadro para cambiar un atajo no mostraba la tecla pulsada, y Aplicar seguía apagado.</li><li>Corregido: la tecla se guarda como es en tu teclado, así que funcionan la ñ, los acentos o las teclas de un teclado francés o ruso, y se muestra como está impresa.</li><li>Corregido: Ctrl+1 a Ctrl+9 cambian de página también con un teclado francés.</li></ul>"
+      fr: "<p>Les raccourcis clavier peuvent de nouveau être modifiés, avec le clavier de n’importe quel pays.</p><ul><li>Corrigé : la fenêtre qui modifie un raccourci n’affichait pas la touche pressée, et Appliquer restait désactivé.</li><li>Corrigé : la touche est enregistrée selon la disposition de votre clavier : le ñ, les accents ou les touches d’un clavier français ou russe fonctionnent, et elle est affichée telle qu’imprimée.</li><li>Corrigé : Ctrl+1 à Ctrl+9 changent de page aussi avec un clavier français.</li></ul>"
+      it: "<p>Le scorciatoie da tastiera si possono di nuovo modificare, con la tastiera di qualsiasi paese.</p><ul><li>Corretto: la finestra per modificare una scorciatoia non mostrava il tasto premuto, e Applica restava disattivato.</li><li>Corretto: il tasto viene salvato com’è nella tua tastiera, quindi funzionano la ñ, gli accenti o i tasti di una tastiera francese o russa, e viene mostrato com’è stampato.</li><li>Corretto: Ctrl+1 fino a Ctrl+9 cambiano pagina anche con una tastiera francese.</li></ul>"
+      pt: "<p>Os atalhos de teclado podem voltar a ser alterados, com o teclado de qualquer país.</p><ul><li>Corrigido: a janela para alterar um atalho não mostrava a tecla premida, e Aplicar ficava desativado.</li><li>Corrigido: a tecla é guardada como é no seu teclado, por isso funcionam o ñ, os acentos ou as teclas de um teclado francês ou russo, e é mostrada como está impressa.</li><li>Corrigido: Ctrl+1 a Ctrl+9 mudam de página também com um teclado francês.</li></ul>"
+      ro: "<p>Scurtăturile de tastatură pot fi din nou schimbate, cu tastatura oricărei țări.</p><ul><li>Corectat: fereastra pentru schimbarea unei scurtături nu arăta tasta apăsată, iar Aplică rămânea dezactivat.</li><li>Corectat: tasta este salvată așa cum este pe tastatura ta, deci funcționează ñ, accentele sau tastele unei tastaturi franceze ori rusești, și este arătată așa cum este imprimată.</li><li>Corectat: Ctrl+1 până la Ctrl+9 schimbă pagina și cu o tastatură franceză.</li></ul>"
+      ru: "<p>Сочетания клавиш снова можно менять, с клавиатурой любой страны.</p><ul><li>Исправлено: окно изменения сочетания не показывало нажатую клавишу, а кнопка «Применить» оставалась выключенной.</li><li>Исправлено: клавиша сохраняется так, как она названа в вашей раскладке: работают ñ, знаки ударения и клавиши французской или русской клавиатуры, и показывается она так, как напечатана.</li><li>Исправлено: Ctrl+1 – Ctrl+9 переключают страницы и с французской клавиатурой.</li></ul>"
   - version: "3.0.0-3"
     type: stable
     unix-timestamp: 1798070400
