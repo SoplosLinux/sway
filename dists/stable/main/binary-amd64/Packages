@@ -222,6 +222,28 @@ Description: Native podcast editor with multitrack audio and chapters
  implements, so no separate JACK server is required on a PipeWire
  system.
 
+Package: libwlroots-0.20
+Source: wlroots
+Version: 0.20.2-1.0.2
+Architecture: amd64
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1472
+Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Multi-Arch: same
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Priority: optional
+Section: libs
+Filename: pool/main/w/wlroots/libwlroots-0.20_0.20.2-1.0.2_amd64.deb
+Size: 459340
+SHA256: 6880cc476a4a82fd730745be7a4da28c2a0137ae03df361c024e6541ef3e8931
+SHA1: f56104eb85cbbf9a3f7ad629a57a4e66a987f264
+MD5sum: 324266a9a8a0a46b719747ea2eeba6ba
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
 Package: limine
 Version: 12.11.1-0soplos1
 Architecture: amd64
@@ -704,18 +726,18 @@ Description: Soplos Linux Sway desktop (metapackage)
  next boot.
 
 Package: soplos-sway-config
-Version: 0.0.2-3
+Version: 0.0.2-7
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
-Depends: sway, swaybg, swayidle, gtklock, gtklock-userinfo-module, gtklock-powerbar-module, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, x11-xserver-utils, waybar, fuzzel, mako-notifier, wlogout, slurp, wl-clipboard, grim, swappy, xdg-user-dirs, libnotify-bin, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli, soplos-icons, tela-soplos-icons, soplos-themes, soplos-sway-settings (>= 3.0.0), soplos-users (>= 1.0.0)
+Depends: sway, swaybg, swayidle, gtklock, gtklock-userinfo-module, gtklock-powerbar-module, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, x11-xserver-utils, waybar, fuzzel, wmenu, mako-notifier, wlogout, slurp, wl-clipboard, grim, swappy, xdg-user-dirs, libnotify-bin, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli, soplos-icons, tela-soplos-icons, soplos-themes, soplos-sway-settings (>= 3.0.0), soplos-users (>= 1.0.0)
 Recommends: pavucontrol, blueman
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.2-3_all.deb
-Size: 485276
-SHA256: a15cce2078c5863cd9d237e65b25a31f5ded9616bfb8449365e216efd1e15eb3
-SHA1: dde66886b6af43fc3c74dc0eb0d1cf4d5426c8a2
-MD5sum: 3cfc6d8b0f466f924348d77eecf69594
+Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.2-7_all.deb
+Size: 486428
+SHA256: 585168d7a77b5cf8e3e179226697f15b6a80329976dfc1c5089a57a77466e3ce
+SHA1: 4b2a3c0b194a7149f5c052f4570aa03f266bc759
+MD5sum: 6caa573655836b7a9e77744c76702600
 Description: Soplos Linux Sway desktop session and configuration
  Sway session for Soplos Linux: configuration for Sway, Waybar, Mako,
  Fuzzel and SwayOSD, the lock screen (gtklock, with the look of the greeter), the power menu, the volume
@@ -1102,6 +1124,27 @@ SHA1: 64f54610ff50d1123fa3c5c27fa8bf8e795137e3
 MD5sum: 0742fac6f7278119ba71649c0c01c588
 Description: Telegram Desktop
  Official Telegram Desktop client for Linux.
+
+Package: xdg-desktop-portal-wlr
+Version: 0.8.5-1.0.1
+Architecture: amd64
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 163
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.113), libgbm1 (>= 21.3.0~rc1), libinih1 (>= 40), libpipewire-0.3-0t64 (>= 0.3.34), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), xdg-desktop-portal, pipewire
+Recommends: slurp | wofi | bemenu
+Provides: xdg-desktop-portal-backend
+Multi-Arch: foreign
+Homepage: https://github.com/emersion/xdg-desktop-portal-wlr
+Priority: optional
+Section: x11
+Filename: pool/main/x/xdg-desktop-portal-wlr/xdg-desktop-portal-wlr_0.8.5-1.0.1_amd64.deb
+Size: 55452
+SHA256: e32efa831fc08141ab2fc00a020290a4f25d9a4238afa48578be49f00e0da1f3
+SHA1: 1eb8e96d0488da0d631c87cdc90078da12bcb633
+MD5sum: 3e385ffe61d8ba658fa9fe4e8f062900
+Description: xdg-desktop-portal backend for wlroots
+ Support for the screenshot, screencast, and possibly remote-desktop
+ xdg-desktop-portal interfaces for wlroots based compositors.
 
 Package: zram-soplos
 Version: 0.0.1-2
