@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Sway Repo"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/sway/main/media"
-Time: 20261226T110605
+Time: 20261226T233204
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
