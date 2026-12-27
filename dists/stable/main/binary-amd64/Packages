@@ -750,18 +750,18 @@ Description: Soplos Linux Sway desktop (metapackage)
  next boot.
 
 Package: soplos-sway-config
-Version: 0.0.2-7
+Version: 0.0.2-8
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: sway, swaybg, swayidle, gtklock, gtklock-userinfo-module, gtklock-powerbar-module, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, libseat1, xwayland, x11-xserver-utils, waybar, fuzzel, wmenu, mako-notifier, wlogout, slurp, wl-clipboard, grim, swappy, xdg-user-dirs, libnotify-bin, nwg-displays, swayosd, brightnessctl, wireplumber, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, network-manager-applet, dex, mate-polkit, soplos-terminal, soplos-wallpaper (>= 0.0.1), dconf-cli, soplos-icons, tela-soplos-icons, soplos-themes, soplos-sway-settings (>= 3.0.0), soplos-users (>= 1.0.0)
 Recommends: pavucontrol, blueman
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.2-7_all.deb
-Size: 486428
-SHA256: 585168d7a77b5cf8e3e179226697f15b6a80329976dfc1c5089a57a77466e3ce
-SHA1: 4b2a3c0b194a7149f5c052f4570aa03f266bc759
-MD5sum: 6caa573655836b7a9e77744c76702600
+Filename: pool/main/s/soplos-sway-config/soplos-sway-config_0.0.2-8_all.deb
+Size: 486904
+SHA256: a3dec0de76eada84b50ab03299f17d468362d696fc35926d7fd208237c3e6ace
+SHA1: cae80eba6df9c51a2e14befb5cb43743c1dac73e
+MD5sum: b2659e23bbbc115bdfde691157032db4
 Description: Soplos Linux Sway desktop session and configuration
  Sway session for Soplos Linux: configuration for Sway, Waybar, Mako,
  Fuzzel and SwayOSD, the lock screen (gtklock, with the look of the greeter), the power menu, the volume
