@@ -960,23 +960,24 @@ Description: VMware kernel modules builder for Soplos Linux
  vmware.service systemd unit.
 
 Package: soplos-wallpaper
-Version: 0.0.1-1
+Version: 0.0.1-2
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gtklayershell-0.1
 Recommends: sway
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-wallpaper/soplos-wallpaper_0.0.1-1_all.deb
-Size: 5500
-SHA256: a824dc699a1e981703e3e2676a0a502cdb1313cea21bdfbfbbd4dc4de54f2bd0
-SHA1: e0c8ba1e54e7d222c95cdd63e614fa2d7bc8bbc4
-MD5sum: 92f9b3d17e2df1146f7de3eb3bd613f3
+Filename: pool/main/s/soplos-wallpaper/soplos-wallpaper_0.0.1-2_all.deb
+Size: 6316
+SHA256: e6c9199e2bc8a58fc95dd0293dd4f93f50d9c9402cd9b2720bc9bc8d6206853d
+SHA1: 635de3f3e42d443c87e0f9b60bc94805306e98c0
+MD5sum: 1a2be21f171748ae115e9dd98028f5d3
 Description: Wallpaper selector with a honeycomb of hexagons
  Floating honeycomb of wallpapers over the desktop: every hexagon is a
  wallpaper, one click (or Enter) sets it. It reads /usr/share/backgrounds,
  ~/Pictures and ~/.local/share/backgrounds, and works with mouse and keyboard.
- It currently sets the wallpaper through swaymsg.
+ It currently sets the wallpaper through swaymsg. With several monitors it
+ opens on the one with the focus and changes only that one.
 
 Package: soplos-wallpapers01
 Version: 1.0.0
