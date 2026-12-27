@@ -67,14 +67,14 @@
       <li xml:lang="it">Applicazioni predefinite: il programma che apre il web, i file, la posta, il testo, i PDF, le immagini, la musica e il video</li>
       <li xml:lang="ro">Aplicații implicite: programul care deschide web-ul, fișierele, poșta, textul, PDF-urile, imaginile, muzica și video-ul</li>
       <li xml:lang="ru">Приложения по умолчанию: программа, которая открывает веб, файлы, почту, текст, PDF, изображения, музыку и видео</li>
-      <li>Screens, sound, network, Bluetooth and users: opens the program that does each job</li>
-      <li xml:lang="es">Pantallas, sonido, red, Bluetooth y usuarios: abre el programa que hace cada tarea</li>
-      <li xml:lang="fr">Écrans, son, réseau, Bluetooth et utilisateurs : ouvre le programme qui fait chaque tâche</li>
-      <li xml:lang="pt">Ecrãs, som, rede, Bluetooth e utilizadores: abre o programa que faz cada tarefa</li>
-      <li xml:lang="de">Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer: öffnet das Programm, das die jeweilige Aufgabe erledigt</li>
-      <li xml:lang="it">Schermi, audio, rete, Bluetooth e utenti: apre il programma che svolge ogni compito</li>
-      <li xml:lang="ro">Ecrane, sunet, rețea, Bluetooth și utilizatori: deschide programul care face fiecare sarcină</li>
-      <li xml:lang="ru">Экраны, звук, сеть, Bluetooth и пользователи: открывает программу, которая решает каждую задачу</li>
+      <li>Screens, sound, network, Bluetooth and users: monitors, volumes, connections, devices and accounts, changed inside the panel</li>
+      <li xml:lang="es">Pantallas, sonido, red, Bluetooth y usuarios: monitores, volúmenes, conexiones, dispositivos y cuentas, que se cambian dentro del panel</li>
+      <li xml:lang="fr">Écrans, son, réseau, Bluetooth et utilisateurs : moniteurs, volumes, connexions, appareils et comptes, modifiés dans le panneau</li>
+      <li xml:lang="pt">Ecrãs, som, rede, Bluetooth e utilizadores: monitores, volumes, ligações, dispositivos e contas, alterados dentro do painel</li>
+      <li xml:lang="de">Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer: Monitore, Lautstärken, Verbindungen, Geräte und Konten, direkt in der Systemsteuerung geändert</li>
+      <li xml:lang="it">Schermi, audio, rete, Bluetooth e utenti: monitor, volumi, connessioni, dispositivi e account, modificati dentro il pannello</li>
+      <li xml:lang="ro">Ecrane, sunet, rețea, Bluetooth și utilizatori: monitoare, volume, conexiuni, dispozitive și conturi, modificate direct în panou</li>
+      <li xml:lang="ru">Экраны, звук, сеть, Bluetooth и пользователи: мониторы, громкость, подключения, устройства и учётные записи меняются прямо в панели</li>
       <li>Writes only the lines it changes, keeps a copy of the original, and can go back to the settings of Soplos</li>
       <li xml:lang="es">Escribe solo las líneas que cambia, guarda una copia del original y puede volver a los ajustes de Soplos</li>
       <li xml:lang="fr">N'écrit que les lignes qu'il change, garde une copie de l'original et peut revenir aux réglages de Soplos</li>
@@ -158,52 +158,93 @@
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot05.png</image>
     </screenshot>
     <screenshot>
-      <caption>Screens: opens the program for the monitors</caption>
-      <caption xml:lang="es">Pantallas: abre el programa de los monitores</caption>
-      <caption xml:lang="fr">Écrans : ouvre le programme des moniteurs</caption>
-      <caption xml:lang="pt">Ecrãs: abre o programa dos monitores</caption>
-      <caption xml:lang="de">Bildschirme: öffnet das Programm für die Monitore</caption>
-      <caption xml:lang="it">Schermi: apre il programma dei monitor</caption>
-      <caption xml:lang="ro">Ecrane: deschide programul monitoarelor</caption>
-      <caption xml:lang="ru">Экраны: открывает программу для мониторов</caption>
+      <caption>Screens: placement, resolution, scale and rotation of the monitors</caption>
+      <caption xml:lang="es">Pantallas: posición, resolución, escala y giro de los monitores</caption>
+      <caption xml:lang="fr">Écrans : position, résolution, échelle et rotation des moniteurs</caption>
+      <caption xml:lang="pt">Ecrãs: posição, resolução, escala e rotação dos monitores</caption>
+      <caption xml:lang="de">Bildschirme: Anordnung, Auflösung, Skalierung und Drehung der Monitore</caption>
+      <caption xml:lang="it">Schermi: posizione, risoluzione, scala e rotazione dei monitor</caption>
+      <caption xml:lang="ro">Ecrane: poziția, rezoluția, scara și rotirea monitoarelor</caption>
+      <caption xml:lang="ru">Экраны: расположение, разрешение, масштаб и поворот мониторов</caption>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot06.png</image>
     </screenshot>
     <screenshot>
-      <caption>Sound: opens the volume control</caption>
-      <caption xml:lang="es">Sonido: abre el control de volumen</caption>
-      <caption xml:lang="fr">Son : ouvre le contrôle du volume</caption>
-      <caption xml:lang="pt">Som: abre o controlo de volume</caption>
-      <caption xml:lang="de">Ton: öffnet die Lautstärkeregelung</caption>
-      <caption xml:lang="it">Audio: apre il controllo del volume</caption>
-      <caption xml:lang="ro">Sunet: deschide controlul volumului</caption>
-      <caption xml:lang="ru">Звук: открывает управление громкостью</caption>
+      <caption>Screens: the scale and rotation of each monitor</caption>
+      <caption xml:lang="es">Pantallas: la escala y el giro de cada monitor</caption>
+      <caption xml:lang="fr">Écrans : l'échelle et la rotation de chaque moniteur</caption>
+      <caption xml:lang="pt">Ecrãs: a escala e a rotação de cada monitor</caption>
+      <caption xml:lang="de">Bildschirme: Skalierung und Drehung jedes Monitors</caption>
+      <caption xml:lang="it">Schermi: la scala e la rotazione di ogni monitor</caption>
+      <caption xml:lang="ro">Ecrane: scara și rotirea fiecărui monitor</caption>
+      <caption xml:lang="ru">Экраны: масштаб и поворот каждого монитора</caption>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot07.png</image>
     </screenshot>
     <screenshot>
-      <caption>Network and Bluetooth: opens the connection and device managers</caption>
-      <caption xml:lang="es">Red y Bluetooth: abre los gestores de conexiones y dispositivos</caption>
-      <caption xml:lang="fr">Réseau et Bluetooth : ouvre les gestionnaires de connexions et d'appareils</caption>
-      <caption xml:lang="pt">Rede e Bluetooth: abre os gestores de ligações e dispositivos</caption>
-      <caption xml:lang="de">Netzwerk und Bluetooth: öffnet die Verwaltung von Verbindungen und Geräten</caption>
-      <caption xml:lang="it">Rete e Bluetooth: apre i gestori di connessioni e dispositivi</caption>
-      <caption xml:lang="ro">Rețea și Bluetooth: deschide managerii de conexiuni și dispozitive</caption>
-      <caption xml:lang="ru">Сеть и Bluetooth: открывает управление подключениями и устройствами</caption>
+      <caption>Sound: output, input and the volume of each application</caption>
+      <caption xml:lang="es">Sonido: salida, entrada y volumen de cada aplicación</caption>
+      <caption xml:lang="fr">Son : sortie, entrée et volume de chaque application</caption>
+      <caption xml:lang="pt">Som: saída, entrada e volume de cada aplicação</caption>
+      <caption xml:lang="de">Ton: Ausgabe, Eingabe und Lautstärke jeder Anwendung</caption>
+      <caption xml:lang="it">Audio: uscita, ingresso e volume di ogni applicazione</caption>
+      <caption xml:lang="ro">Sunet: ieșirea, intrarea și volumul fiecărei aplicații</caption>
+      <caption xml:lang="ru">Звук: выход, вход и громкость каждого приложения</caption>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot08.png</image>
     </screenshot>
     <screenshot>
-      <caption>Users: accounts, passwords and groups of the computer</caption>
-      <caption xml:lang="es">Usuarios: cuentas, contraseñas y grupos del equipo</caption>
-      <caption xml:lang="fr">Utilisateurs : comptes, mots de passe et groupes de l'ordinateur</caption>
-      <caption xml:lang="pt">Utilizadores: contas, palavras-passe e grupos do computador</caption>
-      <caption xml:lang="de">Benutzer: Konten, Passwörter und Gruppen des Computers</caption>
-      <caption xml:lang="it">Utenti: account, password e gruppi del computer</caption>
-      <caption xml:lang="ro">Utilizatori: conturile, parolele și grupurile calculatorului</caption>
-      <caption xml:lang="ru">Пользователи: учётные записи, пароли и группы компьютера</caption>
+      <caption>Network and Bluetooth: Wi-Fi networks and devices</caption>
+      <caption xml:lang="es">Red y Bluetooth: redes Wi-Fi y dispositivos</caption>
+      <caption xml:lang="fr">Réseau et Bluetooth : réseaux Wi-Fi et appareils</caption>
+      <caption xml:lang="pt">Rede e Bluetooth: redes Wi-Fi e dispositivos</caption>
+      <caption xml:lang="de">Netzwerk und Bluetooth: WLAN-Netzwerke und Geräte</caption>
+      <caption xml:lang="it">Rete e Bluetooth: reti Wi-Fi e dispositivi</caption>
+      <caption xml:lang="ro">Rețea și Bluetooth: rețele Wi-Fi și dispozitive</caption>
+      <caption xml:lang="ru">Сеть и Bluetooth: сети Wi-Fi и устройства</caption>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot09.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Users: the accounts, passwords and administrators of the computer</caption>
+      <caption xml:lang="es">Usuarios: las cuentas, contraseñas y administradores del equipo</caption>
+      <caption xml:lang="fr">Utilisateurs : les comptes, mots de passe et administrateurs de l'ordinateur</caption>
+      <caption xml:lang="pt">Utilizadores: as contas, palavras-passe e administradores do computador</caption>
+      <caption xml:lang="de">Benutzer: Konten, Passwörter und Administratoren des Computers</caption>
+      <caption xml:lang="it">Utenti: account, password e amministratori del computer</caption>
+      <caption xml:lang="ro">Utilizatori: conturile, parolele și administratorii calculatorului</caption>
+      <caption xml:lang="ru">Пользователи: учётные записи, пароли и администраторы компьютера</caption>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-sway-settings/main/src-tauri/resources/screenshots/screenshot10.png</image>
     </screenshot>
   </screenshots>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-27">
+      <description>
+        <p>Screens, sound, network, Bluetooth and users are now changed inside the panel.</p>
+        <p xml:lang="es">Las pantallas, el sonido, la red, el Bluetooth y los usuarios se cambian ahora dentro del panel.</p>
+        <p xml:lang="fr">Les écrans, le son, le réseau, le Bluetooth et les utilisateurs se règlent désormais dans le panneau.</p>
+        <p xml:lang="pt">Os ecrãs, o som, a rede, o Bluetooth e os utilizadores são agora alterados dentro do painel.</p>
+        <p xml:lang="de">Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer werden jetzt in der Systemsteuerung geändert.</p>
+        <p xml:lang="it">Schermi, audio, rete, Bluetooth e utenti si cambiano ora dentro il pannello.</p>
+        <p xml:lang="ro">Ecranele, sunetul, rețeaua, Bluetooth și utilizatorii se schimbă acum în panou.</p>
+        <p xml:lang="ru">Экраны, звук, сеть, Bluetooth и пользователи теперь настраиваются прямо в панели.</p>
+        <ul>
+          <li>Changed: screens, sound, network, Bluetooth and users are changed inside the panel instead of opening another program.</li>
+          <li xml:lang="es">Cambiado: las pantallas, el sonido, la red, el Bluetooth y los usuarios se cambian dentro del panel en vez de abrir otro programa.</li>
+          <li xml:lang="fr">Modifié : les écrans, le son, le réseau, le Bluetooth et les utilisateurs se règlent dans le panneau au lieu d’ouvrir un autre programme.</li>
+          <li xml:lang="pt">Alterado: os ecrãs, o som, a rede, o Bluetooth e os utilizadores são alterados dentro do painel em vez de abrir outro programa.</li>
+          <li xml:lang="de">Geändert: Bildschirme, Ton, Netzwerk, Bluetooth und Benutzer werden in der Systemsteuerung geändert, statt ein anderes Programm zu öffnen.</li>
+          <li xml:lang="it">Modificato: schermi, audio, rete, Bluetooth e utenti si cambiano dentro il pannello invece di aprire un altro programma.</li>
+          <li xml:lang="ro">Modificat: ecranele, sunetul, rețeaua, Bluetooth și utilizatorii se schimbă în panou, în loc să deschidă alt program.</li>
+          <li xml:lang="ru">Изменено: экраны, звук, сеть, Bluetooth и пользователи настраиваются прямо в панели, без открытия другой программы.</li>
+          <li>Changed: ten new screenshots.</li>
+          <li xml:lang="es">Cambiado: diez capturas de pantalla nuevas.</li>
+          <li xml:lang="fr">Modifié : dix nouvelles captures d’écran.</li>
+          <li xml:lang="pt">Alterado: dez capturas de ecrã novas.</li>
+          <li xml:lang="de">Geändert: zehn neue Bildschirmfotos.</li>
+          <li xml:lang="it">Modificato: dieci nuove schermate.</li>
+          <li xml:lang="ro">Modificat: zece capturi de ecran noi.</li>
+          <li xml:lang="ru">Изменено: десять новых снимков экрана.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-24">
       <description>
         <p>The window no longer freezes while it applies a change.</p>

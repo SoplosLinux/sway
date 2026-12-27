@@ -220,6 +220,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-8" date="2026-12-27">
+      <description>
+        <p>New screenshots.</p>
+        <p xml:lang="es">Capturas de pantalla nuevas.</p>
+        <p xml:lang="fr">Nouvelles captures d’écran.</p>
+        <p xml:lang="pt">Capturas de ecrã novas.</p>
+        <p xml:lang="de">Neue Bildschirmfotos.</p>
+        <p xml:lang="it">Nuove schermate.</p>
+        <p xml:lang="ro">Capturi de ecran noi.</p>
+        <p xml:lang="ru">Новые снимки экрана.</p>
+        <ul>
+          <li>Changed: the screenshots of the application are new.</li>
+          <li xml:lang="es">Cambiado: las capturas de pantalla de la aplicación son nuevas.</li>
+          <li xml:lang="fr">Modifié : les captures d’écran de l’application sont nouvelles.</li>
+          <li xml:lang="pt">Alterado: as capturas de ecrã da aplicação são novas.</li>
+          <li xml:lang="de">Geändert: Die Bildschirmfotos der Anwendung sind neu.</li>
+          <li xml:lang="it">Modificato: le schermate dell’applicazione sono nuove.</li>
+          <li xml:lang="ro">Modificat: capturile de ecran ale aplicației sunt noi.</li>
+          <li xml:lang="ru">Изменено: снимки экрана приложения обновлены.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-7" date="2026-12-27">
       <description>
         <p>Panels that hide, colors for each part, your own keyboard shortcuts and a wallpaper for each monitor.</p>

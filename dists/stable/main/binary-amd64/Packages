@@ -791,40 +791,40 @@ Description: Soplos Linux Sway login screen (greetd greeter)
  files are kept as *.soplos-orig and restored when this package is removed.
 
 Package: soplos-sway-ricing
-Version: 3.0.0-7
+Version: 3.0.0-8
 Architecture: amd64
-Installed-Size: 11049
+Installed-Size: 9324
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sway, waybar, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, libnotify-bin, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: fuzzel, mako-notifier | mako, dconf-cli
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-sway-ricing/soplos-sway-ricing_3.0.0-7_amd64.deb
-Size: 7059852
-SHA256: 839119cb6106ab9d49d99a6abafa68cdfe55f9ae5af3747f1d3e6cf843a553a3
-SHA1: 3812bbc7849663427df9ac6102a95559d07e7668
-MD5sum: 4305e9bad35426256034d9324847d039
+Filename: pool/main/s/soplos-sway-ricing/soplos-sway-ricing_3.0.0-8_amd64.deb
+Size: 5331796
+SHA256: 9b5e9c22d7c1927e6ae195bf77c8e94d53ba53b94738432615d363e76cbb50b7
+SHA1: 4d0359fad3d0dc6bde6c6640f6ebf0fc18cfee30
+MD5sum: 41084e2496b0257a1c97287133408160
 Description: Customize the look of Soplos Sway
  Soplos Sway Ricing changes the look of Soplos Sway without editing files: the bar, the windows, the launcher, the lock screen and the keyboard shortcuts. It writes next to the files of the user and can go back to the look of Soplos at any time.
 
 Package: soplos-sway-settings
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 7430
+Installed-Size: 7889
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
-Depends: sway, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: nwg-displays, pavucontrol, network-manager-gnome, blueman, swayidle, xdg-utils
+Depends: sway, wireplumber, pipewire-bin, network-manager, bluez, accountsservice, openssl, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: network-manager-gnome, blueman, swayidle, xdg-utils
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-sway-settings/soplos-sway-settings_3.0.0-1_amd64.deb
-Size: 3875714
-SHA256: 90b2f8266110849fb1ae2e6c0de3c81512d6aab4ffb0c348e459f1765fc1f6a5
-SHA1: 6da8fb515baef8b0b9ae42cb939d033787f6e66e
-MD5sum: 5875991c0ec59bd240ca6e8a4a437e4d
+Filename: pool/main/s/soplos-sway-settings/soplos-sway-settings_3.0.0-2_amd64.deb
+Size: 4215738
+SHA256: ef1f7fbc2c82e5211cb465b360cea3826b331616d4ad8f46283e4b0afad1a66b
+SHA1: 5c69bec7640645fd4ae9cf1306a84c3010a8a4aa
+MD5sum: d76be0d8995ac882b18241b7914c2ad0
 Description: Settings of Soplos Sway
- Soplos Sway Settings is the control panel of Soplos Sway: mouse and touchpad, keyboard, power and lock, date, time and language, default applications, and shortcuts to the tools for the screens, the sound, the network and the Bluetooth. It writes next to the files of the user and can go back to the settings of Soplos at any time.
+ Soplos Sway Settings is the control panel of Soplos Sway: mouse and touchpad, keyboard, power and lock, date, time and language, default applications, screens, sound, network and Bluetooth, and users. It writes next to the files of the user and can go back to the settings of Soplos.
 
 Package: soplos-sys-cleaner
 Version: 3.0.0-2
