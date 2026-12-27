@@ -220,6 +220,92 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-27">
+      <description>
+        <p>Panels that hide, colors for each part, your own keyboard shortcuts and a wallpaper for each monitor.</p>
+        <p xml:lang="es">Paneles que se ocultan, colores para cada apartado, tus propios atajos de teclado y un fondo para cada monitor.</p>
+        <p xml:lang="fr">Des panneaux qui se masquent, des couleurs pour chaque partie, tes propres raccourcis clavier et un fond d’écran pour chaque écran.</p>
+        <p xml:lang="pt">Painéis que se ocultam, cores para cada parte, os teus próprios atalhos de teclado e um fundo para cada monitor.</p>
+        <p xml:lang="de">Panels, die sich ausblenden, Farben für jeden Bereich, eigene Tastenkombinationen und ein Hintergrundbild für jeden Bildschirm.</p>
+        <p xml:lang="it">Pannelli che si nascondono, colori per ogni parte, le tue scorciatoie da tastiera e uno sfondo per ogni monitor.</p>
+        <p xml:lang="ro">Panouri care se ascund, culori pentru fiecare parte, propriile tale scurtături de tastatură și un fundal pentru fiecare monitor.</p>
+        <p xml:lang="ru">Скрывающиеся панели, цвета для каждой части, свои сочетания клавиш и свои обои для каждого монитора.</p>
+        <ul>
+          <li>Added: a panel or a dock can hide when there are windows, and comes back when the pointer touches its edge of the screen.</li>
+          <li xml:lang="es">Añadido: un panel o un dock puede ocultarse cuando hay ventanas, y vuelve cuando el puntero toca su borde de la pantalla.</li>
+          <li xml:lang="fr">Ajouté : un panneau ou un dock peut se masquer quand il y a des fenêtres, et revient quand le pointeur touche son bord de l’écran.</li>
+          <li xml:lang="pt">Adicionado: um painel ou uma dock pode ocultar-se quando há janelas, e volta quando o ponteiro toca na sua borda do ecrã.</li>
+          <li xml:lang="de">Hinzugefügt: Ein Panel oder ein Dock kann sich ausblenden, wenn Fenster da sind, und kommt zurück, wenn der Zeiger seinen Bildschirmrand berührt.</li>
+          <li xml:lang="it">Aggiunto: un pannello o una dock può nascondersi quando ci sono finestre, e torna quando il puntatore tocca il suo bordo dello schermo.</li>
+          <li xml:lang="ro">Adăugat: un panou sau un dock se poate ascunde când sunt ferestre și revine când cursorul atinge marginea lui de ecran.</li>
+          <li xml:lang="ru">Добавлено: панель или док могут скрываться, когда есть окна, и возвращаются, когда указатель касается их края экрана.</li>
+          <li>Added: each panel has its own background, blocks, text, transparency and corners, or follows the light or dark theme.</li>
+          <li xml:lang="es">Añadido: cada panel tiene su propio fondo, bloques, texto, transparencia y esquinas, o sigue el tema claro u oscuro.</li>
+          <li xml:lang="fr">Ajouté : chaque panneau a son propre fond, ses blocs, son texte, sa transparence et ses coins, ou suit le thème clair ou sombre.</li>
+          <li xml:lang="pt">Adicionado: cada painel tem o seu próprio fundo, blocos, texto, transparência e cantos, ou segue o tema claro ou escuro.</li>
+          <li xml:lang="de">Hinzugefügt: Jedes Panel hat eigenen Hintergrund, Blöcke, Text, Transparenz und Ecken oder folgt dem hellen oder dunklen Thema.</li>
+          <li xml:lang="it">Aggiunto: ogni pannello ha il proprio sfondo, blocchi, testo, trasparenza e angoli, oppure segue il tema chiaro o scuro.</li>
+          <li xml:lang="ro">Adăugat: fiecare panou are propriul fundal, blocuri, text, transparență și colțuri, sau urmează tema luminoasă ori întunecată.</li>
+          <li xml:lang="ru">Добавлено: у каждой панели свой фон, блоки, текст, прозрачность и углы, или же она следует светлой или темной теме.</li>
+          <li>Added: keyboard shortcuts can be created for an application or a command, removed and recovered.</li>
+          <li xml:lang="es">Añadido: se pueden crear atajos de teclado para una aplicación o un comando, quitarlos y recuperarlos.</li>
+          <li xml:lang="fr">Ajouté : tu peux créer des raccourcis clavier pour une application ou une commande, les supprimer et les récupérer.</li>
+          <li xml:lang="pt">Adicionado: podes criar atalhos de teclado para uma aplicação ou um comando, removê-los e recuperá-los.</li>
+          <li xml:lang="de">Hinzugefügt: Du kannst Tastenkombinationen für eine Anwendung oder einen Befehl anlegen, entfernen und wiederherstellen.</li>
+          <li xml:lang="it">Aggiunto: puoi creare scorciatoie da tastiera per un’applicazione o un comando, rimuoverle e recuperarle.</li>
+          <li xml:lang="ro">Adăugat: poți crea scurtături de tastatură pentru o aplicație sau o comandă, le poți elimina și recupera.</li>
+          <li xml:lang="ru">Добавлено: можно создавать сочетания клавиш для приложения или команды, удалять и восстанавливать их.</li>
+          <li>Added: icon themes, cursors and window themes are shown with small pictures.</li>
+          <li xml:lang="es">Añadido: los temas de iconos, los cursores y los temas de ventana se muestran con miniaturas.</li>
+          <li xml:lang="fr">Ajouté : les thèmes d’icônes, les curseurs et les thèmes de fenêtre s’affichent avec des miniatures.</li>
+          <li xml:lang="pt">Adicionado: os temas de ícones, os cursores e os temas de janela são mostrados com miniaturas.</li>
+          <li xml:lang="de">Hinzugefügt: Symbolthemen, Zeiger und Fensterthemen werden mit Vorschaubildern gezeigt.</li>
+          <li xml:lang="it">Aggiunto: i temi delle icone, i cursori e i temi delle finestre sono mostrati con miniature.</li>
+          <li xml:lang="ro">Adăugat: temele de pictograme, cursoarele și temele de ferestre sunt arătate cu miniaturi.</li>
+          <li xml:lang="ru">Добавлено: темы значков, курсоры и темы окон показаны с миниатюрами.</li>
+          <li>Changed: the icons of the applications in a panel have the size chosen. Apply a panel made earlier again.</li>
+          <li xml:lang="es">Cambiado: los iconos de las aplicaciones de un panel tienen el tamaño elegido. Vuelve a aplicar un panel hecho antes.</li>
+          <li xml:lang="fr">Modifié : les icônes des applications d’un panneau ont la taille choisie. Applique de nouveau un panneau fait auparavant.</li>
+          <li xml:lang="pt">Alterado: os ícones das aplicações de um painel têm o tamanho escolhido. Volta a aplicar um painel feito antes.</li>
+          <li xml:lang="de">Geändert: Die Symbole der Anwendungen in einem Panel haben die gewählte Größe. Wende ein früher erstelltes Panel erneut an.</li>
+          <li xml:lang="it">Modificato: le icone delle applicazioni in un pannello hanno la dimensione scelta. Applica di nuovo un pannello creato prima.</li>
+          <li xml:lang="ro">Modificat: pictogramele aplicațiilor dintr-un panou au mărimea aleasă. Aplică din nou un panou făcut înainte.</li>
+          <li xml:lang="ru">Изменено: значки приложений на панели имеют выбранный размер. Примени заново панель, сделанную раньше.</li>
+          <li>Added: a preview of the launcher and the notices, and a button that sends a test notice.</li>
+          <li xml:lang="es">Añadido: vista previa del lanzador y los avisos, y un botón que envía un aviso de prueba.</li>
+          <li xml:lang="fr">Ajouté : un aperçu du lanceur et des notifications, et un bouton qui envoie une notification d’essai.</li>
+          <li xml:lang="pt">Adicionado: pré-visualização do lançador e dos avisos, e um botão que envia um aviso de teste.</li>
+          <li xml:lang="de">Hinzugefügt: eine Vorschau des Starters und der Benachrichtigungen und ein Knopf, der eine Testbenachrichtigung sendet.</li>
+          <li xml:lang="it">Aggiunto: un’anteprima del lanciatore e degli avvisi, e un pulsante che invia un avviso di prova.</li>
+          <li xml:lang="ro">Adăugat: o previzualizare a lansatorului și a notificărilor și un buton care trimite o notificare de probă.</li>
+          <li xml:lang="ru">Добавлено: предпросмотр запуска приложений и уведомлений и кнопка, отправляющая пробное уведомление.</li>
+          <li>Added: colors of their own for the launcher, the notices, the lock screen and the window borders.</li>
+          <li xml:lang="es">Añadido: colores propios para el buscador, los avisos, la pantalla de bloqueo y los bordes de ventana.</li>
+          <li xml:lang="fr">Ajouté : des couleurs propres pour le lanceur, les notifications, l’écran de verrouillage et les bordures des fenêtres.</li>
+          <li xml:lang="pt">Adicionado: cores próprias para o lançador, os avisos, o ecrã de bloqueio e os contornos das janelas.</li>
+          <li xml:lang="de">Hinzugefügt: eigene Farben für den Starter, die Benachrichtigungen, den Sperrbildschirm und die Fensterrahmen.</li>
+          <li xml:lang="it">Aggiunto: colori propri per il lanciatore, gli avvisi, la schermata di blocco e i bordi delle finestre.</li>
+          <li xml:lang="ro">Adăugat: culori proprii pentru lansator, notificări, ecranul de blocare și chenarele ferestrelor.</li>
+          <li xml:lang="ru">Добавлено: собственные цвета для запуска приложений, уведомлений, экрана блокировки и рамок окон.</li>
+          <li>Added: a window alone in its workspace can have no border and no space around it.</li>
+          <li xml:lang="es">Añadido: una ventana sola en su espacio de trabajo puede no tener borde ni espacio alrededor.</li>
+          <li xml:lang="fr">Ajouté : une fenêtre seule sur son espace de travail peut n’avoir ni bordure ni espace autour.</li>
+          <li xml:lang="pt">Adicionado: uma janela sozinha no seu espaço de trabalho pode não ter contorno nem espaço à volta.</li>
+          <li xml:lang="de">Hinzugefügt: Ein einzelnes Fenster auf seiner Arbeitsfläche kann ohne Rahmen und ohne Abstand sein.</li>
+          <li xml:lang="it">Aggiunto: una finestra da sola nel suo spazio di lavoro può non avere bordo né spazio intorno.</li>
+          <li xml:lang="ro">Adăugat: o fereastră singură pe spațiul ei de lucru poate să nu aibă chenar și spațiu în jur.</li>
+          <li xml:lang="ru">Добавлено: единственное окно на рабочем пространстве может быть без рамки и без отступа.</li>
+          <li>Added: with several monitors, each one can have its own wallpaper.</li>
+          <li xml:lang="es">Añadido: con varios monitores, cada uno puede tener su propio fondo.</li>
+          <li xml:lang="fr">Ajouté : avec plusieurs écrans, chacun peut avoir son propre fond d’écran.</li>
+          <li xml:lang="pt">Adicionado: com vários monitores, cada um pode ter o seu próprio fundo.</li>
+          <li xml:lang="de">Hinzugefügt: Bei mehreren Bildschirmen kann jeder sein eigenes Hintergrundbild haben.</li>
+          <li xml:lang="it">Aggiunto: con più monitor, ognuno può avere il proprio sfondo.</li>
+          <li xml:lang="ro">Adăugat: cu mai multe monitoare, fiecare poate avea propriul fundal.</li>
+          <li xml:lang="ru">Добавлено: при нескольких мониторах у каждого могут быть свои обои.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-27">
       <description>
         <p>Save copies of your desktop and restore them whenever you want, and compose the panels with any application.</p>
