@@ -161,6 +161,30 @@ Description: Nightly build of the Ghostty terminal emulator
  .
  Built from the upstream main branch at commit 8a5d14b. It tracks the latest development code and may be unstable. Install the stable ghostty package for a release build.
 
+Package: grub-btrfs
+Version: 4.14-1
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Installed-Size: 124
+Depends: btrfs-progs, grub-common, bash (>= 4.0), inotify-tools, gawk
+Homepage: https://github.com/Antynea/grub-btrfs
+Priority: optional
+Section: admin
+Filename: pool/main/g/grub-btrfs/grub-btrfs_4.14-1_all.deb
+Size: 36484
+SHA256: 0540dd83913387ea6663d975407decb9eb03e77bfd52a6629e6fa333310721a8
+SHA1: 8042b85a3bd82fbb7347ffde9889f39608fb6e3a
+MD5sum: 36c55d989847e656679aece518fe02c9
+Description: Include btrfs snapshots in GRUB menu
+ grub-btrfs improves the grub bootloader by adding a btrfs snapshots sub-menu,
+ allowing the user to boot into snapshots.
+ .
+ It supports manual snapshots as well as snapper, timeshift, and yabsnap created
+ snapshots.
+ .
+ This package includes the grub-btrfsd daemon which automatically updates the
+ grub menu when snapshots are created or deleted.
+
 Package: grub-theme-soplos-v2
 Version: 1.0
 Architecture: all
