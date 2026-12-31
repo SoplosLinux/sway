@@ -674,26 +674,26 @@ Description: Plymouth boot splash theme manager for Soplos Linux
  Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
 
 Package: soplos-release
-Version: 1.0.1-5
+Version: 1.0.1-7
 Architecture: all
 Maintainer: Sergi Perich
 Priority: required
 Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-5_all.deb
-Size: 2393972
-SHA256: 6b99d5b61fca055950eb028859b10543ea53d0ccd21e1c5460253fdf918621c5
-SHA1: 540c9af853e38370a08c0aa5722770530f764fc4
-MD5sum: b6ba44d29db7fc468655f25c90ebd95e
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-7_all.deb
+Size: 2394740
+SHA256: cb3881ee4fec8d4423e8721b4afb6365f7c1833ee071ea152ad6b6e5c222d27a
+SHA1: d728744f45da98a336cc0a4b3f6c37b3a96a581c
+MD5sum: e91c7c2823207fe2cea476a5d802bfe6
 Description: Soplos Linux release information (internal system package)
  This package contains release information and version files for Soplos Linux.
  It is essential for operating system identification.
  .
  This is an internal system package and does not provide any user interface.
- This release corresponds to Soplos Linux Sway 2026.12.
+ This release corresponds to Soplos Linux Sway 2027.01.
 Essential: yes
 Replaces: base-files
 Depends: fonts-noto-color-emoji
-Recommends: branding-soplos (>= 0.0.1), grub-theme-soplos-v2, plymouth-theme-soplos-v2,soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
+Recommends: branding-soplos (>= 0.0.1), grub-theme-soplos-v2, plymouth-theme-soplos-v2, soplos-wallpapers01 (>= 0.0.1), soplos-wallpapers02 (>= 0.0.1), fastfetch-soplos (>= 0.0.1), soplos-wallpapers2027, future-soplos-cursors
 
 Package: soplos-repo-selector
 Version: 3.0.0-2
